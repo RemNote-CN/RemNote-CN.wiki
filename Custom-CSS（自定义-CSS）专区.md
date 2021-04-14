@@ -117,7 +117,7 @@ CSS 片段
 
 CSS如下：
 
-``` {.css}
+```css
 [data-rem-container-tags~="text-style"] > div:first-child .rem-text > div {         
     text-align:center;          
     font-size:40px;         
@@ -144,7 +144,7 @@ CSS如下：
 
 CSS：
 
-``` {.css}
+```css
 .rem[data-rem-tagsw~="linethrough"]{
     color: #ccc;
     text-decoration-line: line-through;
@@ -160,7 +160,7 @@ CSS：
 
 CSS：
 
-``` {.css}
+```css
 .QueueDesktop .Queue--big {
     height: calc(100vh - 200px);
     width: calc(100vw - 700px);
@@ -182,7 +182,7 @@ CSS：
 修改标签底色
 ------------
 
-``` {.css}
+```css
 .hierarchy-editor__tag-bar__tag {             
 background-color: #F1F1F1; 
 }
@@ -193,7 +193,7 @@ background-color: #F1F1F1;
 
 移动到标签上时显示
 
-``` {.css}
+```css
 /* 隐藏标签的X */
 .hierarchy-editor__tag-bar__tag .hierarchy-editor__tag-bar__tag__delete {display: none}
 .hierarchy-editor__tag-bar__tag:hover .hierarchy-editor__tag-bar__tag__delete {display: inline}
@@ -206,7 +206,7 @@ background-color: #F1F1F1;
 
 CSS：
 
-``` {.css}
+```css
 /* 界面字体基准大小 */
 body {font-size:1em;}
 
@@ -257,7 +257,7 @@ body {font-size:1em;}
 
 CSS：
 
-``` {.css}
+```css
 .highlight-color--red {
 background-color: #feeeed;
 padding: 0px 5px;
@@ -300,11 +300,11 @@ padding-left: 20px!important;
 
 ### 更深的高亮颜色（加圆角）
 
-​ ![img](img/CV_dYfCxi3pHL5fTs4-P3w)
+ ![img](img/CV_dYfCxi3pHL5fTs4-P3w)
 
 CSS：
 
-``` {.css}
+```css
 .highlight-color--red {
 background-color: #ffb6b6;
 padding: 0px 5px;
@@ -350,11 +350,11 @@ padding-left: 20px!important;
 
 设置高亮时，显示为改变文本颜色**而不是**设置高亮标记（幕布的用户应该比较习惯这种给字体变颜色的样式）
 
-​ ![img](img/4-NGLsT9jFro6jIQAqCLig)
+ ![img](img/4-NGLsT9jFro6jIQAqCLig)
 
 CSS：
 
-``` {.css}
+```css
 .highlight-color--red {
 background-color: transparent;
 color:#c00000;
@@ -392,18 +392,18 @@ color:#8552a1;
 > **❗副作用**：悬浮栏的颜色通过属性 `background-color`
 > 识别，所以如果将**高亮替换成文本颜色**，将**无法正常显示颜色**👇，**暂时没有解决方案**。
 >
-> ​ ![img](img/z87R6CW1oRWms-aue2Ienw)
+>  ![img](img/z87R6CW1oRWms-aue2Ienw)
 
 > **💡该效果可以和自定义的高亮颜色同时生效**
 >
 > 如果加上自定义颜色👇（如果保留高亮，悬浮窗显示的颜色为高亮底色）
 >
-> ​ ![img](img/6enafV4uKmgd98iqMmbv0g)
+>  ![img](img/6enafV4uKmgd98iqMmbv0g)
 
 修改标题（H1 H2 H3）为居中
 --------------------------
 
-``` {.css}
+```css
 .rem-header--1{
 text-align: center;
 }
@@ -418,11 +418,11 @@ text-align: center;
 修改 Search Portal 的背景为浅浅灰色
 -----------------------------------
 
-​ ![img](img/MsnBHfVONeuwCEpPJVmJ_g)
+ ![img](img/MsnBHfVONeuwCEpPJVmJ_g)
 
 CSS：
 
-``` {.css}
+```css
 #hierarchy-editor .isSearchResult {
 background-color: #F9F9F9;
 border-radius: 5px; 
@@ -439,7 +439,7 @@ breadcrumbs 显示范围缩小为 10% 触发后恢复全高 100%
 
 CSS：
 
-``` {.css}
+```css
 /* Reduce the  height of thinking trail to just 10% */
 #thinking-trail-history, #thinking-trail-history__container  { 
 height: 10%; 
@@ -453,11 +453,11 @@ height: inherit;
 修改引用的文本样式
 ------------------
 
-​ ![img](img/5LfAb4BmasD2_U4sJA2__g)
+ ![img](img/5LfAb4BmasD2_U4sJA2__g)
 
 CSS：
 
-``` {.css}
+```css
 .quote{
     color:#0216c9;
     background-color: #f5f5ef; }
@@ -466,11 +466,11 @@ CSS：
 修改滚动条样式
 --------------
 
-​ ![img](img/kFJwhh6dBeMWAWVlNnfW5Q)
+ ![img](img/kFJwhh6dBeMWAWVlNnfW5Q)
 
 CSS：
 
-``` {.css}
+```css
  /*scrollbar config*/
 
 /* width */
@@ -502,7 +502,7 @@ RemNote Library 插件
 https://hannesfrank.github.io/remnote-library/\#/library
 里几个好用的插件👇
 
-​ ![img](img/ac1hKeP2axEWGmcjZHEXuw)
+ ![img](img/ac1hKeP2axEWGmcjZHEXuw)
 
 表格样式（Column Table）
 ------------------------
@@ -511,13 +511,13 @@ https://hannesfrank.github.io/remnote-library/\#/library
 
 **测试 Rem：**
 
-​ ![img](img/2QUr8HrjQJ8WgZIhzn2sTg)
+ ![img](img/2QUr8HrjQJ8WgZIhzn2sTg)
 
 **打上Tag后：**
 
-​ ![img](img/hKTo-d2ltV8yX08gUivo6w) CSS：
+ ![img](img/hKTo-d2ltV8yX08gUivo6w) CSS：
 
-``` {.css}
+```css
 .tree-node-container[data-rem-container-tags~=column-table] > .TreeNode > .tree-node-container {
 border: 1px solid black;
   }
@@ -579,7 +579,7 @@ Column-Table 修改版，支持标签定义宽距
 
 CSS：
 
-``` {.css}
+```css
 .tree-node-container[data-rem-container-tags~=column-table] > .TreeNode > .tree-node-container {
   border: 1px solid black;
 }
@@ -684,7 +684,7 @@ CSS：
 
 Code：
 
-``` {.css}
+```css
 /* Style taken from Cato Minor: https://medium.com/better-programming/roamext-roam-extended-a-little-piece-of-code-with-mighty-power-a18184c0c5be */
 [data-rem-container-tags~="blockquote"] > div:first-child .rem-text > div {
 background-color: var(--quote-background-color, rgb(244, 242, 242));
@@ -722,7 +722,7 @@ background-color: #dce2ff;
 
 Customization：
 
-``` {.css}
+```css
 :root {     
 --quote-background-color: rgb(255, 255, 255);     
 --quote-border-color: rgb(230, 230, 230);     
@@ -739,7 +739,7 @@ Customization：
 
 CSS:
 
-``` {.css}
+```css
 .rem-hierarchy-bottom {
     height:100px; 
 }
@@ -753,13 +753,13 @@ CSS:
 > 动态彩虹字应用场景不明，或许可以用作广告位招租？洗剪吹了解一下
 > 💡一些需要**强提醒**的信息，用动态字可以很容易发现，或许是一种使用场景
 
-​ ![img](img/AmgrGEmkEYpwzQpD8EVsjw)
+ ![img](img/AmgrGEmkEYpwzQpD8EVsjw)
 
 > 可以自定义速度、方向、颜色。
 
 CSS：
 
-``` {.css}
+```css
 [data-rem-container-tags~="rainbow"] > div:first-child .rem-text > div {    
     background-image: -webkit-linear-gradient(left, #147B96, #E6D205 25%, #147B96 50%, #E6D205 75%, #147B96);     
     -webkit-text-fill-color: transparent;     
@@ -784,7 +784,7 @@ CSS：
 [修改高亮颜色](#修改高亮颜色)，将文本高亮转换为字体颜色的方式，**为某种高亮颜色配置CSS样式为删除线**，这里以紫色
 `purple` 为例
 
-​ ![img](img/eOEODMYx4Zh9mYDeLsyEJQ)
+ ![img](img/eOEODMYx4Zh9mYDeLsyEJQ)
 
 CSS：
 
@@ -805,15 +805,15 @@ CSS：
 
 **需求背景**：默认的下划线距离与文字的距离近👇，中文紧贴下划线，英文穿过下划线。
 
-​ ![img](img/KpBtYd4CIpxJfk4nS6r-wA)
+ ![img](img/KpBtYd4CIpxJfk4nS6r-wA)
 
 为了加大距离，我们将下划线样式重定义，得到如下效果👇
 
-​ ![img](img/SCDiYnTvok-H0CjLYDLTdA)
+ ![img](img/SCDiYnTvok-H0CjLYDLTdA)
 
 CSS：
 
-``` {.css}
+```css
 .underline {    
     /* 隐藏默认下划线*/     
     text-decoration-line: none;
@@ -830,11 +830,11 @@ CSS：
 
 > **💡提醒1**：因为**使用边框伪装为下划线**，所以如果**高亮**或者其他样式设置了**圆角**（border-radius），这个「下划线」就会弯起来，如下图的黄色高亮👇
 >
-> ​ ![img](img/llV9JKIw8xyYvoY2HdHBkA)
+>  ![img](img/llV9JKIw8xyYvoY2HdHBkA)
 >
 > **💡提醒2**：下面这段CSS也能达到同样的目的，但是**不能和加粗兼容**（显示效果为加粗的文字不显示下划线，原因不明）
 >
-> ``` {.css}
+> ```css
 > .underline {
 >     text-decoration: red solid underline;/* 只想增加文字和下划线的距离，不定制样式可删除本行 */
 >     text-underline-position: under;     
@@ -848,19 +848,19 @@ CSS：
 
 举例：一个带别名的 Rem👇
 
-​ ![img](img/D0nD2_v39C0Uqc1JcQaLbw)
+ ![img](img/D0nD2_v39C0Uqc1JcQaLbw)
 
 默认情况下，将在预览和引用的 portal 中看到别名👇
 
-​ ![img](img/3yPHBNYg8IYdQLVN7rXeMg)
+ ![img](img/3yPHBNYg8IYdQLVN7rXeMg)
 
 使用 CSS 隐藏别名后👇
 
-​ ![img](img/lZwA2BSiczthlfe9bBbu0w)
+ ![img](img/lZwA2BSiczthlfe9bBbu0w)
 
 CSS:
 
-``` {.css}
+```css
 /* Hide aliases unless parent of the alias is zoomed in */
 .tree-node-container .tree-node-container .rem[data-rem-tags~="aliases"] {
    display : none;
@@ -889,7 +889,7 @@ display: none;
 
 CSS：
 
-``` {.css}
+```css
 [data-rem-container-tags~="sidenoteleft"] {
 width: 40%;
 left: -50%;
