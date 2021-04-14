@@ -1,4 +1,4 @@
-# RemNote中文讨论小组-wiki部分(RN知识库）
+# RemNote中文讨论小组-RN知识库
 - 🍭**如何编辑RemNote知识库？**
     - 点击右上方Edit编辑、New Page添加新页面
     - 用markdown语法进行
