@@ -1,0 +1,1 @@
+custom footer 是否全局生效？
