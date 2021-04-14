@@ -13,5 +13,7 @@
 - 🍉欢迎RemNote的爱好者们参与构建
     - [如何搜索你需要的内容](https://github.com/5eagull/RemNote-Chinese-chat-group/discussions/12)
     - [如何添加图片](https://github.com/5eagull/RemNote-Chinese-chat-group/discussions/13)
+- RN社区活动与事务
+    - [中文翻译协作](https://github.com/5eagull/RemNote-CN/discussions/15)
 
 
