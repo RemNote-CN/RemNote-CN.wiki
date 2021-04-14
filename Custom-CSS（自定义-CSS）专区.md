@@ -788,12 +788,14 @@ CSS：
 
 CSS：
 
-     /* 牺牲一种高亮，获得一个删除线 */  
-     .highlight-color--purple {     
-     background-color: transparent!important;     
-     color: #aaa;     
-     text-decoration-line: line-through;     
-     }
+```css
+ /* 牺牲一种高亮，获得一个删除线 */  
+ .highlight-color--purple {     
+ background-color: transparent!important;     
+ color: #aaa;     
+ text-decoration-line: line-through;     
+ }
+```
 
 > ❗**因此引发的副作用：**
 >
