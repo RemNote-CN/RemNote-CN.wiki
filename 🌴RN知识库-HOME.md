@@ -10,5 +10,7 @@
     - [首页](https://github.com/5eagull/RemNote-Chinese-chat-group)
     - [论坛页面](https://github.com/5eagull/RemNote-Chinese-chat-group/discussions)
     - [WIKI页面](https://github.com/5eagull/RemNote-Chinese-chat-group/wiki)
-- 🍉欢迎任何人参与构建。
+- 🍉欢迎任何人参与构建
+    - 如何搜索
+    - 如何添加图片
 
