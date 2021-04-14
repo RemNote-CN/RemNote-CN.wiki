@@ -1,6 +1,916 @@
-目录占位
-[超链文字](#jump)
----
-# 关于Custom CSS
-Custom CSS 是 RemNote 向客户提供👇  
+-   [关于 Custom CSS](#关于-custom-css)
+    -   [Custom CSS 是什么](#custom-css-是什么)
+    -   [从哪里打开 Custom CSS](#从哪里打开-custom-css)
+    -   [Custom CSS 的使用](#custom-css-的使用)
+    -   [Custom CSS 代码生效逻辑](#custom-css-代码生效逻辑)
+    -   [关于本文档](#关于本文档)
+-   [CSS 片段](#css-片段)
+    -   [通过 CSS Tag 修改单个 Rem
+        的文本样式](#通过-css-tag-修改单个-rem-的文本样式)
+    -   [通过 CSS Tag 为当前 Rem
+        添加删除线](#通过-css-tag-为当前-rem-添加删除线)
+    -   [修改复习窗口大小](#修改复习窗口大小)
+    -   [修改标签底色](#修改标签底色)
+    -   [隐藏标签的"X"](#隐藏标签的x)
+    -   [修改界面文本样式](#修改界面文本样式)
+    -   [修改高亮颜色](#修改高亮颜色)
+        -   [更浅的高亮颜色（加圆角）](#更浅的高亮颜色加圆角)
+        -   [更深的高亮颜色（加圆角）](#更深的高亮颜色加圆角)
+    -   [修改高亮样式效果为改变文本颜色](#修改高亮样式效果为改变文本颜色)
+    -   [修改标题（H1 H2 H3）为居中](#修改标题h1-h2-h3为居中)
+    -   [修改 Search Portal
+        的背景为浅浅灰色](#修改-search-portal-的背景为浅浅灰色)
+    -   [缩小 breadcrumbs 触发高度](#缩小-breadcrumbs-触发高度)
+    -   [修改引用的文本样式](#修改引用的文本样式)
+    -   [修改滚动条样式](#修改滚动条样式)
+    -   [RemNote Library 插件](#remnote-library-插件)
+    -   [表格样式（Column Table）](#表格样式column-table)
+    -   [Column-Table
+        修改版，支持标签定义宽距](#column-table-修改版支持标签定义宽距)
+    -   [引用块（Blockquote）](#引用块blockquote)
+    -   [抬高 References 的位置](#抬高-references-的位置)
+    -   [动态彩虹字](#动态彩虹字)
+    -   [牺牲一种高亮颜色，获得一个删除线样式](#牺牲一种高亮颜色获得一个删除线样式)
+    -   [下划线重定义（加大下划线和文字间的距离）](#下划线重定义加大下划线和文字间的距离)
+    -   [在预览和引用 portal 中隐藏别名
+        alias](#在预览和引用-portal-中隐藏别名-alias)
+    -   [侧边批注（通过打 Tag 实现）](#侧边批注通过打-tag-实现)
+
+关于 Custom CSS
+===============
+
+Custom CSS 是什么
+-----------------
+
+Custom CSS 是 RemNote 向客户提供的功能，通过自定义 CSS 能够改变 RemNote
+的界面样式并实现一些 RemNote 未提供的功能
+
 ![Custom CSS](img/Custom_CSS.png)
+
+从哪里打开 Custom CSS
+---------------------
+
+这里提供两种方法
+
+1.  `Settings` → `Interface` → `Add Custom CSS`
+
+    ![Settings → Interface → Add Custom
+    CSS](img/image-20210414230932579.png)
+
+2.  快捷键 `Ctrl` + `P` 打开搜索框 → 输入`Custom CSS` 搜索，进入 Custom
+    CSS 文档页面
+
+    ![image-20210414231316799](img/image-20210414231316799.png)
+
+Custom CSS 的使用
+-----------------
+
+懒得写，待补充😅 \#TODO
+
+Custom CSS 代码生效逻辑
+-----------------------
+
+一些朋友刚开始使用 **Custom CSS**
+代码的时候可能会因为界面是英文的而没有注意到一些使用提示👇
+
+![Custom CSS](img/Custom_CSS.png)
+
+虽然有些没必要，但是还是决定将这段话翻译一下：
+
+> 这个 Power-up Rem 用于将**自定义CSS**添加到您的知识库中。**任何下级
+> CSS
+> 代码块中的样式**都将被全局应用。可以通过在代码块的任何**上级Rem上标记
+> "finished" todo 框**来禁用代码块。
+>
+> 警告！仅从您信任的来源添加CSS。
+
+**💡举个例子**：
+
+这是一段示例
+CSS，作用为**将所有文本的颜色都改为红色**（请避免使用这种糟糕的代码）。目前这段代码的**上级
+Rem**（即"Red Text"）是被勾选的（即 TODO
+状态为"finished"）可以看到，目前这段代码未生效。👇
+
+![CSS 未生效](img/UaUEZaESMeYYoGbpNt5zaA)
+
+当我们取消勾选时，这段 CSS 代码开始全局生效，所有文字变为红色。👇
+
+![CSS 已生效](img/iyDwMNR_g0eGIy6-UP9lXg)
+
+关于本文档
+----------
+
+本文档提供的为CSS代码片段，**互相之间可能存在冲突**，请按需使用并自行判断是否冲突。CSS
+代码来源为 [Remnote论坛](https://forum.remnote.io/)、[RemNote
+Library](https://hannesfrank.github.io/remnote-library/#/library)、群内分享和自行编写。建议使用者对
+CSS 有一些基本的了解。
+
+CSS 片段
+========
+
+通过 CSS Tag 修改单个 Rem 的文本样式
+------------------------------------
+
+以下示例代码对单个 Rem 进行了字体的样式修改
+
+![img](img/CaKVISqglMCyWT_0IdvFBw)
+
+CSS如下：
+
+``` {.css}
+[data-rem-container-tags~="text-style"] > div:first-child .rem-text > div {         
+    text-align:center;          
+    font-size:40px;         
+    font-family:宋体;  
+    font-weight:bold; 
+}
+```
+
+更多样式自行探索。
+
+> **💡补充：**
+>
+> 仔细观察这段代码和示例图片就会发现，**Tag名**（Text
+> Style）**和代码中的名称**（text-style）**是不一致的**，目前发现的规则如下：
+>
+> 1.  代码内的字母必须全部为小写
+> 2.  对应Tag名中的空格用连字符（减号）代替
+> 3.  好像还有一个，忘了，待补充 \#TODO
+
+通过 CSS Tag 为当前 Rem 添加删除线
+----------------------------------
+
+![img](img/lX6UQ4pltgdamhUvhCMMeA)
+
+CSS：
+
+``` {.css}
+.rem[data-rem-tagsw~="linethrough"]{
+    color: #ccc;
+    text-decoration-line: line-through;
+}
+```
+
+修改复习窗口大小
+----------------
+
+原本的复习窗口即使放大了也太小，从论坛找到一个，改小了一点
+
+![img](img/ZDBrT6paMFl_lXk9pQWivw)
+
+CSS：
+
+``` {.css}
+.QueueDesktop .Queue--big {
+    height: calc(100vh - 200px);
+    width: calc(100vw - 700px);
+    max-height: unset;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+}
+
+.QueueDesktop .Queue--big .spacedRepetition,
+.QueueDesktop .Queue--big .spacedRepetition #spacedRepetitionContent {
+    width: 100%;
+    height: 100%;
+    max-width: unset;
+    max-height: unset;
+}
+```
+
+修改标签底色
+------------
+
+``` {.css}
+.hierarchy-editor__tag-bar__tag {             
+background-color: #F1F1F1; 
+}
+```
+
+隐藏标签的"X"
+-------------
+
+移动到标签上时显示
+
+``` {.css}
+/* 隐藏标签的X */
+.hierarchy-editor__tag-bar__tag .hierarchy-editor__tag-bar__tag__delete {display: none}
+.hierarchy-editor__tag-bar__tag:hover .hierarchy-editor__tag-bar__tag__delete {display: inline}
+```
+
+修改界面文本样式
+----------------
+
+![img](img/-s8WZEqiAn0AJH3tgbrj3A)
+
+CSS：
+
+``` {.css}
+/* 界面字体基准大小 */
+body {font-size:1em;}
+
+/* 普通 Rem 文本*/
+.rem-text {
+    font-size:1.25em;
+}
+
+/* H1 一级标题 */
+.rem-header--1 {
+    background:transparent;
+    font-size:2em;
+}
+/* H1 一级标题下画条灰色线 */
+.rem-header--1:after {
+    content:'';
+    display:block;
+    width:97%;
+    margin-top:-5px;
+    border-bottom:1px solid #eee;
+}
+/* H2 二级标题 */
+.rem-header--2 {
+    font-size:1.75em;
+}
+/* H3 三级标题 */
+.rem-header--3 {
+    font-size:1.5em;
+}
+```
+
+> **💡补充**：如有需要，可添加 `line-height` 属性调整行间距，添加
+> `font-family` 为不同样式设置不同字体。
+
+修改高亮颜色
+------------
+
+> 虽然在配置 CSS
+> 时我们发现高亮都是有对应的颜色名的（red、orange、yellow、blue、green、purple），但在悬浮的选择窗口中会根据实际配置的
+> `background-color` 属性所对应的颜色显示，名称统一是
+> Highlight，所以不用担心出现选择错颜色的问题
+>
+> ![img](img/2T7rUbEiylbTc2O51B12GQ)
+
+### 更浅的高亮颜色（加圆角）
+
+![img](img/qaMc9Thi4DMx_EccJo1JaQ)
+
+CSS：
+
+``` {.css}
+.highlight-color--red {
+background-color: #feeeed;
+padding: 0px 5px;
+border-radius: 10px;
+    }
+
+.highlight-color--orange {
+background-color: #ffecca;
+padding: 0px 5px;
+border-radius: 10px;
+    }
+
+.highlight-color--yellow {
+background-color: #ffffb7;
+padding: 0px 5px;
+border-radius: 10px;
+    }
+.highlight-color--blue {
+background-color: #e7fbff;
+padding: 0px 5px;
+border-radius: 10px;
+    }
+
+.highlight-color--green {
+background-color: #eafcd2;
+padding: 0px 5px;
+border-radius: 10px;
+    }
+
+.highlight-color--purple {
+background-color: #f4ecff;
+padding: 0px 5px;
+border-radius: 10px;
+    }
+
+.rem-text {
+padding-left: 20px!important;
+    }
+```
+
+### 更深的高亮颜色（加圆角）
+
+​ ![img](img/CV_dYfCxi3pHL5fTs4-P3w)
+
+CSS：
+
+``` {.css}
+.highlight-color--red {
+background-color: #ffb6b6;
+padding: 0px 5px;
+border-radius: 10px;
+    }
+
+.highlight-color--orange {
+background-color: #ffd9b6;
+padding: 0px 5px;
+border-radius: 10px;
+    }
+
+.highlight-color--yellow {
+background-color: #fffab6;
+padding: 0px 5px;
+border-radius: 10px;
+    }
+.highlight-color--blue {
+background-color: #b6e9ff;
+padding: 0px 5px;
+border-radius: 10px;
+    }
+
+.highlight-color--green {
+background-color: #cdffb6;
+padding: 0px 5px;
+border-radius: 10px;
+    }
+
+.highlight-color--purple {
+background-color: #bab6ff;
+padding: 0px 5px;
+border-radius: 10px;
+    }
+
+.rem-text {
+padding-left: 20px!important;
+    }
+```
+
+修改高亮样式效果为改变文本颜色
+------------------------------
+
+设置高亮时，显示为改变文本颜色**而不是**设置高亮标记（幕布的用户应该比较习惯这种给字体变颜色的样式）
+
+​ ![img](img/4-NGLsT9jFro6jIQAqCLig)
+
+CSS：
+
+``` {.css}
+.highlight-color--red {
+background-color: transparent;
+color:#c00000;
+ }
+
+.highlight-color--orange {
+background-color: transparent;
+color:#f15a22;
+}
+
+.highlight-color--yellow {
+background-color: transparent;
+color:#ffd400;
+    }
+.highlight-color--blue {
+background-color: transparent;
+color:#009ad6;
+    }
+
+.highlight-color--green {
+background-color: transparent;
+color:#1d953f;
+    }
+
+.highlight-color--purple {
+background-color: transparent;
+color:#8552a1;
+    }
+```
+
+> **💡可选：**highlight高亮一共六种颜色（算上引用quote就有7种）如果不是需要这么多种字体颜色，可以留下几种高亮。\
+> 比如前四种用作字体颜色（红、黄、蓝、绿）后两种颜色留给高亮（明黄、浅紫）\
+> 甚至可以把最后一种颜色配成**浅灰色**，用作**注释**性质的用途
+
+> **❗副作用**：悬浮栏的颜色通过属性 `background-color`
+> 识别，所以如果将**高亮替换成文本颜色**，将**无法正常显示颜色**👇，**暂时没有解决方案**。
+>
+> ​ ![img](img/z87R6CW1oRWms-aue2Ienw)
+
+> **💡该效果可以和自定义的高亮颜色同时生效**
+>
+> 如果加上自定义颜色👇（如果保留高亮，悬浮窗显示的颜色为高亮底色）
+>
+> ​ ![img](img/6enafV4uKmgd98iqMmbv0g)
+
+修改标题（H1 H2 H3）为居中
+--------------------------
+
+``` {.css}
+.rem-header--1{
+text-align: center;
+}
+.rem-header--2{
+text-align: center;
+}
+.rem-header--3{
+text-align: center;
+}
+```
+
+修改 Search Portal 的背景为浅浅灰色
+-----------------------------------
+
+​ ![img](img/MsnBHfVONeuwCEpPJVmJ_g)
+
+CSS：
+
+``` {.css}
+#hierarchy-editor .isSearchResult {
+background-color: #F9F9F9;
+border-radius: 5px; 
+    }
+```
+
+缩小 breadcrumbs 触发高度
+-------------------------
+
+breadcrumbs 显示范围缩小为 10% 触发后恢复全高 100%
+
+**鼠标放到绿色框上才触发history**，移到红色部分不触发，默认状态下鼠标移到这一溜都会展开整个树形结构
+![img](img/RRootmHIpT9Iiy4W6qL5Bw)
+
+CSS：
+
+``` {.css}
+/* Reduce the  height of thinking trail to just 10% */
+#thinking-trail-history, #thinking-trail-history__container  { 
+height: 10%; 
+}
+/* Upon hover, restore the height back to 100% */
+#thinking-trail-history:hover , #thinking-trail-history:hover#thinking-trail-history__container { 
+height: inherit; 
+}
+```
+
+修改引用的文本样式
+------------------
+
+​ ![img](img/5LfAb4BmasD2_U4sJA2__g)
+
+CSS：
+
+``` {.css}
+.quote{
+    color:#0216c9;
+    background-color: #f5f5ef; }
+```
+
+修改滚动条样式
+--------------
+
+​ ![img](img/kFJwhh6dBeMWAWVlNnfW5Q)
+
+CSS：
+
+``` {.css}
+ /*scrollbar config*/
+
+/* width */
+::-webkit-scrollbar {
+width: 6px;
+}
+
+/* Track */
+::-webkit-scrollbar-track {
+background: #f5f5f5;
+}
+
+/* Handle */
+::-webkit-scrollbar-thumb {
+background: #ddd;
+border-radius: 5px;
+}
+
+/* Handle on hover */
+::-webkit-scrollbar-thumb:hover {
+background: #ccc;
+}
+```
+
+RemNote Library 插件
+--------------------
+
+以下是 RemNote Library
+https://hannesfrank.github.io/remnote-library/\#/library
+里几个好用的插件👇
+
+​ ![img](img/ac1hKeP2axEWGmcjZHEXuw)
+
+表格样式（Column Table）
+------------------------
+
+> Column Table 在library找不到了，可能是从论坛找的，这里给一份
+
+**测试 Rem：**
+
+​ ![img](img/2QUr8HrjQJ8WgZIhzn2sTg)
+
+**打上Tag后：**
+
+​ ![img](img/hKTo-d2ltV8yX08gUivo6w) CSS：
+
+``` {.css}
+.tree-node-container[data-rem-container-tags~=column-table] > .TreeNode > .tree-node-container {
+border: 1px solid black;
+  }
+/* fix collapsing borders */
+.tree-node-container[data-rem-container-tags~=column-table] > .TreeNode > .tree-node-container:nth-child(n+2) {
+border-left: unset;
+margin-left: -1px;
+  }
+/* remove indentation marker */
+.tree-node-container[data-rem-container-tags~=column-table] .TreeNode {
+border-left: unset !important;
+  }
+.tree-node-container[data-rem-container-tags~=column-table] > .TreeNode > .tree-node-container > div:first-child {
+border-bottom: 1px solid black;
+font-weight: bold;
+background-color: rgba(0,0,0,0.05);
+  }
+.tree-node-container[data-rem-container-tags~=column-table] > .TreeNode > .tree-node-container > .TreeNode > .tree-node-container > div:first-child:not(:focus-within) .descriptor_rem_type,
+.tree-node-container[data-rem-container-tags~=column-table] > .TreeNode > .tree-node-container > .TreeNode > .tree-node-container > div:first-child:not(:focus-within) .separator-symbol {
+display: none;
+  }
+#hierarchy-editor .tree-node-container[data-rem-container-tags~=column-table] > .TreeNode > .tree-node-container > .TreeNode {
+margin-left: 0;
+padding-left: 0;
+  }
+.tree-node-container[data-rem-container-tags~=column-table] > .TreeNode:not(:hover) .rem-bullet__container {
+visibility: hidden;
+  }
+.tree-node-container[data-rem-container-tags~=column-table] > .TreeNode {
+display: grid;
+/* auto jumps when toggling/writing rems */ 
+/* grid-template-columns: auto auto auto; */
+grid-auto-columns: 1fr;
+  }
+.tree-node-container[data-rem-container-tags~=column-table] > .TreeNode > .tree-node-container:nth-of-type(1) {
+grid-column: 1;
+  }
+.tree-node-container[data-rem-container-tags~=column-table] > .TreeNode > .tree-node-container:nth-of-type(2) {
+grid-column: 2;
+  }
+.tree-node-container[data-rem-container-tags~=column-table] > .TreeNode > .tree-node-container:nth-of-type(3) {
+grid-column: 3;
+  }
+.tree-node-container[data-rem-container-tags~=column-table] > .TreeNode > .tree-node-container:nth-of-type(4) {
+grid-column: 4;
+  }
+.tree-node-container[data-rem-container-tags~=column-table] > .TreeNode > .tree-node-container:nth-of-type(5) {
+grid-column: 5;
+  }
+.tree-node-container[data-rem-container-tags~=column-table] > .TreeNode > .tree-node-container:nth-of-type(6) {
+grid-column: 6;
+  }
+```
+
+Column-Table 修改版，支持标签定义宽距
+-------------------------------------
+
+![img](img/7O1UQiI9j4WDLTuMPofq0w)
+
+CSS：
+
+``` {.css}
+.tree-node-container[data-rem-container-tags~=column-table] > .TreeNode > .tree-node-container {
+  border: 1px solid black;
+}
+
+/* fix collapsing borders */
+.tree-node-container[data-rem-container-tags~=column-table] > .TreeNode > .tree-node-container:nth-child(n+2) {
+  border-left: unset;
+  margin-left: -1px;
+}
+
+/* remove indentation marker */
+.tree-node-container[data-rem-container-tags~=column-table] .TreeNode {
+  border-left: unset !important;
+}
+
+.tree-node-container[data-rem-container-tags~=column-table] > .TreeNode > .tree-node-container > div:first-child {
+  border-bottom: 1px solid black;
+  font-weight: bold;
+  background-color: rgba(0,0,0,0.05);
+}
+
+.tree-node-container[data-rem-container-tags~=column-table] > .TreeNode > .tree-node-container > .TreeNode > .tree-node-container > div:first-child:not(:focus-within) .descriptor_rem_type,
+.tree-node-container[data-rem-container-tags~=column-table] > .TreeNode > .tree-node-container > .TreeNode > .tree-node-container > div:first-child:not(:focus-within) .separator-symbol {
+  display: none;
+}
+
+#hierarchy-editor .tree-node-container[data-rem-container-tags~=column-table] > .TreeNode > .tree-node-container > .TreeNode {
+  margin-left: 0;
+  padding-left: 0;
+}
+
+.tree-node-container[data-rem-container-tags~=column-table] > .TreeNode:not(:hover) .rem-bullet__container {
+  visibility: hidden;
+}
+
+.tree-node-container[data-rem-container-tags~=column-table] > .TreeNode {
+  display: grid;
+  /* auto jumps when toggling/writing rems */ 
+  grid-template-columns: repeat(12, 1fr);
+}
+
+.tree-node-container[data-rem-container-tags~=column-table] > .TreeNode > .tree-node-container[data-rem-container-tags=col1] {
+  grid-column: span 1;
+}
+
+.tree-node-container[data-rem-container-tags~=column-table] > .TreeNode > .tree-node-container[data-rem-container-tags=col2] {
+  grid-column: span 2;
+}
+
+.tree-node-container[data-rem-container-tags~=column-table] > .TreeNode > .tree-node-container[data-rem-container-tags=col3] {
+  grid-column: span 3;
+}
+
+.tree-node-container[data-rem-container-tags~=column-table] > .TreeNode > .tree-node-container[data-rem-container-tags=col4] {
+  grid-column: span 4;
+}
+
+.tree-node-container[data-rem-container-tags~=column-table] > .TreeNode > .tree-node-container[data-rem-container-tags=col5] {
+  grid-column: span 5;
+}
+
+.tree-node-container[data-rem-container-tags~=column-table] > .TreeNode > .tree-node-container[data-rem-container-tags=col6] {
+  grid-column: span 6;
+}
+
+.tree-node-container[data-rem-container-tags~=column-table] > .TreeNode > .tree-node-container[data-rem-container-tags=col7] {
+  grid-column: span 7;
+}
+
+.tree-node-container[data-rem-container-tags~=column-table] > .TreeNode > .tree-node-container[data-rem-container-tags=col8] {
+  grid-column: span 8;
+}
+
+.tree-node-container[data-rem-container-tags~=column-table] > .TreeNode > .tree-node-container[data-rem-container-tags=col9] {
+  grid-column: span 9;
+}
+
+.tree-node-container[data-rem-container-tags~=column-table] > .TreeNode > .tree-node-container[data-rem-container-tags=col10] {
+  grid-column: span 10;
+}
+
+.tree-node-container[data-rem-container-tags~=column-table] > .TreeNode > .tree-node-container[data-rem-container-tags=col11] {
+  grid-column: span 11;
+}
+
+.tree-node-container[data-rem-container-tags~=column-table] > .TreeNode > .tree-node-container[data-rem-container-tags=col12] {
+  grid-column: span 12;
+}
+```
+
+引用块（Blockquote）
+--------------------
+
+> **微调 Blockquote样式**（灰色条条、灰色字体）
+
+![image-20210415010320133](img/image-20210415010320133.png)
+
+> 💡如果不明白代码的结构，从
+> library（https://hannesfrank.github.io/remnote-library/\#/library）
+> 里先引入原版的 Blockquote 再用下面的 `Code` 和 `Customization`
+> 进行替换
+
+Code：
+
+``` {.css}
+/* Style taken from Cato Minor: https://medium.com/better-programming/roamext-roam-extended-a-little-piece-of-code-with-mighty-power-a18184c0c5be */
+[data-rem-container-tags~="blockquote"] > div:first-child .rem-text > div {
+background-color: var(--quote-background-color, rgb(244, 242, 242));
+color:var(--quote-text-color, rgb(255, 204, 111));
+border-left: var(--quote-border-width) solid
+var(--quote-border-color, rgb(255, 204, 111));
+padding: 3px 11px;  
+}
+
+[data-rem-container-tags~="blockquotetree"] {
+background-color: var(--quote-background-color, rgb(244, 242, 242));
+color:var(--quote-text-color, rgb(255, 204, 111));
+border-left: var(--quote-border-width) solid
+var(--quote-border-color, rgb(255, 204, 111));
+margin-left: calc(-6px - var(--quote-border-width));
+padding: 3px 6px;
+}
+
+/* Reset background on selection. */
+.selected-rem [data-rem-container-tags~="blockquotetree"],
+.selected-rem
+    [data-rem-container-tags~="blockquote"]
+    > div:first-child
+.rem-text
+    > div,
+[data-rem-container-tags~="blockquotetree"].selected-rem,
+[data-rem-container-tags~="blockquote"].selected-rem
+    > div:first-child
+.rem-text
+    > div {
+/* The default selection color is #cce2ff. I altered it slightly to have blockquotes still visible on selection. */
+background-color: #dce2ff;
+}
+```
+
+Customization：
+
+``` {.css}
+:root {     
+--quote-background-color: rgb(255, 255, 255);     
+--quote-border-color: rgb(230, 230, 230);     
+--quote-text-color: rgb(150, 150, 150);      
+--quote-border-width: 5px; }
+```
+
+抬高 References 的位置
+----------------------
+
+> 有朋友嫌 reference 离内容太远，因此有了这个 CSS
+
+![img](img/F9RYX4Se_9_XMwZmhDZsvw)
+
+CSS:
+
+``` {.css}
+.rem-hierarchy-bottom {
+    height:100px; 
+}
+```
+
+动态彩虹字
+----------
+
+> 参考CSS：https://blog.csdn.net/ChauncyWu/article/details/90211880
+>
+> 动态彩虹字应用场景不明，或许可以用作广告位招租？洗剪吹了解一下
+> 💡一些需要**强提醒**的信息，用动态字可以很容易发现，或许是一种使用场景
+
+​ ![img](img/AmgrGEmkEYpwzQpD8EVsjw)
+
+> 可以自定义速度、方向、颜色。
+
+CSS：
+
+``` {.css}
+[data-rem-container-tags~="rainbow"] > div:first-child .rem-text > div {    
+    background-image: -webkit-linear-gradient(left, #147B96, #E6D205 25%, #147B96 50%, #E6D205 75%, #147B96);     
+    -webkit-text-fill-color: transparent;     
+    -webkit-background-clip: text;     
+    -webkit-background-size: 200% 100%;     
+    -webkit-animation:  maskedAnimation 1s infinite linear;     font-size: 18px; 
+} 
+@keyframes maskedAnimation {    
+    0% {     
+        background-position: 0 0;   
+    }   
+    100% {      
+        background-position: -100% 0;   
+    } 
+}
+```
+
+牺牲一种高亮颜色，获得一个删除线样式
+------------------------------------
+
+参考
+[修改高亮颜色](#修改高亮颜色)，将文本高亮转换为字体颜色的方式，**为某种高亮颜色配置CSS样式为删除线**，这里以紫色
+`purple` 为例
+
+​ ![img](img/eOEODMYx4Zh9mYDeLsyEJQ)
+
+CSS：
+
+     /* 牺牲一种高亮，获得一个删除线 */  
+     .highlight-color--purple {     
+     background-color: transparent!important;     
+     color: #aaa;     
+     text-decoration-line: line-through;     
+     }
+
+> ❗**因此引发的副作用：**
+>
+> 1.  一个设定，全局所有生效，**所有应用了高亮的区域**都会转变为删除线的样式
+> 2.  因为 background-color 被设为透明，悬浮栏中将无法正确显示颜色
+
+下划线重定义（加大下划线和文字间的距离）
+----------------------------------------
+
+**需求背景**：默认的下划线距离与文字的距离近👇，中文紧贴下划线，英文穿过下划线。
+
+​ ![img](img/KpBtYd4CIpxJfk4nS6r-wA)
+
+为了加大距离，我们将下划线样式重定义，得到如下效果👇
+
+​ ![img](img/SCDiYnTvok-H0CjLYDLTdA)
+
+CSS：
+
+``` {.css}
+.underline {    
+    /* 隐藏默认下划线*/     
+    text-decoration-line: none;
+    
+    /* 通过设置边框伪装成下划线 */  
+    border-bottom: 2px solid red;       
+    
+    /* 下划线和文字的距离 */     
+    padding-bottom: 1px;    
+} 
+```
+
+具体属性定义自行查询。
+
+> **💡提醒1**：因为**使用边框伪装为下划线**，所以如果**高亮**或者其他样式设置了**圆角**（border-radius），这个「下划线」就会弯起来，如下图的黄色高亮👇
+>
+> ​ ![img](img/llV9JKIw8xyYvoY2HdHBkA)
+>
+> **💡提醒2**：下面这段CSS也能达到同样的目的，但是**不能和加粗兼容**（显示效果为加粗的文字不显示下划线，原因不明）
+>
+> ``` {.css}
+> .underline {
+>     text-decoration: red solid underline;/* 只想增加文字和下划线的距离，不定制样式可删除本行 */
+>     text-underline-position: under;     
+> }
+> ```
+
+在预览和引用 portal 中隐藏别名 alias
+------------------------------------
+
+> 来源：<https://forum.remnote.io/t/declutter-aliases-show-them-only-when-needed/2854>
+
+举例：一个带别名的 Rem👇
+
+​ ![img](img/D0nD2_v39C0Uqc1JcQaLbw)
+
+默认情况下，将在预览和引用的 portal 中看到别名👇
+
+​ ![img](img/3yPHBNYg8IYdQLVN7rXeMg)
+
+使用 CSS 隐藏别名后👇
+
+​ ![img](img/lZwA2BSiczthlfe9bBbu0w)
+
+CSS:
+
+``` {.css}
+/* Hide aliases unless parent of the alias is zoomed in */
+.tree-node-container .tree-node-container .rem[data-rem-tags~="aliases"] {
+   display : none;
+}  
+
+/* Hide aliases also inside full hover preview of references */
+#document-hover-preview__popup .tree-node-container .rem[data-rem-tags~="aliases"] {
+display: none;
+}
+```
+
+侧边批注（通过打 Tag 实现）
+---------------------------
+
+> 从论坛 https://forum.remnote.io/t/sidenotes-or-marginnotes/1371
+> 中找到的进行样式修改
+
+打 Tag 前👇
+
+![img](img/NLu9qWn5rMw4X10VnkRo7A)
+
+通过打 Tag 进行侧边批注👇（一左一右两个tag：**sidenoteleft**
+**sidenoteright**）
+
+![img](img/O4hxcLWKOt097_O1MmMnnA)
+
+CSS：
+
+``` {.css}
+[data-rem-container-tags~="sidenoteleft"] {
+width: 40%;
+left: -50%;
+position: absolute;
+
+border-top:2px dotted #ddd;
+border-bottom:2px dotted #ddd;
+padding:10px 5px 15px 20px;
+background: #fbfbfb;
+border-radius:10px;
+}
+
+[data-rem-container-tags~="sidenoteright"] {
+width: 45%;
+right: -50%;
+position: absolute;
+
+border-top:2px dotted #ddd;
+border-bottom:2px dotted #ddd;
+padding:10px 5px 15px 20px;
+background: #fbfbfb;
+border-radius:10px;
+}
+```
