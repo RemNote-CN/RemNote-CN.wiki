@@ -1,11 +1,12 @@
 - **如何编辑RemNote知识库？**
     - 点击右上方Edit编辑、New Page添加新页面
     - 用markdown语法进行
-        - 添加链接组织结构可以用`[这里是标题](这里是某个页面、某个网页链接)`
-        - 大家可以尽量使用无序列表语法`- `进行知识库得构建
+        - 添加链接用`[这里是标题](这里是某个页面、某个网页链接)`
+            - 这个语法也可以用作手动反向链接，非常方便。
+        - 组织结构用无序列表语法`- `
             - 这样方便RemNote笔记爱好者们拷贝添加至RemNote
             - 你也可以从RemNote写好后用ctrl+shift+v粘贴到这，两边互相兼容
-- RemNote中文讨论小组
+- RemNote中文讨论小组（示范）
     - [首页](https://github.com/5eagull/RemNote-Chinese-chat-group)
     - [论坛页面](https://github.com/5eagull/RemNote-Chinese-chat-group/discussions)
     - [WIKI页面](https://github.com/5eagull/RemNote-Chinese-chat-group/wiki)
