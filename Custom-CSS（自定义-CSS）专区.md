@@ -3,4 +3,4 @@
 ---
 # 关于Custom CSS
 Custom CSS 是 RemNote 向客户提供👇  
-![Custom CSS](img/Custom CSS.png)
+![Custom CSS](img/Custom_CSS.png)
