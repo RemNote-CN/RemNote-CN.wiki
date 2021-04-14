@@ -1,3 +1,4 @@
+# RemNote中文讨论小组-wiki部分(RN知识库）
 - 🍭**如何编辑RemNote知识库？**
     - 点击右上方Edit编辑、New Page添加新页面
     - 用markdown语法进行
@@ -9,7 +10,7 @@
 - 🍈RemNote中文讨论小组（示范）
     - [首页](https://github.com/5eagull/RemNote-Chinese-chat-group)
     - [论坛页面](https://github.com/5eagull/RemNote-Chinese-chat-group/discussions)
-    - [WIKI页面(RN知识库)](https://github.com/5eagull/RemNote-Chinese-chat-group/wiki/%F0%9F%8C%B4RN%E7%9F%A5%E8%AF%86%E5%BA%93-HOME)
+    - [WIKI页面(RN知识库)](https://github.com/5eagull/RemNote-CN/wiki/Home)
 - 🍉欢迎RemNote的爱好者们参与构建
     - [如何搜索你需要的内容](https://github.com/5eagull/RemNote-Chinese-chat-group/discussions/12)
     - [如何添加图片](https://github.com/5eagull/RemNote-Chinese-chat-group/discussions/13)
