@@ -9,7 +9,7 @@
 - 🍈RemNote中文讨论小组（示范）
     - [首页](https://github.com/5eagull/RemNote-Chinese-chat-group)
     - [论坛页面](https://github.com/5eagull/RemNote-Chinese-chat-group/discussions)
-    - [WIKI页面](https://github.com/5eagull/RemNote-Chinese-chat-group/wiki)
+    - [WIKI页面](https://github.com/5eagull/RemNote-Chinese-chat-group/wiki/%F0%9F%8C%B4RN%E7%9F%A5%E8%AF%86%E5%BA%93-HOME)
 - 🍉欢迎RemNote的爱好者们参与构建
     - [如何搜索你需要的内容](https://github.com/5eagull/RemNote-Chinese-chat-group/discussions/12)
     - [如何添加图片](https://github.com/5eagull/RemNote-Chinese-chat-group/discussions/13)
