@@ -5,7 +5,7 @@
             - 这个语法也可以用作手动反向链接，非常方便。
         - 组织结构用无序列表语法`- `
             - 这样方便RemNote笔记爱好者们拷贝添加至RemNote
-            - 你也可以从RemNote写好后用ctrl+shift+v粘贴到这，两边互相兼容
+        - 最方便就算从RemNote写好后用ctrl+shift+v粘贴到这，两边互相兼容
 - RemNote中文讨论小组（示范）
     - [首页](https://github.com/5eagull/RemNote-Chinese-chat-group)
     - [论坛页面](https://github.com/5eagull/RemNote-Chinese-chat-group/discussions)
