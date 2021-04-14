@@ -1,6 +1,6 @@
 -   [关于 Custom CSS](#关于-custom-css)
     -   [Custom CSS 是什么](#custom-css-是什么)
-    -   [从哪里打开 Custom CSS](#从哪里打开-custom-css)
+    -   [Custom CSS 的入口](#custom-css-的入口)
     -   [Custom CSS 的使用](#custom-css-的使用)
     -   [Custom CSS 代码生效逻辑](#custom-css-代码生效逻辑)
     -   [关于本文档](#关于本文档)
