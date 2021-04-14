@@ -47,10 +47,10 @@ Custom CSS 是 RemNote 向客户提供的功能，通过自定义 CSS 能够改�
 
 ![Custom CSS](img/Custom_CSS.png)
 
-从哪里打开 Custom CSS
+Custom CSS 的入口
 ---------------------
 
-这里提供两种方法
+这里提供两种方法进入 Custom CSS
 
 1.  `Settings` → `Interface` → `Add Custom CSS`
 
