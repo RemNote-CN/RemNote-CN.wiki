@@ -17,6 +17,7 @@
         -   [更浅的高亮颜色（加圆角）](#更浅的高亮颜色加圆角)
         -   [更深的高亮颜色（加圆角）](#更深的高亮颜色加圆角)
     -   [修改高亮样式效果为改变文本颜色](#修改高亮样式效果为改变文本颜色)
+    -   [修改高亮样式效果为改变文本颜色（修改版）](#修改高亮样式效果为改变文本颜色修改版)
     -   [修改标题（H1 H2 H3）为居中](#修改标题h1-h2-h3为居中)
     -   [修改 Search Portal
         的背景为浅浅灰色](#修改-search-portal-的背景为浅浅灰色)
@@ -48,7 +49,7 @@ Custom CSS 是 RemNote 向客户提供的功能，通过自定义 CSS 能够改�
 ![Custom CSS](img/Custom_CSS.png)
 
 Custom CSS 的入口
----------------------
+-----------------
 
 这里提供两种方法进入 Custom CSS
 
@@ -188,6 +189,17 @@ background-color: #F1F1F1;
 }
 ```
 
+> **❗副作用**：无法显示标签的**整行高亮**，**行内高亮**不受影响
+>
+> **🌰例子**：该标签**行内高亮**为**红色**，**整行高亮**为**黄色**👇
+>
+> ![image-20210416171502824](img/image-20210416171502824.png)
+>
+> 启用修改标签底色后，标签所带的整行高亮消失，被标签的
+> `background-color` 属性覆盖👇
+>
+> ![image-20210416171251092](img/image-20210416171251092.png)
+
 隐藏标签的"X"
 -------------
 
@@ -300,7 +312,7 @@ padding-left: 20px!important;
 
 ### 更深的高亮颜色（加圆角）
 
- ![img](img/CV_dYfCxi3pHL5fTs4-P3w)
+![img](img/CV_dYfCxi3pHL5fTs4-P3w)
 
 CSS：
 
@@ -348,9 +360,11 @@ padding-left: 20px!important;
 修改高亮样式效果为改变文本颜色
 ------------------------------
 
+> 建议看 👉 [修改版](#修改高亮样式效果为改变文本颜色（修改版）)
+
 设置高亮时，显示为改变文本颜色**而不是**设置高亮标记（幕布的用户应该比较习惯这种给字体变颜色的样式）
 
- ![img](img/4-NGLsT9jFro6jIQAqCLig)
+![img](img/4-NGLsT9jFro6jIQAqCLig)
 
 CSS：
 
@@ -392,13 +406,129 @@ color:#8552a1;
 > **❗副作用**：悬浮栏的颜色通过属性 `background-color`
 > 识别，所以如果将**高亮替换成文本颜色**，将**无法正常显示颜色**👇，**暂时没有解决方案**。
 >
->  ![img](img/z87R6CW1oRWms-aue2Ienw)
+> ![img](img/z87R6CW1oRWms-aue2Ienw)
 
 > **💡该效果可以和自定义的高亮颜色同时生效**
 >
 > 如果加上自定义颜色👇（如果保留高亮，悬浮窗显示的颜色为高亮底色）
 >
->  ![img](img/6enafV4uKmgd98iqMmbv0g)
+> ![img](img/6enafV4uKmgd98iqMmbv0g)
+
+修改高亮样式效果为改变文本颜色（修改版）
+----------------------------------------
+
+> **🐛修正内容**：悬浮窗显示效果修正
+>
+> ![image-20210416205106242](img/image-20210416205106242.png)
+
+> **❗未解决问题**：
+>
+> 1.  **pdf 内**引用内容背景色为**默认颜色**（无法自定义）
+> 2.  **pdf 外**引用内容背景色**缺失**（透明）
+>
+> ![image-20210416205631923](img/image-20210416205631923.png)
+
+**效果展示**：
+
+![image-20210416210739877](img/image-20210416210739877.png)
+
+![image-20210416211052389](img/image-20210416211052389.png)
+
+**Code**：
+
+```css
+/* 清除高亮背景色*/
+.highlight-color--red,
+.highlight-color--orange,
+.highlight-color--yellow,
+.highlight-color--green,
+.highlight-color--blue,
+.highlight-color--purple 
+{
+    background-color:transparent;
+    }
+
+/* 标签加个外框 */
+.hierarchy-editor__tag-bar__tag {
+    border:1px solid #ddd;
+    }
+
+/* 文字颜色 */
+.highlight-color--red, .highlight-color--red>span {
+   color: var(--highlight-text-color-red);
+   }
+
+.highlight-color--orange, .highlight-color--orange>span {
+   color: var(--highlight-text-color-orange);
+   }
+
+.highlight-color--yellow, .highlight-color--yellow>span {
+   color: var(--highlight-text-color-yellow);
+   }
+
+.highlight-color--green, .highlight-color--green>span {
+   color: var(--highlight-text-color-green);
+   }
+
+.highlight-color--blue, .highlight-color--blue>span {
+   color: var(--highlight-text-color-blue);
+   }
+
+.highlight-color--purple, .highlight-color--purple>span {
+   color: var(--highlight-text-color-purple);
+   }
+
+/* 文本选中悬浮窗口加“A” */
+body>div.rich-text-editor__selected-text-menu>div>span:nth-child(11)>span::before, 
+body>div.rich-text-editor__selected-text-menu>div>span:nth-child(12)>span::before,
+body>div.rich-text-editor__selected-text-menu>div>span:nth-child(13)>span::before,
+body>div.rich-text-editor__selected-text-menu>div>span:nth-child(14)>span::before,
+body>div.rich-text-editor__selected-text-menu>div>span:nth-child(15)>span::before,
+body>div.rich-text-editor__selected-text-menu>div>span:nth-child(16)>span::before,
+body>div.rich-text-editor__selected-text-menu>div>span:nth-child(17)>span::before {
+   content: "A";
+   font-size:1.25em;
+   }
+
+/* “···”悬浮窗口加“A” */
+.hierarchy-editor__rem-menutoolbar-buttons>span:nth-child(1)>span::before,
+.hierarchy-editor__rem-menutoolbar-buttons>span:nth-child(2)>span::before,
+.hierarchy-editor__rem-menutoolbar-buttons>span:nth-child(3)>span::before,
+.hierarchy-editor__rem-menutoolbar-buttons>span:nth-child(4)>span::before,
+.hierarchy-editor__rem-menutoolbar-buttons>span:nth-child(5)>span::before,
+.hierarchy-editor__rem-menutoolbar-buttons>span:nth-child(6)>span::before,
+.hierarchy-editor__rem-menutoolbar-buttons>span:nth-child(7)>span::before {
+   content: "A";
+   font-size:1.25em;
+   }
+
+/* 修正pdf内高亮 */
+.rich-text-editor__selected-text-menu__doc-options>span:nth-child(4)>span {
+background:#ffdfe0;   }
+.rich-text-editor__selected-text-menu__doc-options>span:nth-child(5)>span {
+background:#f5cda8;   } 
+.rich-text-editor__selected-text-menu__doc-options>span:nth-child(6)>span {
+background:#faf5bf;   } 
+.rich-text-editor__selected-text-menu__doc-options>span:nth-child(7)>span {
+background:#bee6bd;   } 
+.rich-text-editor__selected-text-menu__doc-options>span:nth-child(8)>span {
+background:#d0d9fb;   } 
+.rich-text-editor__selected-text-menu__doc-options>span:nth-child(9)>span {
+background:#d9cce9;   } 
+```
+
+**Customization**：
+
+```css
+:root {
+--highlight-text-color-red: #c00000;
+--highlight-text-color-orange: #f15a22;
+--highlight-text-color-yellow: #ffd400;
+--highlight-text-color-green: #1d953f;
+--highlight-text-color-blue: #009ad6;
+--highlight-text-color-purple: #8552a1;
+}
+```
 
 修改标题（H1 H2 H3）为居中
 --------------------------
@@ -418,7 +548,7 @@ text-align: center;
 修改 Search Portal 的背景为浅浅灰色
 -----------------------------------
 
- ![img](img/MsnBHfVONeuwCEpPJVmJ_g)
+![img](img/MsnBHfVONeuwCEpPJVmJ_g)
 
 CSS：
 
@@ -453,7 +583,7 @@ height: inherit;
 修改引用的文本样式
 ------------------
 
- ![img](img/5LfAb4BmasD2_U4sJA2__g)
+![img](img/5LfAb4BmasD2_U4sJA2__g)
 
 CSS：
 
@@ -466,7 +596,7 @@ CSS：
 修改滚动条样式
 --------------
 
- ![img](img/kFJwhh6dBeMWAWVlNnfW5Q)
+![img](img/kFJwhh6dBeMWAWVlNnfW5Q)
 
 CSS：
 
@@ -502,7 +632,7 @@ RemNote Library 插件
 https://hannesfrank.github.io/remnote-library/\#/library
 里几个好用的插件👇
 
- ![img](img/ac1hKeP2axEWGmcjZHEXuw)
+![img](img/ac1hKeP2axEWGmcjZHEXuw)
 
 表格样式（Column Table）
 ------------------------
@@ -511,11 +641,11 @@ https://hannesfrank.github.io/remnote-library/\#/library
 
 **测试 Rem：**
 
- ![img](img/2QUr8HrjQJ8WgZIhzn2sTg)
+![img](img/2QUr8HrjQJ8WgZIhzn2sTg)
 
 **打上Tag后：**
 
- ![img](img/hKTo-d2ltV8yX08gUivo6w) CSS：
+![img](img/hKTo-d2ltV8yX08gUivo6w) CSS：
 
 ```css
 .tree-node-container[data-rem-container-tags~=column-table] > .TreeNode > .tree-node-container {
@@ -753,7 +883,7 @@ CSS:
 > 动态彩虹字应用场景不明，或许可以用作广告位招租？洗剪吹了解一下
 > 💡一些需要**强提醒**的信息，用动态字可以很容易发现，或许是一种使用场景
 
- ![img](img/AmgrGEmkEYpwzQpD8EVsjw)
+![img](img/AmgrGEmkEYpwzQpD8EVsjw)
 
 > 可以自定义速度、方向、颜色。
 
@@ -784,7 +914,7 @@ CSS：
 [修改高亮颜色](#修改高亮颜色)，将文本高亮转换为字体颜色的方式，**为某种高亮颜色配置CSS样式为删除线**，这里以紫色
 `purple` 为例
 
- ![img](img/eOEODMYx4Zh9mYDeLsyEJQ)
+![img](img/eOEODMYx4Zh9mYDeLsyEJQ)
 
 CSS：
 
@@ -807,11 +937,11 @@ CSS：
 
 **需求背景**：默认的下划线距离与文字的距离近👇，中文紧贴下划线，英文穿过下划线。
 
- ![img](img/KpBtYd4CIpxJfk4nS6r-wA)
+![img](img/KpBtYd4CIpxJfk4nS6r-wA)
 
 为了加大距离，我们将下划线样式重定义，得到如下效果👇
 
- ![img](img/SCDiYnTvok-H0CjLYDLTdA)
+![img](img/SCDiYnTvok-H0CjLYDLTdA)
 
 CSS：
 
@@ -832,7 +962,7 @@ CSS：
 
 > **💡提醒1**：因为**使用边框伪装为下划线**，所以如果**高亮**或者其他样式设置了**圆角**（border-radius），这个「下划线」就会弯起来，如下图的黄色高亮👇
 >
->  ![img](img/llV9JKIw8xyYvoY2HdHBkA)
+> ![img](img/llV9JKIw8xyYvoY2HdHBkA)
 >
 > **💡提醒2**：下面这段CSS也能达到同样的目的，但是**不能和加粗兼容**（显示效果为加粗的文字不显示下划线，原因不明）
 >
@@ -850,15 +980,15 @@ CSS：
 
 举例：一个带别名的 Rem👇
 
- ![img](img/D0nD2_v39C0Uqc1JcQaLbw)
+![img](img/D0nD2_v39C0Uqc1JcQaLbw)
 
 默认情况下，将在预览和引用的 portal 中看到别名👇
 
- ![img](img/3yPHBNYg8IYdQLVN7rXeMg)
+![img](img/3yPHBNYg8IYdQLVN7rXeMg)
 
 使用 CSS 隐藏别名后👇
 
- ![img](img/lZwA2BSiczthlfe9bBbu0w)
+![img](img/lZwA2BSiczthlfe9bBbu0w)
 
 CSS:
 
