@@ -530,6 +530,44 @@ background:#d9cce9;   }
 }
 ```
 
+> **💡使用以下代码段可定制 Tag 标签颜色**
+>
+> ```css
+> /* 标签黑色文字 */
+> .hierarchy-editor__tag-bar span {
+>     color: black;
+> }
+> 
+> /* 保留彩色Tag颜色 */
+> .hierarchy-editor__tag-bar .highlight-color--red {
+>     background-color: #ffdfe0;
+>     color: black;
+> }
+> .hierarchy-editor__tag-bar .highlight-color--orange {
+>     background-color: #f5cda8;
+>     color: black;
+> }
+> .hierarchy-editor__tag-bar .highlight-color--yellow {
+>     background-color: #faf5bf;
+>     color: black;
+> }
+> .hierarchy-editor__tag-bar .highlight-color--green {
+>     background-color: #bee6bd;
+>     color: black;
+> }
+> .hierarchy-editor__tag-bar .highlight-color--blue {
+>     background-color: #d0d9fb;
+>     color: black;
+> }
+> .hierarchy-editor__tag-bar .highlight-color--purple {
+>     background-color: #d9cce9;
+>     color: black;
+> }
+> ```
+>
+> **演示效果**：![image-20210416220449858](img/image-20210416220449858.png)
+
+
 修改标题（H1 H2 H3）为居中
 --------------------------
 
