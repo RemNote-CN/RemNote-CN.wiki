@@ -16,5 +16,7 @@
     - [如何添加图片](https://github.com/5eagull/RemNote-Chinese-chat-group/discussions/13)
 - RN社区活动与事务
     - [中文翻译协作](https://github.com/5eagull/RemNote-CN/discussions/15)
+- 功能主题
+    - [🎨Custom CSS（自定义 CSS）专区-高能](https://github.com/5eagull/RemNote-CN/wiki/Custom-CSS%EF%BC%88%E8%87%AA%E5%AE%9A%E4%B9%89-CSS%EF%BC%89%E4%B8%93%E5%8C%BA)
 
 
