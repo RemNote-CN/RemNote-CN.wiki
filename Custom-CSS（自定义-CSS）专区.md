@@ -16,8 +16,9 @@
     -   [修改高亮颜色](#修改高亮颜色)
         -   [更浅的高亮颜色（加圆角）](#更浅的高亮颜色加圆角)
         -   [更深的高亮颜色（加圆角）](#更深的高亮颜色加圆角)
-    -   [修改高亮样式效果为改变文本颜色](#修改高亮样式效果为改变文本颜色)
-    -   [修改高亮样式效果为改变文本颜色（修改版）](#修改高亮样式效果为改变文本颜色修改版)
+    -   [修改高亮样式效果为改变文本颜色v1.0](#修改高亮样式效果为改变文本颜色v1.0)
+    -   [修改高亮样式效果为改变文本颜色v2.0](#修改高亮样式效果为改变文本颜色v2.0)
+    -   [修改高亮样式效果为改变文本颜色v3.0](#修改高亮样式效果为改变文本颜色v3.0)
     -   [修改标题（H1 H2 H3）为居中](#修改标题h1-h2-h3为居中)
     -   [修改 Search Portal
         的背景为浅浅灰色](#修改-search-portal-的背景为浅浅灰色)
@@ -357,10 +358,15 @@ padding-left: 20px!important;
     }
 ```
 
-修改高亮样式效果为改变文本颜色
-------------------------------
+修改高亮样式效果为改变文本颜色v1.0
+----------------------------------
 
-> 建议看 👉 [修改版](#修改高亮样式效果为改变文本颜色（修改版）)
+> 建议从 `v1.0` 开始看文字部分，跳过代码部分，看到 `v3.0`
+> 会有更清晰的了解。
+>
+> 也可以直接看 👉 [v2.0](#修改高亮样式效果为改变文本颜色v2.0)，再用
+> [v3.0](#修改高亮样式效果为改变文本颜色v3.0)
+> 的修正代码。（花费时间都差不多）
 
 设置高亮时，显示为改变文本颜色**而不是**设置高亮标记（幕布的用户应该比较习惯这种给字体变颜色的样式）
 
@@ -414,8 +420,8 @@ color:#8552a1;
 >
 > ![img](img/6enafV4uKmgd98iqMmbv0g)
 
-修改高亮样式效果为改变文本颜色（修改版）
-----------------------------------------
+修改高亮样式效果为改变文本颜色v2.0
+----------------------------------
 
 > **🐛修正内容**：悬浮窗显示效果修正
 >
@@ -433,6 +439,8 @@ color:#8552a1;
 ![image-20210416210739877](img/image-20210416210739877.png)
 
 ![image-20210416211052389](img/image-20210416211052389.png)
+
+> **💡提醒：**修改 `Customization` 进行颜色自定义
 
 **Code**：
 
@@ -537,7 +545,7 @@ background:#d9cce9;   }
 > .hierarchy-editor__tag-bar span {
 >     color: black;
 > }
-> 
+>
 > /* 保留彩色Tag颜色 */
 > .hierarchy-editor__tag-bar .highlight-color--red {
 >     background-color: #ffdfe0;
@@ -567,6 +575,170 @@ background:#d9cce9;   }
 >
 > **演示效果**：![image-20210416220449858](img/image-20210416220449858.png)
 
+修改高亮样式效果为改变文本颜色v3.0
+----------------------------------
+
+> **🐛修正内容**：`v2.0` 中 pdf 内外背景色缺失问题
+>
+> ![image-20210417225944256](img/image-20210417225944256-1618671604034.png)
+>
+> **💡提醒**：未提及的内容请从 `v1.0` 开始看，这里只给出修正后完整代码。
+>
+> **另：**需要定制 Tag 标签颜色请看 `v2.0`
+> 后面的部分，这里不再重复给出代码块。
+
+**Code**：
+
+```css
+/* 清除高亮背景色*/
+.highlight-color--red,
+.highlight-color--orange,
+.highlight-color--yellow,
+.highlight-color--green,
+.highlight-color--blue,
+.highlight-color--purple 
+{
+    background-color:transparent;
+    }
+
+/* 标签加个外框 */
+.hierarchy-editor__tag-bar__tag {
+    border:1px solid #ddd;
+    }
+
+/* 文字颜色 */
+.highlight-color--red, .highlight-color--red>span {
+   color: var(--highlight-text-color-red);
+   }
+.highlight-color--orange, .highlight-color--orange>span {
+   color: var(--highlight-text-color-orange);
+   }
+.highlight-color--yellow, .highlight-color--yellow>span {
+   color: var(--highlight-text-color-yellow);
+   }
+
+.highlight-color--green, .highlight-color--green>span {
+   color: var(--highlight-text-color-green);
+   }
+.highlight-color--blue, .highlight-color--blue>span {
+   color: var(--highlight-text-color-blue);
+   }
+.highlight-color--purple, .highlight-color--purple>span {
+   color: var(--highlight-text-color-purple);
+   }
+
+/* 文本选中悬浮窗口加“A” */
+body>div.rich-text-editor__selected-text-menu>div>span:nth-child(11)>span::before, 
+body>div.rich-text-editor__selected-text-menu>div>span:nth-child(12)>span::before,
+body>div.rich-text-editor__selected-text-menu>div>span:nth-child(13)>span::before,
+body>div.rich-text-editor__selected-text-menu>div>span:nth-child(14)>span::before,
+body>div.rich-text-editor__selected-text-menu>div>span:nth-child(15)>span::before,
+body>div.rich-text-editor__selected-text-menu>div>span:nth-child(16)>span::before,
+body>div.rich-text-editor__selected-text-menu>div>span:nth-child(17)>span::before {
+   content: "A";
+   font-size:1.25em;
+   }
+
+/* “···”悬浮窗口加“A” */
+.hierarchy-editor__rem-menutoolbar-buttons>span:nth-child(1)>span::before,
+.hierarchy-editor__rem-menutoolbar-buttons>span:nth-child(2)>span::before,
+.hierarchy-editor__rem-menutoolbar-buttons>span:nth-child(3)>span::before,
+.hierarchy-editor__rem-menutoolbar-buttons>span:nth-child(4)>span::before,
+.hierarchy-editor__rem-menutoolbar-buttons>span:nth-child(5)>span::before,
+.hierarchy-editor__rem-menutoolbar-buttons>span:nth-child(6)>span::before,
+.hierarchy-editor__rem-menutoolbar-buttons>span:nth-child(7)>span::before {
+   content: "A";
+   font-size:1.25em;
+   }
+
+
+/* Rem中 pdf引用的高亮颜色 */
+.highlight-color--red .rem-reference--pdf-highlight {
+    background-color: var(--highlight-background-color-red);
+}
+.highlight-color--orange .rem-reference--pdf-highlight {
+    background-color: var(--highlight-background-color-orange);
+}
+.highlight-color--yellow .rem-reference--pdf-highlight {
+    background-color: var(--highlight-background-color-yellow);
+}
+.highlight-color--green .rem-reference--pdf-highlight {
+    background-color: var(--highlight-background-color-green);
+}
+.highlight-color--blue .rem-reference--pdf-highlight {
+    background-color: var(--highlight-background-color-blue);
+}
+.highlight-color--purple .rem-reference--pdf-highlight {
+    background-color: var(--highlight-background-color-purple);
+}
+
+/* pdf内 高亮颜色 */
+.pdf-viewer__highlight-container--red .Highlight__part {
+    background-color: var(--highlight-background-color-red);
+}
+.pdf-viewer__highlight-container--orange .Highlight__part {
+    background-color: var(--highlight-background-color-orange);
+}
+.pdf-viewer__highlight-container--yellow .Highlight__part {
+    background-color: var(--highlight-background-color-yellow);
+}
+.pdf-viewer__highlight-container--green .Highlight__part {
+    background-color: var(--highlight-background-color-green);
+}
+.pdf-viewer__highlight-container--blue .Highlight__part {
+    background-color: var(--highlight-background-color-blue);
+}
+.pdf-viewer__highlight-container--purple .Highlight__part {
+    background-color: var(--highlight-background-color-purple);
+}
+
+/* pdf内 悬浮窗显示颜色 */
+.rich-text-editor__selected-text-menu__doc-options>span:nth-child(4)>span {
+background:var(--highlight-background-color-red);   }
+.rich-text-editor__selected-text-menu__doc-options>span:nth-child(5)>span {
+background:var(--highlight-background-color-orange);   }    
+.rich-text-editor__selected-text-menu__doc-options>span:nth-child(6)>span {
+background:var(--highlight-background-color-yellow);    }   
+.rich-text-editor__selected-text-menu__doc-options>span:nth-child(7)>span {
+background:var(--highlight-background-color-green);    }    
+.rich-text-editor__selected-text-menu__doc-options>span:nth-child(8)>span {
+background:var(--highlight-background-color-blue);    } 
+.rich-text-editor__selected-text-menu__doc-options>span:nth-child(9)>span {
+background:var(--highlight-background-color-purple);    }   
+```
+
+**Customization**：
+
+```css
+:root {
+    /* 文本颜色 */
+    --highlight-text-color-red: #c00000;
+    --highlight-text-color-orange: #f15a22;
+    --highlight-text-color-yellow: #ffd400;
+    --highlight-text-color-green: #1d953f;
+    --highlight-text-color-blue: #009ad6;
+    --highlight-text-color-purple: #8552a1;
+
+    /* pdf高亮背景色 */
+    --highlight-background-color-red: #feeeed;
+    --highlight-background-color-orange: #ffecca;
+    --highlight-background-color-yellow: #ffffb7;
+    --highlight-background-color-green: #e7fbff;
+    --highlight-background-color-blue: #eafcd2;
+    --highlight-background-color-purple: #f4ecff;
+
+
+    /* 系统默认高亮色👇 */
+    /*
+    --highlight-background-color-red: #ffdfe0;
+    --highlight-background-color-orange: #f5cda8;
+    --highlight-background-color-yellow: #faf5bf;
+    --highlight-background-color-green: #bee6bd;
+    --highlight-background-color-blue: #d0d9fb;
+    --highlight-background-color-purple: #d9cce9;
+    */
+    }
+```
 
 修改标题（H1 H2 H3）为居中
 --------------------------
