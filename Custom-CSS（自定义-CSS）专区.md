@@ -16,9 +16,12 @@
     -   [修改高亮颜色](#修改高亮颜色)
         -   [更浅的高亮颜色（加圆角）](#更浅的高亮颜色加圆角)
         -   [更深的高亮颜色（加圆角）](#更深的高亮颜色加圆角)
-    -   [修改高亮样式效果为改变文本颜色 v1](#修改高亮样式效果为改变文本颜色 v1)
-    -   [修改高亮样式效果为改变文本颜色 v2](#修改高亮样式效果为改变文本颜色 v2)
-    -   [修改高亮样式效果为改变文本颜色 v3](#修改高亮样式效果为改变文本颜色 v3)
+    -   [修改高亮样式效果为改变文本颜色
+        v1](#修改高亮样式效果为改变文本颜色-v1)
+    -   [修改高亮样式效果为改变文本颜色
+        v2](#修改高亮样式效果为改变文本颜色-v2)
+    -   [修改高亮样式效果为改变文本颜色
+        v3](#修改高亮样式效果为改变文本颜色-v3)
     -   [修改标题（H1 H2 H3）为居中](#修改标题h1-h2-h3为居中)
     -   [修改 Search Portal
         的背景为浅浅灰色](#修改-search-portal-的背景为浅浅灰色)
@@ -119,7 +122,7 @@ CSS 片段
 
 CSS如下：
 
-```css
+``` css
 [data-rem-container-tags~="text-style"] > div:first-child .rem-text > div {         
     text-align:center;          
     font-size:40px;         
@@ -146,7 +149,7 @@ CSS如下：
 
 CSS：
 
-```css
+``` css
 .rem[data-rem-tagsw~="linethrough"]{
     color: #ccc;
     text-decoration-line: line-through;
@@ -162,7 +165,7 @@ CSS：
 
 CSS：
 
-```css
+``` css
 .QueueDesktop .Queue--big {
     height: calc(100vh - 200px);
     width: calc(100vw - 700px);
@@ -184,7 +187,7 @@ CSS：
 修改标签底色
 ------------
 
-```css
+``` css
 .hierarchy-editor__tag-bar__tag {             
 background-color: #F1F1F1; 
 }
@@ -206,7 +209,7 @@ background-color: #F1F1F1;
 
 移动到标签上时显示
 
-```css
+``` css
 /* 隐藏标签的X */
 .hierarchy-editor__tag-bar__tag .hierarchy-editor__tag-bar__tag__delete {display: none}
 .hierarchy-editor__tag-bar__tag:hover .hierarchy-editor__tag-bar__tag__delete {display: inline}
@@ -219,7 +222,7 @@ background-color: #F1F1F1;
 
 CSS：
 
-```css
+``` css
 /* 界面字体基准大小 */
 body {font-size:1em;}
 
@@ -270,7 +273,7 @@ body {font-size:1em;}
 
 CSS：
 
-```css
+``` css
 .highlight-color--red {
 background-color: #feeeed;
 padding: 0px 5px;
@@ -317,7 +320,7 @@ padding-left: 20px!important;
 
 CSS：
 
-```css
+``` css
 .highlight-color--red {
 background-color: #ffb6b6;
 padding: 0px 5px;
@@ -359,12 +362,12 @@ padding-left: 20px!important;
 ```
 
 修改高亮样式效果为改变文本颜色 v1
-----------------------------------
+---------------------------------
 
 > 建议从 `v1.0` 开始看文字部分，跳过代码部分，看到 `v3.0`
 > 会有更清晰的了解。
 >
-> 也可以直接看 👉 [v2](#修改高亮样式效果为改变文本颜色 v2)，再用 [v3](#修改高亮样式效果为改变文本颜色 v3) 的修正代码。（花费时间都差不多）
+> 也可以直接看 `v2.0`，再用 `v3.0` 的修正代码。（花费时间都差不多）
 
 设置高亮时，显示为改变文本颜色**而不是**设置高亮标记（幕布的用户应该比较习惯这种给字体变颜色的样式）
 
@@ -372,7 +375,7 @@ padding-left: 20px!important;
 
 CSS：
 
-```css
+``` css
 .highlight-color--red {
 background-color: transparent;
 color:#c00000;
@@ -419,7 +422,7 @@ color:#8552a1;
 > ![img](img/6enafV4uKmgd98iqMmbv0g)
 
 修改高亮样式效果为改变文本颜色 v2
-----------------------------------
+---------------------------------
 
 > **🐛修正内容**：悬浮窗显示效果修正
 >
@@ -442,7 +445,7 @@ color:#8552a1;
 
 **Code**：
 
-```css
+``` css
 /* 清除高亮背景色*/
 .highlight-color--red,
 .highlight-color--orange,
@@ -525,7 +528,7 @@ background:#d9cce9;   }
 
 **Customization**：
 
-```css
+``` css
 :root {
 --highlight-text-color-red: #c00000;
 --highlight-text-color-orange: #f15a22;
@@ -536,9 +539,9 @@ background:#d9cce9;   }
 }
 ```
 
-> **💡使用以下代码段可定制 Tag 标签颜色**
+> **💡补充：**使用以下代码段可定制 Tag 标签颜色
 >
-> ```css
+> ``` css
 > /* 标签黑色文字 */
 > .hierarchy-editor__tag-bar span {
 >     color: black;
@@ -574,7 +577,7 @@ background:#d9cce9;   }
 > **演示效果**：![image-20210416220449858](img/image-20210416220449858.png)
 
 修改高亮样式效果为改变文本颜色 v3
-----------------------------------
+---------------------------------
 
 > **🐛修正内容**：`v2.0` 中 pdf 内外背景色缺失问题
 >
@@ -583,11 +586,11 @@ background:#d9cce9;   }
 > **💡提醒**：未提及的内容请从 `v1.0` 开始看，这里只给出修正后完整代码。
 >
 > **另：**需要定制 Tag 标签颜色请看 `v2.0`
-> 后面的部分，这里不再重复给出代码块。
+> 后面的补充部分，这里不再重复给出代码块。
 
 **Code**：
 
-```css
+``` css
 /* 清除高亮背景色*/
 .highlight-color--red,
 .highlight-color--orange,
@@ -707,7 +710,7 @@ background:var(--highlight-background-color-purple);    }
 
 **Customization**：
 
-```css
+``` css
 :root {
     /* 文本颜色 */
     --highlight-text-color-red: #c00000;
@@ -741,7 +744,7 @@ background:var(--highlight-background-color-purple);    }
 修改标题（H1 H2 H3）为居中
 --------------------------
 
-```css
+``` css
 .rem-header--1{
 text-align: center;
 }
@@ -760,7 +763,7 @@ text-align: center;
 
 CSS：
 
-```css
+``` css
 #hierarchy-editor .isSearchResult {
 background-color: #F9F9F9;
 border-radius: 5px; 
@@ -777,7 +780,7 @@ breadcrumbs 显示范围缩小为 10% 触发后恢复全高 100%
 
 CSS：
 
-```css
+``` css
 /* Reduce the  height of thinking trail to just 10% */
 #thinking-trail-history, #thinking-trail-history__container  { 
 height: 10%; 
@@ -795,7 +798,7 @@ height: inherit;
 
 CSS：
 
-```css
+``` css
 .quote{
     color:#0216c9;
     background-color: #f5f5ef; }
@@ -808,7 +811,7 @@ CSS：
 
 CSS：
 
-```css
+``` css
  /*scrollbar config*/
 
 /* width */
@@ -855,7 +858,7 @@ https://hannesfrank.github.io/remnote-library/\#/library
 
 ![img](img/hKTo-d2ltV8yX08gUivo6w) CSS：
 
-```css
+``` css
 .tree-node-container[data-rem-container-tags~=column-table] > .TreeNode > .tree-node-container {
 border: 1px solid black;
   }
@@ -917,7 +920,7 @@ Column-Table 修改版，支持标签定义宽距
 
 CSS：
 
-```css
+``` css
 .tree-node-container[data-rem-container-tags~=column-table] > .TreeNode > .tree-node-container {
   border: 1px solid black;
 }
@@ -1022,7 +1025,7 @@ CSS：
 
 Code：
 
-```css
+``` css
 /* Style taken from Cato Minor: https://medium.com/better-programming/roamext-roam-extended-a-little-piece-of-code-with-mighty-power-a18184c0c5be */
 [data-rem-container-tags~="blockquote"] > div:first-child .rem-text > div {
 background-color: var(--quote-background-color, rgb(244, 242, 242));
@@ -1060,7 +1063,7 @@ background-color: #dce2ff;
 
 Customization：
 
-```css
+``` css
 :root {     
 --quote-background-color: rgb(255, 255, 255);     
 --quote-border-color: rgb(230, 230, 230);     
@@ -1077,7 +1080,7 @@ Customization：
 
 CSS:
 
-```css
+``` css
 .rem-hierarchy-bottom {
     height:100px; 
 }
@@ -1097,7 +1100,7 @@ CSS:
 
 CSS：
 
-```css
+``` css
 [data-rem-container-tags~="rainbow"] > div:first-child .rem-text > div {    
     background-image: -webkit-linear-gradient(left, #147B96, #E6D205 25%, #147B96 50%, #E6D205 75%, #147B96);     
     -webkit-text-fill-color: transparent;     
@@ -1126,7 +1129,7 @@ CSS：
 
 CSS：
 
-```css
+``` css
  /* 牺牲一种高亮，获得一个删除线 */  
  .highlight-color--purple {     
  background-color: transparent!important;     
@@ -1153,7 +1156,7 @@ CSS：
 
 CSS：
 
-```css
+``` css
 .underline {    
     /* 隐藏默认下划线*/     
     text-decoration-line: none;
@@ -1174,7 +1177,7 @@ CSS：
 >
 > **💡提醒2**：下面这段CSS也能达到同样的目的，但是**不能和加粗兼容**（显示效果为加粗的文字不显示下划线，原因不明）
 >
-> ```css
+> ``` css
 > .underline {
 >     text-decoration: red solid underline;/* 只想增加文字和下划线的距离，不定制样式可删除本行 */
 >     text-underline-position: under;     
@@ -1200,7 +1203,7 @@ CSS：
 
 CSS:
 
-```css
+``` css
 /* Hide aliases unless parent of the alias is zoomed in */
 .tree-node-container .tree-node-container .rem[data-rem-tags~="aliases"] {
    display : none;
@@ -1229,7 +1232,7 @@ display: none;
 
 CSS：
 
-```css
+``` css
 [data-rem-container-tags~="sidenoteleft"] {
 width: 40%;
 left: -50%;
