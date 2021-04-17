@@ -1,9 +1,10 @@
+-   [关于本文档](#关于本文档)
+    -   [协作方式](#协作方式)
 -   [关于 Custom CSS](#关于-custom-css)
     -   [Custom CSS 是什么](#custom-css-是什么)
     -   [Custom CSS 的入口](#custom-css-的入口)
     -   [Custom CSS 的使用](#custom-css-的使用)
     -   [Custom CSS 代码生效逻辑](#custom-css-代码生效逻辑)
-    -   [关于本文档](#关于本文档)
 -   [CSS 片段](#css-片段)
     -   [通过 CSS Tag 修改单个 Rem
         的文本样式](#通过-css-tag-修改单个-rem-的文本样式)
@@ -40,20 +41,39 @@
     -   [在预览和引用 portal 中隐藏别名
         alias](#在预览和引用-portal-中隐藏别名-alias)
     -   [侧边批注（通过打 Tag 实现）](#侧边批注通过打-tag-实现)
+-   [CSS 主题](#css-主题)
+    -   [Light Blue Theme（示例）](#light-blue-theme示例)
 
-关于 Custom CSS
-===============
+# 关于本文档
 
-Custom CSS 是什么
------------------
+本文档提供的 CSS
+代码片段，**互相之间可能存在冲突**，请按需使用并自行判断是否冲突。CSS
+代码来源为 [Remnote论坛](https://forum.remnote.io/)、[RemNote
+Library](https://hannesfrank.github.io/remnote-library/#/library)、群内分享和自行编写。建议使用者对
+CSS 有一些基本的了解。
+
+## 协作方式
+
+本文档都是 CSS
+代码片段，直接在文档内添加内容即可，文档内容以**二级标题**为基准，有需要可以再细分到三级标题。
+
+本文档使用 `pandoc`
+进行**格式化**和**目录生成**，命令：`pandoc -s --toc .Target.md -o .Target.md`
+
+> 由于 pandoc 目前似乎存在一些bug，所以更建议手动添加或不添加目录。
+
+也可以自行在目录**手动添加目录项**，只要显示效果正常即可，懒得添加目录的，也可以等待他人重新生成目录。
+
+# 关于 Custom CSS
+
+## Custom CSS 是什么
 
 Custom CSS 是 RemNote 向客户提供的功能，通过自定义 CSS 能够改变 RemNote
 的界面样式并实现一些 RemNote 未提供的功能
 
 ![Custom CSS](img/Custom_CSS.png)
 
-Custom CSS 的入口
------------------
+## Custom CSS 的入口
 
 这里提供两种方法进入 Custom CSS
 
@@ -65,15 +85,13 @@ Custom CSS 的入口
 2.  快捷键 `Ctrl` + `P` 打开搜索框 → 输入`Custom CSS` 搜索，进入 Custom
     CSS 文档页面
 
-    ![image-20210414231316799](img/image-20210414231316799.png)
+![image-20210414231316799](img/image-20210414231316799.png)
 
-Custom CSS 的使用
------------------
+## Custom CSS 的使用
 
 懒得写，待补充😅 \#TODO
 
-Custom CSS 代码生效逻辑
------------------------
+## Custom CSS 代码生效逻辑
 
 一些朋友刚开始使用 **Custom CSS**
 代码的时候可能会因为界面是英文的而没有注意到一些使用提示👇
@@ -92,8 +110,8 @@ Custom CSS 代码生效逻辑
 **💡举个例子**：
 
 这是一段示例
-CSS，作用为**将所有文本的颜色都改为红色**（请避免使用这种糟糕的代码）。目前这段代码的**上级
-Rem**（即"Red Text"）是被勾选的（即 TODO
+CSS，作用为**将所有文本的颜色都改为红色**（请避免使用这种糟糕的代码）。目前这段代码的**上级Rem**（即"Red
+Text"）是被勾选的（即 TODO
 状态为"finished"）可以看到，目前这段代码未生效。👇
 
 ![CSS 未生效](img/UaUEZaESMeYYoGbpNt5zaA)
@@ -102,19 +120,9 @@ Rem**（即"Red Text"）是被勾选的（即 TODO
 
 ![CSS 已生效](img/iyDwMNR_g0eGIy6-UP9lXg)
 
-关于本文档
-----------
+# CSS 片段
 
-本文档提供的为CSS代码片段，**互相之间可能存在冲突**，请按需使用并自行判断是否冲突。CSS
-代码来源为 [Remnote论坛](https://forum.remnote.io/)、[RemNote
-Library](https://hannesfrank.github.io/remnote-library/#/library)、群内分享和自行编写。建议使用者对
-CSS 有一些基本的了解。
-
-CSS 片段
-========
-
-通过 CSS Tag 修改单个 Rem 的文本样式
-------------------------------------
+## 通过 CSS Tag 修改单个 Rem 的文本样式
 
 以下示例代码对单个 Rem 进行了字体的样式修改
 
@@ -142,8 +150,7 @@ CSS如下：
 > 2.  对应Tag名中的空格用连字符（减号）代替
 > 3.  好像还有一个，忘了，待补充 \#TODO
 
-通过 CSS Tag 为当前 Rem 添加删除线
-----------------------------------
+## 通过 CSS Tag 为当前 Rem 添加删除线
 
 ![img](img/lX6UQ4pltgdamhUvhCMMeA)
 
@@ -156,8 +163,7 @@ CSS：
 }
 ```
 
-修改复习窗口大小
-----------------
+## 修改复习窗口大小
 
 原本的复习窗口即使放大了也太小，从论坛找到一个，改小了一点
 
@@ -184,8 +190,7 @@ CSS：
 }
 ```
 
-修改标签底色
-------------
+## 修改标签底色
 
 ``` css
 .hierarchy-editor__tag-bar__tag {             
@@ -204,8 +209,7 @@ background-color: #F1F1F1;
 >
 > ![image-20210416171251092](img/image-20210416171251092.png)
 
-隐藏标签的"X"
--------------
+## 隐藏标签的"X"
 
 移动到标签上时显示
 
@@ -215,8 +219,7 @@ background-color: #F1F1F1;
 .hierarchy-editor__tag-bar__tag:hover .hierarchy-editor__tag-bar__tag__delete {display: inline}
 ```
 
-修改界面文本样式
-----------------
+## 修改界面文本样式
 
 ![img](img/-s8WZEqiAn0AJH3tgbrj3A)
 
@@ -257,13 +260,12 @@ body {font-size:1em;}
 > **💡补充**：如有需要，可添加 `line-height` 属性调整行间距，添加
 > `font-family` 为不同样式设置不同字体。
 
-修改高亮颜色
-------------
+## 修改高亮颜色
 
 > 虽然在配置 CSS
-> 时我们发现高亮都是有对应的颜色名的（red、orange、yellow、blue、green、purple），但在悬浮的选择窗口中会根据实际配置的
+> 时我们发现高亮都是有对应的颜色名的（`red`、`orange`、`yellow`、`blue`、`green`、`purple`），但在悬浮的选择窗口中会根据实际配置的
 > `background-color` 属性所对应的颜色显示，名称统一是
-> Highlight，所以不用担心出现选择错颜色的问题
+> `Highlight`，所以不用担心出现选择错颜色的问题
 >
 > ![img](img/2T7rUbEiylbTc2O51B12GQ)
 
@@ -361,8 +363,7 @@ padding-left: 20px!important;
     }
 ```
 
-修改高亮样式效果为改变文本颜色 v1
----------------------------------
+## 修改高亮样式效果为改变文本颜色 v1
 
 > 建议从 `v1.0` 开始看文字部分，跳过代码部分，看到 `v3.0`
 > 会有更清晰的了解。
@@ -421,8 +422,7 @@ color:#8552a1;
 >
 > ![img](img/6enafV4uKmgd98iqMmbv0g)
 
-修改高亮样式效果为改变文本颜色 v2
----------------------------------
+## 修改高亮样式效果为改变文本颜色 v2
 
 > **🐛修正内容**：悬浮窗显示效果修正
 >
@@ -576,8 +576,7 @@ background:#d9cce9;   }
 >
 > **演示效果**：![image-20210416220449858](img/image-20210416220449858.png)
 
-修改高亮样式效果为改变文本颜色 v3
----------------------------------
+## 修改高亮样式效果为改变文本颜色 v3
 
 > **🐛修正内容**：`v2.0` 中 pdf 内外背景色缺失问题
 >
@@ -741,8 +740,7 @@ background:var(--highlight-background-color-purple);    }
     }
 ```
 
-修改标题（H1 H2 H3）为居中
---------------------------
+## 修改标题（H1 H2 H3）为居中
 
 ``` css
 .rem-header--1{
@@ -756,8 +754,7 @@ text-align: center;
 }
 ```
 
-修改 Search Portal 的背景为浅浅灰色
------------------------------------
+## 修改 Search Portal 的背景为浅浅灰色
 
 ![img](img/MsnBHfVONeuwCEpPJVmJ_g)
 
@@ -770,8 +767,7 @@ border-radius: 5px;
     }
 ```
 
-缩小 breadcrumbs 触发高度
--------------------------
+## 缩小 breadcrumbs 触发高度
 
 breadcrumbs 显示范围缩小为 10% 触发后恢复全高 100%
 
@@ -791,8 +787,7 @@ height: inherit;
 }
 ```
 
-修改引用的文本样式
-------------------
+## 修改引用的文本样式
 
 ![img](img/5LfAb4BmasD2_U4sJA2__g)
 
@@ -804,8 +799,7 @@ CSS：
     background-color: #f5f5ef; }
 ```
 
-修改滚动条样式
---------------
+## 修改滚动条样式
 
 ![img](img/kFJwhh6dBeMWAWVlNnfW5Q)
 
@@ -836,8 +830,7 @@ background: #ccc;
 }
 ```
 
-RemNote Library 插件
---------------------
+## RemNote Library 插件
 
 以下是 RemNote Library
 https://hannesfrank.github.io/remnote-library/\#/library
@@ -845,8 +838,7 @@ https://hannesfrank.github.io/remnote-library/\#/library
 
 ![img](img/ac1hKeP2axEWGmcjZHEXuw)
 
-表格样式（Column Table）
-------------------------
+## 表格样式（Column Table）
 
 > Column Table 在library找不到了，可能是从论坛找的，这里给一份
 
@@ -913,8 +905,7 @@ grid-column: 6;
   }
 ```
 
-Column-Table 修改版，支持标签定义宽距
--------------------------------------
+## Column-Table 修改版，支持标签定义宽距
 
 ![img](img/7O1UQiI9j4WDLTuMPofq0w)
 
@@ -1011,17 +1002,15 @@ CSS：
 }
 ```
 
-引用块（Blockquote）
---------------------
+## 引用块（Blockquote）
 
 > **微调 Blockquote样式**（灰色条条、灰色字体）
 
 ![image-20210415010320133](img/image-20210415010320133.png)
 
 > 💡如果不明白代码的结构，从
-> library（https://hannesfrank.github.io/remnote-library/\#/library）
-> 里先引入原版的 Blockquote 再用下面的 `Code` 和 `Customization`
-> 进行替换
+> library（https://hannesfrank.github.io/remnote-library/\#/library）里先引入原版的
+> Blockquote 再用下面的 `Code` 和 `Customization` 进行替换
 
 Code：
 
@@ -1071,8 +1060,7 @@ Customization：
 --quote-border-width: 5px; }
 ```
 
-抬高 References 的位置
-----------------------
+## 抬高 References 的位置
 
 > 有朋友嫌 reference 离内容太远，因此有了这个 CSS
 
@@ -1086,8 +1074,7 @@ CSS:
 }
 ```
 
-动态彩虹字
-----------
+## 动态彩虹字
 
 > 参考CSS：https://blog.csdn.net/ChauncyWu/article/details/90211880
 >
@@ -1118,8 +1105,7 @@ CSS：
 }
 ```
 
-牺牲一种高亮颜色，获得一个删除线样式
-------------------------------------
+## 牺牲一种高亮颜色，获得一个删除线样式
 
 参考
 [修改高亮颜色](#修改高亮颜色)，将文本高亮转换为字体颜色的方式，**为某种高亮颜色配置CSS样式为删除线**，这里以紫色
@@ -1143,8 +1129,7 @@ CSS：
 > 1.  一个设定，全局所有生效，**所有应用了高亮的区域**都会转变为删除线的样式
 > 2.  因为 background-color 被设为透明，悬浮栏中将无法正确显示颜色
 
-下划线重定义（加大下划线和文字间的距离）
-----------------------------------------
+## 下划线重定义（加大下划线和文字间的距离）
 
 **需求背景**：默认的下划线距离与文字的距离近👇，中文紧贴下划线，英文穿过下划线。
 
@@ -1184,8 +1169,7 @@ CSS：
 > }
 > ```
 
-在预览和引用 portal 中隐藏别名 alias
-------------------------------------
+## 在预览和引用 portal 中隐藏别名 alias
 
 > 来源：<https://forum.remnote.io/t/declutter-aliases-show-them-only-when-needed/2854>
 
@@ -1215,8 +1199,7 @@ display: none;
 }
 ```
 
-侧边批注（通过打 Tag 实现）
----------------------------
+## 侧边批注（通过打 Tag 实现）
 
 > 从论坛 https://forum.remnote.io/t/sidenotes-or-marginnotes/1371
 > 中找到的进行样式修改
@@ -1257,3 +1240,14 @@ background: #fbfbfb;
 border-radius:10px;
 }
 ```
+
+# CSS 主题
+
+> 目前 RemNote 主题较少，存在 Bug、兼容性问题，且不便于通过 Wiki
+> 分享（代码量太大），通过链接+图片方式分享即可，下面给出一个例子🌰
+
+## Light Blue Theme（示例）
+
+https://github.com/ethomasv/RemNoteTheme（示例，有 Bug）
+
+![image-20210418013632600](img/image-20210418013632600.png)
