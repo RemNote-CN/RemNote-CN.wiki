@@ -41,6 +41,7 @@
     -   [在预览和引用 portal 中隐藏别名
         alias](#在预览和引用-portal-中隐藏别名-alias)
     -   [侧边批注（通过打 Tag 实现）](#侧边批注通过打-tag-实现)
+    -   [修改引用 Rem Reference 样式（竖线及文本）](#修改引用-Rem-Reference-样式竖线及文本)
 -   [CSS 主题](#css-主题)
     -   [Light Blue Theme（示例）](#light-blue-theme示例)
 
@@ -61,6 +62,16 @@ CSS 有一些基本的了解。
 进行**格式化**和**目录生成**，命令：`pandoc -s --toc .Target.md -o .Target.md`
 
 > 由于 pandoc 目前似乎存在一些bug，所以更建议手动添加或不添加目录。
+>
+> 已知问题如下：
+>
+> 1. 一些英文后接空格的情况下，会产生**软换行**
+>
+> 2. 生成的目录在 Typora 中无法正常跳转（GitHub 及VS Code 中正常）
+>
+> 3. ```code
+>    ​``` css 会被转化为 ```{.css}
+>    ```
 
 也可以自行在目录**手动添加目录项**，只要显示效果正常即可，懒得添加目录的，也可以等待他人重新生成目录。
 
@@ -1238,6 +1249,29 @@ border-bottom:2px dotted #ddd;
 padding:10px 5px 15px 20px;
 background: #fbfbfb;
 border-radius:10px;
+}
+```
+
+## 修改引用 Rem Reference 样式（竖线及文本）
+
+默认样式：![image-20210418190815694](img/image-20210418190815694.png)
+
+修改后样式：![image-20210418190855553](img/image-20210418190855553.png)
+
+> **💡**具体样式请自定义，给出的代码块只作为示例
+
+CSS：
+
+``` css
+/* Reference前的“|” */
+.rem-indented-indicator {    
+    color:green;
+    /* display:none;*/ 👈去掉注释，隐藏竖线
+}
+/* Reference文本*/
+.rem-reference {
+	color:red;
+	border:2px solid #ddd;
 }
 ```
 
