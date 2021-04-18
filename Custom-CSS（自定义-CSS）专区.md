@@ -59,7 +59,7 @@ CSS 有一些基本的了解。
 代码片段，直接在文档内添加内容即可，文档内容以**二级标题**为基准，有需要可以再细分到三级标题。
 
 本文档使用 `pandoc`
-进行**格式化**和**目录生成**，命令：`pandoc -s --toc .Target.md -o .Target.md`
+进行**格式化**和**目录生成**，命令：`pandoc -s --toc Target.md -o Target.md`
 
 > 由于 pandoc 目前似乎存在一些bug，所以更建议手动添加或不添加目录。
 >
@@ -438,6 +438,8 @@ color:#8552a1;
 > **🐛修正内容**：悬浮窗显示效果修正
 >
 > ![image-20210416205106242](img/image-20210416205106242.png)
+>
+> **💡**随着这一效果的修正，另外一个样式 [牺牲一种高亮颜色，获得一个删除线样式](#牺牲一种高亮颜色获得一个删除线样式) 的缺陷也得以解决
 
 > **❗未解决问题**：
 >
@@ -1129,16 +1131,38 @@ CSS：
 ``` css
  /* 牺牲一种高亮，获得一个删除线 */  
  .highlight-color--purple {     
- background-color: transparent!important;     
- color: #aaa;     
- text-decoration-line: line-through;     
+     background-color: transparent!important;     
+     color: #aaa;     
+     text-decoration-line: line-through;     
  }
 ```
 
-> ❗**因此引发的副作用：**
+> ❗**因此引发的副作用：**（**💡已修正**）
 >
 > 1.  一个设定，全局所有生效，**所有应用了高亮的区域**都会转变为删除线的样式
 > 2.  因为 background-color 被设为透明，悬浮栏中将无法正确显示颜色
+
+👆修正效果：
+
+![image-20210418194015876](img/image-20210418194015876.png)
+
+修正 CSS：
+
+```css
+/* 文本悬浮窗加“A” */
+body>div.rich-text-editor__selected-text-menu>div>span:nth-child(16)>span::before {
+    content: "A";
+}
+/* ···悬浮窗加“A” */
+.hierarchy-editor__rem-menutoolbar-buttons>span:nth-child(6)>span::before {
+    content: "A";
+}
+```
+
+> 这里没有给出 pdf 的修正部分，请参考 [修改高亮样式效果为改变文本颜色
+> v3](#修改高亮样式效果为改变文本颜色-v3) 自行定义
+
+
 
 ## 下划线重定义（加大下划线和文字间的距离）
 
