@@ -1248,6 +1248,7 @@ border-radius:10px;
 
 ## Light Blue Theme（示例）
 
-https://github.com/ethomasv/RemNoteTheme（示例，有 Bug）
+[https://github.com/ethomasv/RemNoteTheme](https://github.com/ethomasv/RemNoteTheme)
+（示例，有 Bug）
 
 ![image-20210418013632600](img/image-20210418013632600.png)
