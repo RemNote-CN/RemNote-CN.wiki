@@ -43,6 +43,7 @@
         alias](#在预览和引用-portal-中隐藏别名-alias)
     -   [侧边批注（通过打 Tag 实现）](#侧边批注通过打-tag-实现)
     -   [修改引用 Rem Reference 样式（竖线及文本）](#修改引用-Rem-Reference-样式竖线及文本)
+    -   [修改多窗口模式的窗口样式（节约窗口空间）](#修改多窗口模式的窗口样式节约窗口空间)
 -   [CSS 主题](#css-主题)
     -   [Light Blue Theme（示例）](#light-blue-theme示例)
 
@@ -1321,6 +1322,67 @@ CSS：
 	border:2px solid #ddd;
 }
 ```
+
+## 修改多窗口模式的窗口样式（节约窗口空间）
+
+**使用前提**：
+
+1. 版本要求，更新 Version 1.3.8 后
+2. 功能开启，`Settings` → `Labs` → `Windowed Panes`
+
+**默认官方样式**，窗口空间占用较大👇
+
+![image-20210505003231783](img/image-20210505003231783.png)
+
+**应用 CSS 后**，节约了一些窗口空间，鼠标移动到右上角时，显示窗口功能按钮👇
+
+![image-20210505003508852](img/image-20210505003508852.png)
+
+CSS：
+
+```css
+.mosaic-tile .mosaic-window-toolbar .mosaic-window-controls.bp3-button-group > button {
+  padding: 2px;
+  background: #fff;
+  border: 0;
+  cursor: pointer;
+}
+.mosaic-tile .mosaic-window-toolbar {
+  position: absolute;
+  right: 8px;
+  top: 4px;
+  box-shadow: 0 0 10px -3px rgb(0 0 0 / 55%), 0 0 1px 0px rgb(0 0 0 / 55%) !important;
+  opacity: 0;
+  width: 50px;
+}
+.mosaic-tile .mosaic-window-toolbar:hover {
+  opacity: 1;
+  width: unset;
+}
+.mosaic-tile .mosaic-window-toolbar .mosaic-window-title {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding-left: 8px;
+}
+.mosaic-tile .mosaic-window-toolbar .mosaic-window-title::before {
+  content: "\f0b2";
+  display: inline-block;
+  opacity: 1;
+  margin: 0 0.25rem 0 0;
+  width: 1.18em;
+  height: 1em;
+  font-family: Icons;
+  font-style: normal;
+  font-weight: 400;
+  text-decoration: inherit;
+  text-align: center;
+  font-size: 1em;
+  color: rgb(116, 120, 120);
+}
+```
+
+
 
 # CSS 主题
 
