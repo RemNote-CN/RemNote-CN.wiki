@@ -28,7 +28,7 @@
         的背景为浅浅灰色](#修改-search-portal-的背景为浅浅灰色)
     -   [缩小 breadcrumbs 触发高度](#缩小-breadcrumbs-触发高度)
     -   [修改引用的文本样式](#修改引用的文本样式)
-    -   [修改滚动条样式](#修改滚动条样式)
+    -   [修改滚动条样式（缩小宽度）](#修改滚动条样式缩小宽度)
     -   [RemNote Library 插件](#remnote-library-插件)
     -   [表格样式（Column Table）](#表格样式column-table)
     -   [Column-Table
@@ -814,7 +814,7 @@ CSS：
     background-color: #f5f5ef; }
 ```
 
-## 修改滚动条样式
+## 修改滚动条样式（缩小宽度）
 
 ![img](img/kFJwhh6dBeMWAWVlNnfW5Q)
 
@@ -1382,7 +1382,8 @@ CSS：
 }
 ```
 
-
+> 💡建议配合 [缩小滚动条样式](#修改滚动条样式缩小宽度) 使用
+>
 
 # CSS 主题
 
