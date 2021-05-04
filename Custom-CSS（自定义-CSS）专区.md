@@ -43,6 +43,7 @@
         alias](#在预览和引用-portal-中隐藏别名-alias)
     -   [侧边批注（通过打 Tag 实现）](#侧边批注通过打-tag-实现)
     -   [修改引用 Rem Reference 样式（竖线及文本）](#修改引用-Rem-Reference-样式竖线及文本)
+    -   [隐藏引用 Rem Reference 的父级 Rem 名](#隐藏引用-Rem-Reference-的父级-Rem-名)
     -   [修改多窗口模式的窗口样式（节约窗口空间）](#修改多窗口模式的窗口样式节约窗口空间)
 -   [CSS 主题](#css-主题)
     -   [Light Blue Theme（示例）](#light-blue-theme示例)
@@ -1308,7 +1309,7 @@ border-radius:10px;
 
 > **💡**具体样式请自定义，给出的代码块只作为示例
 
-CSS：
+示例 CSS：
 
 ``` css
 /* Reference前的“|” */
@@ -1322,6 +1323,42 @@ CSS：
 	border:2px solid #ddd;
 }
 ```
+
+💡只需要隐藏**引用（Rem Reference ）**前的竖线，使用这段 CSS 即可：
+
+```css
+.rem-indented-indicator {    
+    display:none;
+}
+```
+
+## 隐藏引用 Rem Reference 的父级 Rem 名
+
+**需求背景**：在进行使用引用（Rem Reference）时，可能在一些情况下会出现父级 Rem 名（即存在一个包含父级 Rem 名的路径）
+
+默认显示：![image-20210505035021738](img/image-20210505035021738.png) 
+
+隐藏后：![image-20210505035637806](img/image-20210505035637806.png)
+
+这一情形的触发条件可能是**父级 Rem 的名称长度小于等于2**、**存在引用的循环嵌套**或是其他未知情形，总之如果需要隐藏这些内容，则可以采用以下 CSS：
+
+```css
+/* 隐藏Reference前的“|” */
+.rem-indented-indicator {    
+    display:none;
+}
+
+/* 隐藏父级Rem名 */
+.rem-reference.button.rem-reference-link .gray {    
+    display : none; 
+}
+/* 隐藏间隔的“>” */
+.rem-reference.button.rem-reference-link .join-arrow {    
+    display : none; 
+}
+```
+
+
 
 ## 修改多窗口模式的窗口样式（节约窗口空间）
 
@@ -1382,8 +1419,7 @@ CSS：
 }
 ```
 
-> 💡建议配合 [缩小滚动条样式](#修改滚动条样式缩小宽度) 使用
->
+> 💡建议配合 [缩小滚动条样式](#修改滚动条样式缩小宽度) 使用
 
 # CSS 主题
 
