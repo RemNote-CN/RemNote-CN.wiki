@@ -43,7 +43,7 @@
         alias](#在预览和引用-portal-中隐藏别名-alias)
     -   [侧边批注（通过打 Tag 实现）](#侧边批注通过打-tag-实现)
     -   [修改引用 Rem Reference 样式（竖线及文本）](#修改引用-Rem-Reference-样式竖线及文本)
-    -   [在引用 Rem Reference 前后添加方括号 [[]]](#在引用-Rem-Reference-前后添加方括号-[[]])
+    -   [在引用 Rem Reference 前后添加方括号 [[ ]]](#在引用-Rem-Reference-前后添加方括号-[[-]])
     -   [隐藏引用 Rem Reference 的父级 Rem 名](#隐藏引用-Rem-Reference-的父级-Rem-名)
     -   [修改多窗口模式的窗口样式（节约窗口空间）](#修改多窗口模式的窗口样式节约窗口空间)
 -   [CSS 主题](#css-主题)
