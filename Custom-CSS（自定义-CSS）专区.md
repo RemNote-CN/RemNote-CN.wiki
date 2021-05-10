@@ -27,7 +27,7 @@
     -   [修改 Search Portal
         的背景为浅浅灰色](#修改-search-portal-的背景为浅浅灰色)
     -   [缩小 breadcrumbs 触发高度](#缩小-breadcrumbs-触发高度)
-    -   [修改引用的文本样式](#修改引用的文本样式)
+    -   [修改引用 Quote 的文本样式](#修改引用-Quote-的文本样式)
     -   [修改滚动条样式（缩小宽度）](#修改滚动条样式缩小宽度)
     -   [RemNote Library 插件](#remnote-library-插件)
     -   [表格样式（Column Table）](#表格样式column-table)
@@ -43,6 +43,7 @@
         alias](#在预览和引用-portal-中隐藏别名-alias)
     -   [侧边批注（通过打 Tag 实现）](#侧边批注通过打-tag-实现)
     -   [修改引用 Rem Reference 样式（竖线及文本）](#修改引用-Rem-Reference-样式竖线及文本)
+    -   [在引用 Rem Reference 前后添加方括号 [[]]](#在引用-Rem-Reference-前后添加方括号-[[]])
     -   [隐藏引用 Rem Reference 的父级 Rem 名](#隐藏引用-Rem-Reference-的父级-Rem-名)
     -   [修改多窗口模式的窗口样式（节约窗口空间）](#修改多窗口模式的窗口样式节约窗口空间)
 -   [CSS 主题](#css-主题)
@@ -803,7 +804,7 @@ height: inherit;
 }
 ```
 
-## 修改引用的文本样式
+## 修改引用 Quote 的文本样式
 
 ![img](img/5LfAb4BmasD2_U4sJA2__g)
 
@@ -1331,6 +1332,32 @@ border-radius:10px;
     display:none;
 }
 ```
+
+## 在引用 Rem Reference 前后添加方括号 [[ ]]
+
+样式效果：![image-20210510193812218](img/image-20210510193812218.png)
+
+在其他一些双链软件中，通常将引用 Reference 以方括号包裹。RemNote 的方案是在前方加入一个 `|`，如果不习惯这种样式，希望得到与其他软件保持一致的视觉效果，可使用以下 CSS 代码段得到图示效果。
+
+```css
+/* 隐藏Reference前的“|” */
+.rem-indented-indicator {    
+    display:none;
+}
+
+/* Reference文本 前 */
+.rem-reference:before {
+	content:"[[";
+	color:#ddd;
+}
+/* Reference文本 后 */
+.rem-reference:after {
+	content:"]]";
+	color:#ddd;
+}
+```
+
+
 
 ## 隐藏引用 Rem Reference 的父级 Rem 名
 
