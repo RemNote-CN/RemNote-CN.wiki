@@ -17,6 +17,8 @@
     -   [修改高亮颜色](#修改高亮颜色)
         -   [更浅的高亮颜色（加圆角）](#更浅的高亮颜色加圆角)
         -   [更深的高亮颜色（加圆角）](#更深的高亮颜色加圆角)
+        -   [修改高亮样式效果为彩色下划线](#修改高亮样式效果为彩色下划线)
+        -   [修改高亮颜色为渐变色](#修改高亮颜色为渐变色)
     -   [修改高亮样式效果为改变文本颜色
         v1](#修改高亮样式效果为改变文本颜色-v1)
     -   [修改高亮样式效果为改变文本颜色
@@ -224,6 +226,48 @@ background-color: #F1F1F1;
 >
 > ![image-20210416171251092](img/image-20210416171251092.png)
 
+这里给出一段完整的示例：
+
+```css
+ /* 标签黑色文字 */
+.hierarchy-editor__tag-bar span {
+    color: black;
+}
+
+/* 保留彩色Tag颜色 */
+.hierarchy-editor__tag-bar .highlight-color--red {
+    background-color: #ffdfe0;
+    color: black;
+}
+
+.hierarchy-editor__tag-bar .highlight-color--orange {
+    background-color: #f5cda8;
+    color: black;
+}
+
+.hierarchy-editor__tag-bar .highlight-color--yellow {
+    background-color: #faf5bf;
+    color: black;
+}
+
+.hierarchy-editor__tag-bar .highlight-color--green {
+    background-color: #bee6bd;
+    color: black;
+}
+
+.hierarchy-editor__tag-bar .highlight-color--blue {
+    background-color: #d0d9fb;
+    color: black;
+}
+
+.hierarchy-editor__tag-bar .highlight-color--purple {
+    background-color: #d9cce9;
+    color: black;
+}
+```
+
+
+
 ## 隐藏标签的"X"
 
 移动到标签上时显示
@@ -377,6 +421,436 @@ border-radius: 10px;
 padding-left: 20px!important;
     }
 ```
+
+
+
+## 修改高亮样式效果为彩色下划线
+
+![colorful underline](img/colorful underline.gif)
+
+> **💡**如图所示，光标聚焦的当前行高亮会恢复全高，具体原因不明，把 CSS 里的 `,
+> .highlight-color--颜色>span` 就可以解决，个人觉得有一定的实用性，因此予以保留。
+
+Code：
+
+```css
+/* 清除高亮背景色*/
+
+.highlight-color--red,
+.highlight-color--orange,
+.highlight-color--yellow,
+.highlight-color--green,
+.highlight-color--blue,
+.highlight-color--purple {
+    background-color: transparent;
+    border-radius: 5px;
+    background-position: 0 100%;
+    background-size: 100% 35%;
+    background-repeat: no-repeat;
+}
+
+
+/* 文字彩色下划线 */
+
+.highlight-color--red,
+.highlight-color--red>span{
+    background-image: linear-gradient(var(--highlight-underline-color-red), var(--highlight-underline-color-red));
+}
+
+.highlight-color--orange,
+.highlight-color--orange>span {
+    background-image: linear-gradient(var(--highlight-underline-color-orange), var(--highlight-underline-color-orange));
+}
+
+.highlight-color--yellow,
+.highlight-color--yellow>span {
+    background-image: linear-gradient(var(--highlight-underline-color-yellow), var(--highlight-underline-color-yellow));
+}
+
+.highlight-color--green,
+.highlight-color--green>span {
+    background-image: linear-gradient(var(--highlight-underline-color-green), var(--highlight-underline-color-green));
+}
+
+.highlight-color--blue,
+.highlight-color--blue>span {
+    background-image: linear-gradient(var(--highlight-underline-color-blue), var(--highlight-underline-color-blue));
+}
+
+.highlight-color--purple,
+.highlight-color--purple>span {
+    background-image: linear-gradient(var(--highlight-underline-color-purple), var(--highlight-underline-color-purple));
+}
+
+
+/* 文本选中悬浮窗口加“A” */
+
+body>div.rich-text-editor__selected-text-menu>div>span:nth-child(11)>span::before,
+body>div.rich-text-editor__selected-text-menu>div>span:nth-child(12)>span::before,
+body>div.rich-text-editor__selected-text-menu>div>span:nth-child(13)>span::before,
+body>div.rich-text-editor__selected-text-menu>div>span:nth-child(14)>span::before,
+body>div.rich-text-editor__selected-text-menu>div>span:nth-child(15)>span::before,
+body>div.rich-text-editor__selected-text-menu>div>span:nth-child(16)>span::before,
+body>div.rich-text-editor__selected-text-menu>div>span:nth-child(17)>span::before {
+    content: "A";
+    font-size: 1.25em;
+}
+
+
+/* “···”悬浮窗口加“A” */
+
+.hierarchy-editor__rem-menutoolbar-buttons>span:nth-child(1)>span::before,
+.hierarchy-editor__rem-menutoolbar-buttons>span:nth-child(2)>span::before,
+.hierarchy-editor__rem-menutoolbar-buttons>span:nth-child(3)>span::before,
+.hierarchy-editor__rem-menutoolbar-buttons>span:nth-child(4)>span::before,
+.hierarchy-editor__rem-menutoolbar-buttons>span:nth-child(5)>span::before,
+.hierarchy-editor__rem-menutoolbar-buttons>span:nth-child(6)>span::before,
+.hierarchy-editor__rem-menutoolbar-buttons>span:nth-child(7)>span::before {
+    content: "A";
+    font-size: 1.25em;
+}
+
+
+/* Rem中 pdf引用的高亮颜色 */
+
+.highlight-color--red .rem-reference--pdf-highlight {
+    background-color: var(--highlight-background-color-red);
+}
+
+.highlight-color--orange .rem-reference--pdf-highlight {
+    background-color: var(--highlight-background-color-orange);
+}
+
+.highlight-color--yellow .rem-reference--pdf-highlight {
+    background-color: var(--highlight-background-color-yellow);
+}
+
+.highlight-color--green .rem-reference--pdf-highlight {
+    background-color: var(--highlight-background-color-green);
+}
+
+.highlight-color--blue .rem-reference--pdf-highlight {
+    background-color: var(--highlight-background-color-blue);
+}
+
+.highlight-color--purple .rem-reference--pdf-highlight {
+    background-color: var(--highlight-background-color-purple);
+}
+
+
+/* pdf内 高亮颜色 */
+
+.pdf-viewer__highlight-container--red .Highlight__part {
+    background-color: var(--highlight-background-color-red);
+}
+
+.pdf-viewer__highlight-container--orange .Highlight__part {
+    background-color: var(--highlight-background-color-orange);
+}
+
+.pdf-viewer__highlight-container--yellow .Highlight__part {
+    background-color: var(--highlight-background-color-yellow);
+}
+
+.pdf-viewer__highlight-container--green .Highlight__part {
+    background-color: var(--highlight-background-color-green);
+}
+
+.pdf-viewer__highlight-container--blue .Highlight__part {
+    background-color: var(--highlight-background-color-blue);
+}
+
+.pdf-viewer__highlight-container--purple .Highlight__part {
+    background-color: var(--highlight-background-color-purple);
+}
+
+
+/* pdf内 悬浮窗显示颜色 */
+
+.rich-text-editor__selected-text-menu__doc-options>span:nth-child(4)>span {
+    background: var(--highlight-background-color-red);
+}
+
+.rich-text-editor__selected-text-menu__doc-options>span:nth-child(5)>span {
+    background: var(--highlight-background-color-orange);
+}
+
+.rich-text-editor__selected-text-menu__doc-options>span:nth-child(6)>span {
+    background: var(--highlight-background-color-yellow);
+}
+
+.rich-text-editor__selected-text-menu__doc-options>span:nth-child(7)>span {
+    background: var(--highlight-background-color-green);
+}
+
+.rich-text-editor__selected-text-menu__doc-options>span:nth-child(8)>span {
+    background: var(--highlight-background-color-blue);
+}
+
+.rich-text-editor__selected-text-menu__doc-options>span:nth-child(9)>span {
+    background: var(--highlight-background-color-purple);
+}
+```
+
+Customization：
+
+```css
+:root {
+    /* 文本颜色 */
+    --highlight-underline-color-red: #FCD6D4;
+    --highlight-underline-color-orange: #FFBF52;
+    --highlight-underline-color-yellow: #FFE21D;
+    --highlight-underline-color-green: #D3FAA3;
+    --highlight-underline-color-blue: #CCF6FF;
+    --highlight-underline-color-purple: #E4D1FF;
+    
+    /* pdf高亮背景色 */
+    --highlight-background-color-red: #feeeed;
+    --highlight-background-color-orange: #ffecca;
+    --highlight-background-color-yellow: #ffffb7;
+    --highlight-background-color-green: #e7fbff;
+    --highlight-background-color-blue: #eafcd2;
+    --highlight-background-color-purple: #f4ecff;
+    
+    /* 系统默认高亮色👇 */
+    /*
+    --highlight-background-color-red: #ffdfe0;
+    --highlight-background-color-orange: #f5cda8;
+    --highlight-background-color-yellow: #faf5bf;
+    --highlight-background-color-green: #bee6bd;
+    --highlight-background-color-blue: #d0d9fb;
+    --highlight-background-color-purple: #d9cce9;
+    */
+}
+```
+
+为了风格统一，这里给出灰色的下划线方案（由于高亮和下划线还是有区别的，并不是十分建议使用）：
+
+```css
+/* 下划线 */
+.underline {
+	/* 隐藏默认下划线*/
+    text-decoration-line: none;
+
+    background-color: transparent;
+    border-radius: 5px;
+    background-position: 0 100%;
+    background-size: 100% 35%;
+    background-repeat: no-repeat;
+    background-image: linear-gradient(#ccc,#ccc);
+} 
+```
+
+> **💡**若有需要，可以配合 [修改标签底色](#修改标签底色) 使用
+
+## 修改高亮颜色为渐变色
+
+![image-20210512235924010](img/image-20210512235924010.png)
+
+Code：
+
+```css
+/* 清除高亮背景色*/
+
+.highlight-color--red,
+.highlight-color--orange,
+.highlight-color--yellow,
+.highlight-color--green,
+.highlight-color--blue,
+.highlight-color--purple {
+    background-color: transparent;
+    border-radius: 5px;
+    background-position: 0 100%;
+    background-size: 100% 70%;
+    background-repeat: no-repeat;
+}
+
+
+/* 文字彩色下划线 */
+
+.highlight-color--red,
+.highlight-color--red>span {
+    background-image: linear-gradient(white, var(--highlight-underline-color-red));
+}
+
+.highlight-color--orange,
+.highlight-color--orange>span {
+    background-image: linear-gradient(white, var(--highlight-underline-color-orange));
+}
+
+.highlight-color--yellow,
+.highlight-color--yellow>span {
+    background-image: linear-gradient(white, var(--highlight-underline-color-yellow));
+}
+
+.highlight-color--green,
+.highlight-color--green>span {
+    background-image: linear-gradient(white, var(--highlight-underline-color-green));
+}
+
+.highlight-color--blue,
+.highlight-color--blue>span {
+    background-image: linear-gradient(white, var(--highlight-underline-color-blue));
+}
+
+.highlight-color--purple,
+.highlight-color--purple>span {
+    background-image: linear-gradient(white, var(--highlight-underline-color-purple));
+}
+
+
+/* 文本选中悬浮窗口加“A” */
+
+body>div.rich-text-editor__selected-text-menu>div>span:nth-child(11)>span::before,
+body>div.rich-text-editor__selected-text-menu>div>span:nth-child(12)>span::before,
+body>div.rich-text-editor__selected-text-menu>div>span:nth-child(13)>span::before,
+body>div.rich-text-editor__selected-text-menu>div>span:nth-child(14)>span::before,
+body>div.rich-text-editor__selected-text-menu>div>span:nth-child(15)>span::before,
+body>div.rich-text-editor__selected-text-menu>div>span:nth-child(16)>span::before,
+body>div.rich-text-editor__selected-text-menu>div>span:nth-child(17)>span::before {
+    content: "A";
+    font-size: 1.25em;
+}
+
+
+/* “···”悬浮窗口加“A” */
+
+.hierarchy-editor__rem-menutoolbar-buttons>span:nth-child(1)>span::before,
+.hierarchy-editor__rem-menutoolbar-buttons>span:nth-child(2)>span::before,
+.hierarchy-editor__rem-menutoolbar-buttons>span:nth-child(3)>span::before,
+.hierarchy-editor__rem-menutoolbar-buttons>span:nth-child(4)>span::before,
+.hierarchy-editor__rem-menutoolbar-buttons>span:nth-child(5)>span::before,
+.hierarchy-editor__rem-menutoolbar-buttons>span:nth-child(6)>span::before,
+.hierarchy-editor__rem-menutoolbar-buttons>span:nth-child(7)>span::before {
+    content: "A";
+    font-size: 1.25em;
+}
+
+
+/* Rem中 pdf引用的高亮颜色 */
+
+.highlight-color--red .rem-reference--pdf-highlight {
+    background-color: var(--highlight-background-color-red);
+}
+
+.highlight-color--orange .rem-reference--pdf-highlight {
+    background-color: var(--highlight-background-color-orange);
+}
+
+.highlight-color--yellow .rem-reference--pdf-highlight {
+    background-color: var(--highlight-background-color-yellow);
+}
+
+.highlight-color--green .rem-reference--pdf-highlight {
+    background-color: var(--highlight-background-color-green);
+}
+
+.highlight-color--blue .rem-reference--pdf-highlight {
+    background-color: var(--highlight-background-color-blue);
+}
+
+.highlight-color--purple .rem-reference--pdf-highlight {
+    background-color: var(--highlight-background-color-purple);
+}
+
+
+/* pdf内 高亮颜色 */
+
+.pdf-viewer__highlight-container--red .Highlight__part {
+    background-color: var(--highlight-background-color-red);
+}
+
+.pdf-viewer__highlight-container--orange .Highlight__part {
+    background-color: var(--highlight-background-color-orange);
+}
+
+.pdf-viewer__highlight-container--yellow .Highlight__part {
+    background-color: var(--highlight-background-color-yellow);
+}
+
+.pdf-viewer__highlight-container--green .Highlight__part {
+    background-color: var(--highlight-background-color-green);
+}
+
+.pdf-viewer__highlight-container--blue .Highlight__part {
+    background-color: var(--highlight-background-color-blue);
+}
+
+.pdf-viewer__highlight-container--purple .Highlight__part {
+    background-color: var(--highlight-background-color-purple);
+}
+
+
+/* pdf内 悬浮窗显示颜色 */
+
+.rich-text-editor__selected-text-menu__doc-options>span:nth-child(4)>span {
+    background: var(--highlight-background-color-red);
+}
+
+.rich-text-editor__selected-text-menu__doc-options>span:nth-child(5)>span {
+    background: var(--highlight-background-color-orange);
+}
+
+.rich-text-editor__selected-text-menu__doc-options>span:nth-child(6)>span {
+    background: var(--highlight-background-color-yellow);
+}
+
+.rich-text-editor__selected-text-menu__doc-options>span:nth-child(7)>span {
+    background: var(--highlight-background-color-green);
+}
+
+.rich-text-editor__selected-text-menu__doc-options>span:nth-child(8)>span {
+    background: var(--highlight-background-color-blue);
+}
+
+.rich-text-editor__selected-text-menu__doc-options>span:nth-child(9)>span {
+    background: var(--highlight-background-color-purple);
+}
+```
+
+Customization：
+
+```css
+:root {
+    /* 文本颜色 */
+    --highlight-underline-color-red: #FCD6D4;
+    --highlight-underline-color-orange: #FFBF52;
+    --highlight-underline-color-yellow: #FFE21D;
+    --highlight-underline-color-green: #D3FAA3;
+    --highlight-underline-color-blue: #CCF6FF;
+    --highlight-underline-color-purple: #E4D1FF;
+
+    /* pdf高亮背景色 */
+    --highlight-background-color-red: #feeeed;
+    --highlight-background-color-orange: #ffecca;
+    --highlight-background-color-yellow: #ffffb7;
+    --highlight-background-color-green: #e7fbff;
+    --highlight-background-color-blue: #eafcd2;
+    --highlight-background-color-purple: #f4ecff;
+    
+    /* 系统默认高亮色👇 */
+    /*     --highlight-background-color-red: #ffdfe0;     --highlight-background-color-orange: #f5cda8;     --highlight-background-color-yellow: #faf5bf;     --highlight-background-color-green: #bee6bd;     --highlight-background-color-blue: #d0d9fb;     --highlight-background-color-purple: #d9cce9;     */
+} 
+```
+
+为了风格统一，这里给出下划线的灰色方案（由于高亮和下划线还是有区别的，并不是十分建议使用）：
+
+```css
+/* 下划线 */
+
+.underline {
+    /* 隐藏默认下划线*/
+    text-decoration-line: none;
+    background-color: transparent;
+    border-radius: 5px;
+    background-position: 0 100%;
+    background-size: 100% 70%;
+    background-repeat: no-repeat;
+    background-image: linear-gradient(white, #ccc);
+}
+```
+
+> **💡**若有需要，可以配合 [修改标签底色](#修改标签底色) 使用
 
 ## 修改高亮样式效果为改变文本颜色 v1
 
