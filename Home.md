@@ -15,6 +15,7 @@
     - [如何搜索你需要的内容](https://github.com/5eagull/RemNote-Chinese-chat-group/discussions/12)
     - [如何添加图片](https://github.com/5eagull/RemNote-Chinese-chat-group/discussions/13)
 - RN社区活动与事务
+    - [中文RemNote官方帮助文档](https://github.com/RemNote-CN/RemNote-CN/discussions/28 )
     - [中文翻译协作](https://github.com/5eagull/RemNote-CN/discussions/15)
     - [RN中文翻译协作2](https://github.com/TimKingNF/RemNote-Tutorials-Translated)
         - [中文RemNote官方帮助文档](https://github.com/5eagull/RemNote-CN/discussions/28)
