@@ -11,9 +11,10 @@
     -   [通过 CSS Tag 为当前 Rem
         添加删除线](#通过-css-tag-为当前-rem-添加删除线)
     -   [修改复习窗口大小](#修改复习窗口大小)
+    -   [修改复习窗口文本样式](#修改复习窗口文本样式)
     -   [修改标签底色](#修改标签底色)
     -   [隐藏标签的"X"](#隐藏标签的x)
-    -   [修改界面文本样式](#修改界面文本样式)
+    -   [修改 Rem 文本样式](#修改-Rem-文本样式)
     -   [修改高亮颜色](#修改高亮颜色)
         -   [更浅的高亮颜色（加圆角）](#更浅的高亮颜色加圆角)
         -   [更深的高亮颜色（加圆角）](#更深的高亮颜色加圆角)
@@ -207,6 +208,51 @@ CSS：
 }
 ```
 
+## 修改复习窗口文本样式
+
+修改内容：
+
+1. 增大展示窗口和回答窗口的字体大小
+2. 修改修正提示的高亮颜色
+3. 增大下划线间距
+
+默认：
+
+![image-20210515092733100](img/image-20210515092733100.png)
+
+修改后：
+
+![image-20210515092315074](img/image-20210515092315074.png)
+
+CSS：
+
+```css
+/* 上面展示的文本 */
+.spacedRepetition .spaced-repetition__prompt .indented-rem {
+    font-size: 1.02em;/* 稍微修改就差别很大，具体原因不明 */
+}
+
+/* 回答窗口文本 */
+#QueueTypeAnswerBoxContainer #QueueTypeAnswerBox {
+    font-size: 1.5em;
+}
+
+/* 回答窗口修正提示文本-增加 */
+#QueueTypeAnswerBoxContainer #QueueTypeAnswerBox ins {
+    background-color: #ACF2BD;
+    text-underline-position: under; 
+}
+
+/* 回答窗口修正提示文本-删除 */
+#QueueTypeAnswerBoxContainer #QueueTypeAnswerBox del {
+    background-color: #FDB8C0;
+}
+```
+
+> **💡**：可以直接使用 `text-decoration-line: none;` 隐藏下划线和删除线
+
+
+
 ## 修改标签底色
 
 ``` css
@@ -278,7 +324,7 @@ background-color: #F1F1F1;
 .hierarchy-editor__tag-bar__tag:hover .hierarchy-editor__tag-bar__tag__delete {display: inline}
 ```
 
-## 修改界面文本样式
+## 修改 Rem 文本样式
 
 ![img](img/-s8WZEqiAn0AJH3tgbrj3A)
 
