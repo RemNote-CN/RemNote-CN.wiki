@@ -1370,7 +1370,7 @@ background: #ccc;
 ## RemNote Library 插件
 
 以下是 RemNote Library
-https://hannesfrank.github.io/remnote-library/\#/library
+https://hannesfrank.github.io/remnote-library
 里几个好用的插件👇
 
 ![img](img/ac1hKeP2axEWGmcjZHEXuw)
@@ -1596,6 +1596,23 @@ Customization：
 --quote-text-color: rgb(150, 150, 150);      
 --quote-border-width: 5px; }
 ```
+
+> 💡和 [侧边批注](#侧边批注通过打-tag-实现) 类似，添加以下代码段使标签收缩为一个圆点，移动到标签上时完整显示。
+
+```css
+/* 标签收缩到一个圆点 */
+[data-rem-container-tags~="blockquotetree"] .hierarchy-editor__tag-bar__tag .hierarchy-editor__tag-bar__tag__delete, [data-rem-container-tags~="blockquote"] .hierarchy-editor__tag-bar__tag .hierarchy-editor__tag-bar__tag__delete {display: inline;}
+
+[data-rem-container-tags~="blockquotetree"] .hierarchy-editor__tag-bar__tag, [data-rem-container-tags~="blockquote"] .hierarchy-editor__tag-bar__tag {    
+   
+	padding: 6px 3px; 		
+	font-size: 0px;/* 隐藏tag文字 */          
+               
+}
+[data-rem-container-tags~="blockquotetree"] .hierarchy-editor__tag-bar__tag:hover, [data-rem-container-tags~="blockquote"] .hierarchy-editor__tag-bar__tag:hover {font-size: 1em;}
+```
+
+
 
 ## 抬高 References 的位置
 
