@@ -1597,7 +1597,9 @@ Customization：
 --quote-border-width: 5px; }
 ```
 
-> 💡和 [侧边批注](#侧边批注通过打-tag-实现) 类似，添加以下代码段使标签收缩为一个圆点，移动到标签上时完整显示。
+> 💡添加以下代码段，使标签收缩为一个圆点，移动到标签上时完整显示。
+>
+> ![image-20210516142919869](img/image-20210516142919869.png)  👉  ![image-20210516142935922](img/image-20210516142935922.png)
 
 ```css
 /* 标签收缩到一个圆点 */
@@ -1815,73 +1817,28 @@ CSS：
 
 ``` css
 [data-rem-container-tags~="sidenoteleft"] {
-width: 40%;
-left: -50%;
-position: absolute;
-
-border-top:2px dotted #ddd;
-border-bottom:2px dotted #ddd;
-padding:10px 5px 15px 20px;
-background: #fbfbfb;
-border-radius:10px;
-}
-
-[data-rem-container-tags~="sidenoteright"] {
-width: 45%;
-right: -50%;
-position: absolute;
-
-border-top:2px dotted #ddd;
-border-bottom:2px dotted #ddd;
-padding:10px 5px 15px 20px;
-background: #fbfbfb;
-border-radius:10px;
-}
-```
-
-> **💡**下面这段会把标签显示为一个点，移动到标签上时完整显示。（节省一定的空间）
->
-> ![image-20210516142919869](img/image-20210516142919869.png)  👉  ![image-20210516142935922](img/image-20210516142935922.png)
-
-```css
-[data-rem-container-tags~="sidenoteleft"] {
     font-size:0.75em;/* 字体大小 */
-    width: 40%;/* 批注窗口宽度 */
-
-    /* 相对上级元素位置 */
-    top: 0%;
-    left: -60%;
-    position: absolute;
-
-    /* 批注窗口样式 */
-    border-top:2px dotted #ddd;
-    border-bottom:2px dotted #ddd;
-    padding:10px 5px 15px 20px;
-    background: #fbfbfb;
-    border-radius:10px;
-}
-
-/* 标签收缩到一个圆点 */
-[data-rem-container-tags~="sidenoteleft"] .hierarchy-editor__tag-bar__tag .hierarchy-editor__tag-bar__tag__delete {display: inline;}
-
-[data-rem-container-tags~="sidenoteleft"] .hierarchy-editor__tag-bar__tag {    
-   
-	padding: 6px 3px; 		
-	font-size: 0px;/* 隐藏tag文字 */          
-               
-}
+    color:#555;/* 文字颜色 */
+    width: 45%;/* 批注窗口宽度 */
 	
-[data-rem-container-tags~="sidenoteleft"] .hierarchy-editor__tag-bar__tag:hover {
-font-size: 1em;} 
+    /* 相对上级元素位置 */
+    left: -55%;
+    position: absolute;
+}
 
 [data-rem-container-tags~="sidenoteright"] {
     font-size:0.75em;/* 字体大小 */
+    color:#555;/* 文字颜色 */
     width: 45%;/* 批注窗口宽度 */
 	
     /* 相对上级元素位置 */
     right: -50%;
     position: absolute;
-    
+}
+
+[data-rem-container-tags~="sidenoteleft"],
+[data-rem-container-tags~="sidenoteright"]
+{
     /* 批注窗口样式 */
     border-top:2px dotted #ddd;
     border-bottom:2px dotted #ddd;
@@ -1889,17 +1846,35 @@ font-size: 1em;}
     background: #fbfbfb;
     border-radius:10px;
 }
+/* 鼠标聚焦时 */
+[data-rem-container-tags~="sidenoteleft"]:hover,
+[data-rem-container-tags~="sidenoteright"]:hover
+{
+  z-index:999;/* 堆叠优先级 */
+  color:black;/* 恢复黑字 */
+}
 
 /* 标签收缩到一个圆点 */
-[data-rem-container-tags~="sidenoteright"] .hierarchy-editor__tag-bar__tag .hierarchy-editor__tag-bar__tag__delete {display: inline;}
+[data-rem-container-tags~="sidenoteleft"] .hierarchy-editor__tag-bar__tag .hierarchy-editor__tag-bar__tag__delete,
+[data-rem-container-tags~="sidenoteright"] .hierarchy-editor__tag-bar__tag .hierarchy-editor__tag-bar__tag__delete
+{
+	display: inline;
+}
 
-[data-rem-container-tags~="sidenoteright"] .hierarchy-editor__tag-bar__tag {    
-   
+[data-rem-container-tags~="sidenoteleft"] .hierarchy-editor__tag-bar__tag,
+
+[data-rem-container-tags~="sidenoteright"] .hierarchy-editor__tag-bar__tag
+{    
 	padding: 6px 3px; 		
 	font-size: 0px;/* 隐藏tag文字 */          
-               
+           
 }
-[data-rem-container-tags~="sidenoteright"] .hierarchy-editor__tag-bar__tag:hover {font-size: 1em;} 
+	
+[data-rem-container-tags~="sidenoteleft"] .hierarchy-editor__tag-bar__tag:hover,
+[data-rem-container-tags~="sidenoteright"] .hierarchy-editor__tag-bar__tag:hover
+{
+	font-size: 1em;
+} 
 ```
 
 
