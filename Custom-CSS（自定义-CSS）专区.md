@@ -1806,12 +1806,14 @@ display: none;
 
 打 Tag 前👇
 
-![img](img/NLu9qWn5rMw4X10VnkRo7A)
+![image-20210524085957076](img/image-20210524085957076.png)
 
-通过打 Tag 进行侧边批注👇（一左一右两个tag：**sidenoteleft**
-**sidenoteright**）
+通过打 Tag 进行侧边批注👇（**sidenoteleft**
+、**sidenoteright**）
 
-![img](img/O4hxcLWKOt097_O1MmMnnA)
+![image-20210524090806128](img/image-20210524090806128.png)
+
+![sidenote](img/sidenote.gif)
 
 CSS：
 
@@ -1875,6 +1877,79 @@ CSS：
 {
 	font-size: 1em;
 } 
+```
+
+延长线：
+
+```css
+/* 鼠标聚焦时显示延长线*/
+[data-rem-container-tags~="sidenoteleft"]:hover::after{
+	right: -700px;
+	top: -25px;
+
+    position: absolute;
+	content: "-----------------------------------------------------------";
+    font-size: 30px;
+    color:#eaeaea;
+}
+[data-rem-container-tags~="sidenoteright"]:hover::after{
+	left:  -700px;
+	top: -25px;
+
+    position: absolute;
+	content: "----------------------------------------------------------";
+    font-size: 30px;
+    color:#eaeaea;
+}
+```
+
+计数模块：
+
+```css
+/* 计数重置 */
+body {
+    counter-reset: sidenote-counter;
+}
+
+/* 序号样式 */
+[data-rem-container-tags~="sidenoteleft"]:before
+{
+	border:2px dotted #ddd;
+    padding:3px 3px 3px 3px;
+    background: #fbfbfb;
+    border-radius:0px;
+
+	right: 2px;
+	top: -26px;
+
+    position: absolute;
+	content: counter(sidenote-counter);
+    font-size: 1em;
+    color:#555;
+}
+[data-rem-container-tags~="sidenoteright"]:before
+{
+	border:2px dotted #ddd;
+    padding:3px 3px 3px 3px;
+    background: #fbfbfb;
+    border-radius:0px;
+
+	left: 2px;
+	top: -26px;
+
+    position: absolute;
+	content: counter(sidenote-counter);
+    font-size: 1em;
+    color:#555;
+}
+
+/* 计数 */
+[data-rem-container-tags~="sidenoteleft"],
+[data-rem-container-tags~="sidenoteright"]
+{
+	counter-increment:sidenote-counter;
+	
+}
 ```
 
 
