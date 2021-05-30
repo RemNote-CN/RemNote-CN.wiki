@@ -45,6 +45,7 @@
     -   [在预览和引用 portal 中隐藏别名
         alias](#在预览和引用-portal-中隐藏别名-alias)
     -   [侧边批注（通过打 Tag 实现）](#侧边批注通过打-tag-实现)
+    -   [Pop 批注（通过打 Tag 实现）](#Pop-批注通过打-tag-实现)
     -   [修改引用 Rem Reference 样式（竖线及文本）](#修改引用-Rem-Reference-样式竖线及文本)
     -   [在引用 Rem Reference 前后添加方括号](#在引用-Rem-Reference-前后添加方括号)
     -   [隐藏引用 Rem Reference 的父级 Rem 名](#隐藏引用-Rem-Reference-的父级-Rem-名)
@@ -1815,6 +1816,8 @@ display: none;
 
 ![sidenote](img/sidenote.gif)
 
+> ❗❗ 为了保证显示效果，请尽量将批注 Rem 放到被批注 Rem 的**上同级**
+
 CSS：
 
 ``` css
@@ -1950,6 +1953,92 @@ body {
 	counter-increment:sidenote-counter;
 	
 }
+```
+
+## Pop 批注（通过打 Tag 实现）
+
+作为侧边批注的补充形式，优势是内容默认不显示，占用位置小。
+
+![popnote](img/popnote.gif)
+
+CSS：
+
+```css
+
+[data-rem-container-tags~="popnote"] {
+    /* 挤出窗口 */
+	width:800px;
+    right:-5000px;
+    position: absolute;
+
+    /* 窗口样式 */
+    border:2px dotted #ddd;
+    background: #fbfbfb;
+    border-radius:10px;
+}
+
+/* 位置修正 */
+[data-rem-container-tags~="popnote"]:hover
+{
+	margin:auto;
+	left:0;
+	right:0;
+
+    z-index:999;/* 优先级top */
+}
+[data-rem-container-tags~="popnote"] .hierarchy-editor__tag-bar
+{
+	left:-5000px;
+}
+[data-rem-container-tags~="popnote"]:hover
+ .hierarchy-editor__tag-bar
+{
+	left:0px;
+}
+
+/* 标签样式 */
+[data-rem-container-tags~="popnote"] .hierarchy-editor__tag-bar__tag
+{
+	color:#FFE894;
+	background:#FFE894;
+}
+[data-rem-container-tags~="popnote"]:hover .hierarchy-editor__tag-bar__tag
+{
+	color:#F1F1F1;
+	background:#F1F1F1;
+}
+
+[data-rem-container-tags~="popnote"] .hierarchy-editor__tag-bar__tag:before
+{
+	content:"📑";
+	font-size:16px;
+}
+[data-rem-container-tags~="popnote"]:hover
+ .hierarchy-editor__tag-bar__tag:before
+{
+	content:"";
+}
+
+
+/* 隐藏标签名 */
+[data-rem-container-tags~="popnote"] .hierarchy-editor__tag-bar__tag .RichTextViewer
+{
+	display:none;
+}
+[data-rem-container-tags~="popnote"]:hover .hierarchy-editor__tag-bar__tag .RichTextViewer
+{
+	display:inline;
+	color:black;
+}
+[data-rem-container-tags~="popnote"]:hover .hierarchy-editor__tag-bar__tag
+{
+	display:inline;
+	color:black;
+}
+
+/* 隐藏标签的X */
+[data-rem-container-tags~="popnote"] .hierarchy-editor__tag-bar__tag .hierarchy-editor__tag-bar__tag__delete {display: none;}
+[data-rem-container-tags~="popnote"] .hierarchy-editor__tag-bar__tag:hover .hierarchy-editor__tag-bar__tag__delete {display: inline;}
 ```
 
 
