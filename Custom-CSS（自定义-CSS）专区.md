@@ -1986,11 +1986,16 @@ body {
 
 CSS：
 
-```css
+> ❗❗ 对于使用全宽（Full Width）的用户，把宽度改成这个👇，不然会闪（宽度不足）
+>
+> ```css
+> width:calc(90vw); /* 90%宽度，根据实际情况微调 */
+> ```
 
+```css
 [data-rem-container-tags~="popnote"] {
     /* 挤出窗口 */
-	width:800px;
+	width:800px; /* 👈 Full-Width 需修改*/
     right:-5000px;
     position: absolute;
 
