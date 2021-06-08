@@ -177,7 +177,7 @@ CSS如下：
 CSS：
 
 ``` css
-.rem[data-rem-tagsw~="linethrough"]{
+.rem[data-rem-tags~="linethrough"]{
     color: #ccc;
     text-decoration-line: line-through;
 }
