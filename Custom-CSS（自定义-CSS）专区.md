@@ -109,7 +109,20 @@ Custom CSS 是 RemNote 向客户提供的功能，通过自定义 CSS 能够改�
 
 ## Custom CSS 的使用
 
-懒得写，待补充😅 \#TODO
+最简单的步骤：
+
+1. 进入 `Custom CSS`
+2. 点击文档上方的 `Add Blank CSS Block` 添加一段空白的 CSS 代码块
+3. 把你需要使用的 CSS 代码段 粘贴进去
+
+🎉 这样你的 CSS 就生效了
+
+
+
+**💡注意事项**：
+
+1. 代码块类型需为 `CSS`
+2. 需要应用生效的代码块，其所有父级 Rem 不能处于被勾选（finished）的状态
 
 ## Custom CSS 代码生效逻辑
 
