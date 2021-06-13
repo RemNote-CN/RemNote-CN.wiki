@@ -51,6 +51,7 @@
     -   [在引用 Rem Reference 前后添加方括号](#在引用-Rem-Reference-前后添加方括号)
     -   [隐藏引用 Rem Reference 的父级 Rem 名](#隐藏引用-Rem-Reference-的父级-Rem-名)
     -   [修改多窗口模式的窗口样式（节约窗口空间）](#修改多窗口模式的窗口样式节约窗口空间)
+    -   [应对多窗口和小窗口下 Rem 前的 ··· 无法完整显示的问题](#应对多窗口和小窗口下-Rem-前的-···-无法完整显示的问题)
 -   [CSS 主题](#css-主题)
     -   [Light Blue Theme（示例）](#light-blue-theme示例)
 
@@ -112,7 +113,7 @@ Custom CSS 是 RemNote 向客户提供的功能，通过自定义 CSS 能够改�
 最简单的步骤：
 
 1. 进入 `Custom CSS`
-2. 点击文档上方的 `Add Blank CSS Block` 添加一段空白的 CSS 代码块
+2. 点击文档上方的 `Add Blank CSS Block` 添加一段空白的 CSS 代码块
 3. 把你需要使用的 CSS 代码段 粘贴进去
 
 🎉 这样你的 CSS 就生效了
@@ -2233,6 +2234,19 @@ CSS：
 ```
 
 > 💡建议配合 [缩小滚动条样式](#修改滚动条样式缩小宽度) 使用
+
+## 应对多窗口和小窗口下 Rem 前的 ··· 无法完整显示的问题
+
+![image-20210613095654365](img/image-20210613095654365.png)
+
+```css
+#document {
+		padding-left: 25px;
+		width: calc(100% - 70px);
+	}
+```
+
+
 
 # CSS 主题
 
