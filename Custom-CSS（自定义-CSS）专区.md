@@ -491,7 +491,7 @@ padding-left: 20px!important;
 ![colorful-underline](img/colorful-underline.gif)
 
 > **💡**如图所示，光标聚焦的当前行高亮会恢复全高，具体原因不明，把 CSS 里的 `,
-> .highlight-color--颜色>span` 就可以解决，个人觉得有一定的实用性，因此予以保留。
+> .highlight-color--颜色>span` 删掉就可以解决，个人觉得有一定的实用性，因此予以保留。
 
 Code：
 
