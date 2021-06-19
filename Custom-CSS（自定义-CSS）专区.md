@@ -52,6 +52,7 @@
     -   [隐藏引用 Rem Reference 的父级 Rem 名](#隐藏引用-Rem-Reference-的父级-Rem-名)
     -   [修改多窗口模式的窗口样式（节约窗口空间）](#修改多窗口模式的窗口样式节约窗口空间)
     -   [应对多窗口和小窗口下 Rem 前的 ··· 无法完整显示的问题](#应对多窗口和小窗口下-Rem-前的-···-无法完整显示的问题)
+    -   [修改当前聚焦的 Rem 的显示样式（添加醒目边框）](#修改当前聚焦的-Rem-的显示样式添加醒目边框)
 -   [CSS 主题](#css-主题)
     -   [Light Blue Theme（示例）](#light-blue-theme示例)
 
@@ -2246,7 +2247,58 @@ CSS：
 	}
 ```
 
+## 修改当前聚焦的 Rem 的显示样式（添加醒目边框）
 
+这里一共提供**直角、圆角、直角阴影、圆角阴影** 4 个 CSS，有细微差别，自行选择
+
+![image-20210619224634656](img/image-20210619224634656.png)
+
+
+
+直角：
+
+```css
+#hierarchy-editor .rem-container--focused .rem-text{
+    outline: 2px solid #72A2D8;
+}
+```
+
+
+
+圆角：
+
+```css
+#hierarchy-editor .rem-container--focused .rem-text{
+	border-radius: 3px;
+	/* x偏移量 | y偏移量 | 阴影模糊半径 | 阴影扩散半径 | 阴影颜色 */
+    box-shadow: 0px 0px 0px 2px #72A2D8;
+}
+```
+
+
+
+直角阴影：
+
+```css
+#hierarchy-editor .rem-container--focused .rem-text{
+    outline: 2px solid #72A2D8;
+    /* x偏移量 | y偏移量 | 阴影模糊半径 | 阴影颜色 */
+    box-shadow: 4px 4px 4px #72A2D8;
+}
+```
+
+
+
+圆角阴影：
+
+```css
+#hierarchy-editor .rem-container--focused .rem-text{
+	border:2px solid #72A2D8;
+	border-radius: 3px;
+	/* x偏移量 | y偏移量 | 阴影模糊半径 | 阴影颜色 */
+    box-shadow: 4px 4px 4px #72A2D8;
+}
+```
 
 # CSS 主题
 
