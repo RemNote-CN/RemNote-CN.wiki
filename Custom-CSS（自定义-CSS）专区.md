@@ -57,6 +57,9 @@
     -   [修改复选框（checkbox）为圆形](#修改复选框checkbox为圆形)
 -   [CSS 主题](#css-主题)
     -   [Light Blue Theme（示例）](#light-blue-theme示例)
+    -   [RemNote Light Theme](#RemNote-Light-Theme)
+    -   [RemNote Dark Theme](#RemNote-Dark-Theme)
+    -   
 
 # 关于本文档
 
@@ -2477,3 +2480,28 @@ CSS:
 （示例，有 Bug）
 
 ![image-20210418013632600](img/image-20210418013632600.png)
+
+## RemNote Light Theme
+
+[https://www.remnote.io/a/remnote-light-theme/6016e913ac98ad0034aefcb9](https://www.remnote.io/a/remnote-light-theme/6016e913ac98ad0034aefcb9)
+
+![](img/_nHn-qFPS6W5k8JuiZ0Rp05tL0cWTelKMLI5snslZxyaDLymZMGqZyaaFvTHejif3v_qUo1Fw7VPvgVTeoGOd0rAlj8R2cLfHjRoeO2thCTDJUw4Zks2H4JkVNXV0Ibt.png)
+
+![](img/4qQow8Xw9ImQ2Eiz95wcwn_24KhmhP2h7j9VVVespQeJrQN_MeBvdJS6cT6Xviq1TF7VKX1O0i8S2SW4KR9AexwBTIDS4unEHtVr-_Co41C0qu1ee4FZy7DcI_FVtOdv.png)
+
+![](img/8DgDKF47yK_qyec0ZcntIRkcj7at0796tVegNvixFgC2A2wgBf6r-fPZC8xK2z77mPgT54iDfGJmjf-f299_yjfh1IAnUW-h9oYy5nmx-zaKI7K86K_x6Zz05hRLR6g0.png)
+
+## RemNote Dark Theme
+
+[https://github.com/eustachi0/RemNoteThemes](https://github.com/eustachi0/RemNoteThemes)
+
+> ❗卡顿警告❗ 总长 4500 行
+>
+> 💡进入 md，点击代码块右上角复制按钮，复制后（显示copied✅）在 `Custom CSS` 中粘贴即可
+
+![image-20210620171012393](img/image-20210620171012393.png)
+
+![DarkThemeVer1.0-Optionals](https://forum.remnote.io/uploads/default/original/2X/2/27b62806cc9fff6109fd4c5d25af62a97e95a1bb.gif)
+
+![DarkThemeVer1.0-Preview1](https://forum.remnote.io/uploads/default/original/2X/a/afaae9480c011157171c51ec0ac16f7ef3fdba67.gif)
+
