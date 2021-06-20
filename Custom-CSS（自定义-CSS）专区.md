@@ -36,12 +36,13 @@
     -   [表格样式（Column Table）](#表格样式column-table)
     -   [Column-Table
         修改版，支持标签定义宽距](#column-table-修改版支持标签定义宽距)
-    -   [引用块（Blockquote）](#引用块blockquote)
+    -   [Codeblock Line Numbers 修改版](#Codeblock-Line-Numbers-修改版)
+    -   [引用块（Blockquote）修改版](#引用块blockquote修改版)
     -   [抬高 References 的位置](#抬高-references-的位置)
     -   [动态彩虹字](#动态彩虹字)
     -   [牺牲一种高亮颜色，获得一个删除线样式](#牺牲一种高亮颜色获得一个删除线样式)
     -   [下划线重定义（加大下划线和文字间的距离）](#下划线重定义加大下划线和文字间的距离)
-    -   [修正 LaTex 公式中的下划线](#修正-LaTex-公式中的下划线)
+    -   [修正 LaTeX 公式中的下划线](#修正-LaTeX-公式中的下划线)
     -   [加大链接的下划线和文字间的距离](#加大链接的下划线和文字间的距离)
     -   [在预览和引用 portal 中隐藏别名
         alias](#在预览和引用-portal-中隐藏别名-alias)
@@ -53,6 +54,7 @@
     -   [修改多窗口模式的窗口样式（节约窗口空间）](#修改多窗口模式的窗口样式节约窗口空间)
     -   [应对多窗口和小窗口下 Rem 前的 ··· 无法完整显示的问题](#应对多窗口和小窗口下-Rem-前的-···-无法完整显示的问题)
     -   [修改当前聚焦的 Rem 的显示样式（添加醒目边框）](#修改当前聚焦的-Rem-的显示样式添加醒目边框)
+    -   [修改复选框（checkbox）为圆形](#修改复选框checkbox为圆形)
 -   [CSS 主题](#css-主题)
     -   [Light Blue Theme（示例）](#light-blue-theme示例)
 
@@ -1556,9 +1558,60 @@ CSS：
 }
 ```
 
-## 引用块（Blockquote）
+## Codeblock Line Numbers 修改版
 
-> **微调 Blockquote样式**（灰色条条、灰色字体）
+> **微调 Codeblock Line Numbers 样式**（灰色分割线、灰色行号）
+
+![image-20210620123625895](img/image-20210620123625895.png)
+
+CSS：
+
+```css
+.codeLine {
+    counter-increment: codeLineNumber;
+}
+
+.codeLine:before {
+    position: absolute;
+    left: 0px;
+    width: 45px;
+    box-sizing: border-box;
+    padding-right: 5px;
+    content: counters(codeLineNumber, ".") " ";
+    text-align: right;
+    color:#999999;
+}
+
+#code-node {
+	padding-left: 55px;
+    background-color: #f8f8f8;
+    border-radius: 3px;
+}
+
+/* Background of number bar */
+#code-node:before{
+    content: "";
+    display: block;
+    position: absolute;
+    left: 0;
+    top: 0;
+    bottom: 0;
+    background-color: #f8f8f8;;
+    border-radius: 0px;
+    width: 42px;
+    border-right:2px solid #dddddd;
+}
+#code-node .codeLine:after {
+    content: " ";
+    visibility: hidden;
+}
+```
+
+
+
+## 引用块（Blockquote）修改版
+
+> **微调 Blockquote 样式**（灰色条条、灰色字体）
 
 ![image-20210415010320133](img/image-20210415010320133.png)
 
@@ -1571,20 +1624,23 @@ Code：
 ``` css
 /* Style taken from Cato Minor: https://medium.com/better-programming/roamext-roam-extended-a-little-piece-of-code-with-mighty-power-a18184c0c5be */
 [data-rem-container-tags~="blockquote"] > div:first-child .rem-text > div {
-background-color: var(--quote-background-color, rgb(244, 242, 242));
-color:var(--quote-text-color, rgb(255, 204, 111));
-border-left: var(--quote-border-width) solid
-var(--quote-border-color, rgb(255, 204, 111));
-padding: 3px 11px;  
+    font-size:0.9em; /* 字号小一点 */
+	line-height:1.25em;/* 行高 1.25 */
+    background-color: var(--quote-background-color, rgb(244, 242, 242));
+    color:var(--quote-text-color, rgb(255, 204, 111));
+    border-left: var(--quote-border-width) solid
+    var(--quote-border-color, rgb(255, 204, 111));
+    padding: 3px 11px;  
 }
 
 [data-rem-container-tags~="blockquotetree"] {
-background-color: var(--quote-background-color, rgb(244, 242, 242));
-color:var(--quote-text-color, rgb(255, 204, 111));
-border-left: var(--quote-border-width) solid
-var(--quote-border-color, rgb(255, 204, 111));
-margin-left: calc(-6px - var(--quote-border-width));
-padding: 3px 6px;
+    font-size:0.9em; /* 字号小一点 */
+    background-color: var(--quote-background-color, rgb(244, 242, 242));
+    color:var(--quote-text-color, rgb(255, 204, 111));
+    border-left: var(--quote-border-width) solid
+    var(--quote-border-color, rgb(255, 204, 111));
+    margin-left: calc(-6px - var(--quote-border-width));
+    padding: 3px 6px;
 }
 
 /* Reset background on selection. */
@@ -1629,6 +1685,33 @@ Customization：
                
 }
 [data-rem-container-tags~="blockquotetree"] .hierarchy-editor__tag-bar__tag:hover, [data-rem-container-tags~="blockquote"] .hierarchy-editor__tag-bar__tag:hover {font-size: 1em;}
+```
+
+> 💡添加以下代码段，隐藏 block-quote 的 bullet，修改 block-quote-tree 的 bullet 为灰色（鼠标聚焦时恢复显示）
+
+```css
+/* 隐藏 bullet */
+[data-rem-container-tags~="blockquote"] .rem-bullet{
+background:transparent;
+}
+[data-rem-container-tags~="blockquote"]:hover .rem-bullet{
+background:#4b4b4b;
+}
+
+/* 灰色 bullet */
+[data-rem-container-tags~="blockquotetree"] .rem-bullet{
+background:#969696;
+}
+[data-rem-container-tags~="blockquotetree"]:hover .rem-bullet{
+background:#4b4b4b;
+}
+```
+
+> 💡如果用了 [Bigger LaTeX](https://github.com/hannesfrank/remnote-library/tree/master/public/scrolls/bigger-latex) 公式会偏大，以下是针对行内公式的修正：
+
+```css
+[data-rem-container-tags~="blockquote"] .katex-html {
+    font-size: 1em;}
 ```
 
 
@@ -1766,7 +1849,7 @@ CSS：
 
 
 
-## 修正 LaTex 公式中的下划线
+## 修正 LaTeX 公式中的下划线
 
 在使用某些方式重定义下划线的实现后，在 LaTex 公式中如果使用了 `\underline{}` 会出现两种下划线（自定义样式+ LaTex 样式），这时就需要把自己定义的下划线取消。
 
@@ -2299,6 +2382,89 @@ CSS：
     box-shadow: 4px 4px 4px #72A2D8;
 }
 ```
+
+## 修改复选框（checkbox）为圆形
+
+![image-20210620160131927](img/image-20210620160131927.png)
+
+CSS:
+
+```css
+.rem-checkbox {
+  width: 18px;
+  height: 18px;
+  background-color: #ffffff;
+  border: solid 1px #dddddd;
+  -webkit-border-radius: 50%;
+  border-radius: 50%;
+  font-size: 0.8em;
+  margin: 0 10px 0 0; /* 第一个参数为高度*/
+  padding: 0;
+  position: relative;
+  display: inline-block;
+  vertical-align: top;
+  cursor: default;
+  -webkit-appearance: none;
+  -webkit-user-select: none;
+  user-select: none;
+  -webkit-transition: background-color ease 0.1s;
+  transition: background-color ease 0.1s;
+  outline: none;
+}
+
+/* 打勾后的背景色 */
+.rem-checkbox:checked {
+  background: #0075ff;
+}
+
+.rem-checkbox:checked:after {
+  content: "";
+  top: 4px;
+  left: 3px;
+  position: absolute;
+  border: #fff solid 2px;
+  border-top: none;
+  border-right: none;
+  height: 4px;
+  width: 8px;
+  -moz-transform: rotate(-45deg);
+  -ms-transform: rotate(-45deg);
+  -webkit-transform: rotate(-45deg);
+  transform: rotate(-45deg);
+}
+```
+
+> 💡如果调整过字体的大小行高等参数，可能会影响复选框的位置高度，可以通过 `margin` 的第一个参数进行修改，以下为额外配置示例
+
+```css
+/* 普通文本 */
+.rem-checkbox {
+  margin: 7px 10px 0 0;
+}
+
+/* 顶部标题 */
+.document-title .rem-checkbox {
+  margin: 9px 10px 0 0 !important; /* 经测试，h1/h2/h3 的优先级应该是比顶部标题高 */
+}
+
+/* h1 */
+.rem-header--1 .rem-checkbox {
+  margin: 15px 10px 0 0;
+}
+
+/* h2 */
+.rem-header--2 .rem-checkbox {
+  margin: 11px 10px 0 0;
+}
+
+/* h3 */
+.rem-header--3 .rem-checkbox {
+  margin: 7px 10px 0 0;
+}
+
+```
+
+
 
 # CSS 主题
 
