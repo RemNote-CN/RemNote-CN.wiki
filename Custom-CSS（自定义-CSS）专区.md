@@ -10,6 +10,7 @@
         的文本样式](#通过-css-tag-修改单个-rem-的文本样式)
     -   [通过 CSS Tag 为当前 Rem
         添加删除线](#通过-css-tag-为当前-rem-添加删除线)
+    -   [修改公式输入窗口大小](#修改公式输入窗口大小)
     -   [修改复习窗口大小](#修改复习窗口大小)
     -   [修改复习窗口文本样式](#修改复习窗口文本样式)
     -   [修改标签底色](#修改标签底色)
@@ -203,9 +204,32 @@ CSS：
 }
 ```
 
+## 修改公式输入窗口大小
+
+> 默认的公式输入窗口过小，公式稍微长一点就难以查看。因此需要加大公式输入窗口大小
+
+```css
+.rich-text-editor__popup-text-editor-latex {
+  width: 600px;
+  height: 200px;
+  position: relative;
+  }
+
+.rich-text-editor__popup-text-editor__input__latex {
+  box-sizing: border-box;
+  height: 100%;
+}
+.latex-node__tex--focused-inline, .katex, .katex-html {
+  display: inline-block;
+}
+```
+
+
+
 ## 修改复习窗口大小
 
-原本的复习窗口即使放大了也太小，从论坛找到一个，改小了一点
+> 原本的复习窗口即使放大了也太小，从论坛找到一个，改小了一点
+>
 
 ![img](img/ZDBrT6paMFl_lXk9pQWivw)
 
