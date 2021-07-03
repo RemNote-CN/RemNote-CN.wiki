@@ -16,6 +16,7 @@
     -   [修改标签底色](#修改标签底色)
     -   [隐藏标签的"X"](#隐藏标签的x)
     -   [修改 Rem 文本样式](#修改-Rem-文本样式)
+    -   [修改闪卡（Cards）问题和回答的文本样式](#修改闪卡Cards问题和回答的文本样式)
     -   [修改高亮颜色](#修改高亮颜色)
         -   [更浅的高亮颜色（加圆角）](#更浅的高亮颜色加圆角)
         -   [更深的高亮颜色（加圆角）](#更深的高亮颜色加圆角)
@@ -229,7 +230,6 @@ CSS：
 ## 修改复习窗口大小
 
 > 原本的复习窗口即使放大了也太小，从论坛找到一个，改小了一点
->
 
 ![img](img/ZDBrT6paMFl_lXk9pQWivw)
 
@@ -410,6 +410,47 @@ body {font-size:1em;}
 
 > **💡补充**：如有需要，可添加 `line-height` 属性调整行间距，添加
 > `font-family` 为不同样式设置不同字体。
+
+
+
+## 修改闪卡（Cards）问题和回答的文本样式
+
+![image-20210703180122776](img/image-20210703180122776.png)
+
+
+
+> 图中修改的样式为将问题改为红色、回答改成绿色
+>
+> 以下 CSS 提供了回答和问题对应的 CSS 代码块，具体文本样式请自行定义
+>
+> （前面的图标是 [RemNote Library](https://hannesfrank.github.io/remnote-library/#/library) 的 **Rem Type and Practice Direction** 样式效果）
+
+
+
+```css
+.rem-container--concept-rem-type .concept_rem_type {
+	color : red;
+}
+.rem-container--concept-rem-type .rem-text {
+    color : green;
+}
+
+.rem-container--descriptor-rem-type .descriptor_rem_type {
+	color : red;
+}
+.rem-container--descriptor-rem-type .rem-text {
+    color : green;
+}
+
+.rem-container--question-rem-type .question_rem_type {
+	color : red;
+}
+.rem-container--question-rem-type .rem-text {
+    color : green;
+}
+```
+
+
 
 ## 修改高亮颜色
 
