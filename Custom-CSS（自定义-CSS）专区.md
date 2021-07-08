@@ -1677,7 +1677,14 @@ CSS：
 }
 ```
 
-
+> 💡 如果需要代码块的文本样式，将内容写在 `#code-node` 里，如下例👇
+>
+> ```css
+> #code-node {
+>     font-family: "宋体";
+>     font-size:1.25em;
+> }
+> ```
 
 ## 引用块（Blockquote）修改版
 
