@@ -1,5 +1,5 @@
-RemNote协作知识库-新🌴
-[本文图床](https://github.com/RemNote-CN/RemNote-CN/discussions/35)
+- RemNote协作知识库-新🌴
+- [图片请保存到这里本文图床](https://github.com/RemNote-CN/RemNote-CN/discussions/35)
 
 ---
 - 目录
