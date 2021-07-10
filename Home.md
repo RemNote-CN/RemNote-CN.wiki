@@ -27,5 +27,6 @@
     - [使用技巧](https://github.com/RemNote-CN/RemNote-CN/wiki/RemNote-%E4%BD%BF%E7%94%A8%E6%8A%80%E5%B7%A7)
     - [已知BUG](https://github.com/RemNote-CN/RemNote-CN/wiki/%E5%B7%B2%E7%9F%A5BUG )
     - [常见问题FAQ](https://github.com/RemNote-CN/RemNote-CN/wiki/%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98FAQ)
+    - [🔴RemNote群协作知识库🌴-github](https://github.com/RemNote-CN/RemNote-CN/wiki/RemNote%E7%BE%A4%E5%8D%8F%E4%BD%9C%E7%9F%A5%E8%AF%86%E5%BA%93%F0%9F%8C%B4)
 
 
