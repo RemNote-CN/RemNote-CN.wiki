@@ -163,7 +163,7 @@ h
 
     -   链接：<https://www.remnote.io/p/help/document/3JCHAW2EuRiEX7pmN>
 
-![](media/a2dd6b6e83146f17c0f92854ae546170.png)
+![a2dd6b6e83146f17c0f92854ae546170](https://user-images.githubusercontent.com/69051504/125151313-1f286c00-e178-11eb-8ba5-e551e4991abc.png)
 
 
 -   备注：
@@ -172,7 +172,7 @@ h
 
         -   『库』可以删除，如下图：
 
-![](media/d276d3deaf77fb7d4bb3551f58e6decb.png)![](media/46ebac46b2877e0b7333c80667f10eba.png)
+![d276d3deaf77fb7d4bb3551f58e6decb](https://user-images.githubusercontent.com/69051504/125151348-323b3c00-e178-11eb-8d91-9b00a5184afd.png)![46ebac46b2877e0b7333c80667f10eba](https://user-images.githubusercontent.com/69051504/125151251-028c3400-e178-11eb-9854-34f696d86224.png)
 
 🚩新手小白看过来（如何入门）
 
@@ -203,7 +203,7 @@ remnote测试版地址
 
 首先查看文档
 
-[RemNote威廉笔记教学014之Obsidia](https://zhuanlan.zhihu.com/p/351020109)![](media/d350fc3b2f52000fa037626a0facb1ee.png)[n如何迁移到Rem](https://zhuanlan.zhihu.com/p/351020109)![](media/07632645569d76fe6eb65e747b83650a.png)[Note（](https://zhuanlan.zhihu.com/p/351020109)[mark](https://zhuanlan.zhihu.com/p/351020109)[down迁移Remnote）
+[RemNote威廉笔记教学014之Obsidia](https://zhuanlan.zhihu.com/p/351020109)![d350fc3b2f52000fa037626a0facb1ee](https://user-images.githubusercontent.com/69051504/125151350-32d3d280-e178-11eb-89aa-5847fcdad8f6.png)[n如何迁移到Rem](https://zhuanlan.zhihu.com/p/351020109)![07632645569d76fe6eb65e747b83650a](https://user-images.githubusercontent.com/69051504/125151311-1cc61200-e178-11eb-9366-5574451d431a.png)[Note（](https://zhuanlan.zhihu.com/p/351020109)[mark](https://zhuanlan.zhihu.com/p/351020109)[down迁移Remnote）
 \- 知乎](https://zhuanlan.zhihu.com/p/351020109)
 
 因为直接导入会造成图片链接丢失, 所以导入前请做如下操作来修复图片链接:
@@ -304,7 +304,7 @@ python3 obTool.py obVault目录
 
 -   **传送门（块嵌入）被引用后没有反向链接？**
 
-    -   ![](media/c118c06948c1f438f87869b503baabc4.png)
+    -   ![c118c06948c1f438f87869b503baabc4](https://user-images.githubusercontent.com/69051504/125151339-2d768800-e178-11eb-96c9-2884d81b4958.png)
 
     -   这时只需要把引用内容的Rem内设置为Document模式被引用笔记内就会出现反向链接。
 
@@ -352,15 +352,15 @@ python3 obTool.py obVault目录
         -   这波理解我还在第一层，tag和stub同时出现，能看作tag是软件自带的power
             rem能把所有的tag弄到一起包括所有的stub（tag的范围看起来好像更广一些），stub就是一个rem只能汇集所有的stub不管是不是tag，不是tag的stub应该就是只是出现在句子中那些的吧（stub的位置看貌似更灵活一些）不懂怎么在句中加stub
 
-            -   ![](media/20ee00244cbe3bed7d8a4ba6b236ca1d.png)
+            -   ![20ee00244cbe3bed7d8a4ba6b236ca1d](https://user-images.githubusercontent.com/69051504/125151241-fc965300-e177-11eb-9b2b-2dc6f7fad874.png)
 
                 ——摘自官方指南
 
         -   tag如果直接使用的笔记内容里面含有的关键字作为tag内容，之后在使用portal时，会出现双层portal（有点鬼畜）多处联动；只有在使用非笔记内容作为tag的时才会避免这个发生
 
-            -   ![](media/47fd5b18cfbeffd72f494f6cabe68aa3.png)
+            -   ![47fd5b18cfbeffd72f494f6cabe68aa3](https://user-images.githubusercontent.com/69051504/125151254-03bd6100-e178-11eb-84f3-98dc3292ee3b.png)
 
-            -   ![](media/d6103ac2070ea55d8115d30cf7db616a.png)
+            -   ![d6103ac2070ea55d8115d30cf7db616a](https://user-images.githubusercontent.com/69051504/125151351-336c6900-e178-11eb-97f3-87c07f3fd5e2.png)
 
         -   stub在建立时直接使用ctrl+enter，可以显著减少上述tag重复不重复带来关键词内容的选取的时间浪费
 
@@ -368,11 +368,11 @@ python3 obTool.py obVault目录
 
     -   
 
-        -   ![](media/8161a7fc2f35c4f8947c2901cee0f02b.png)
+        -   ![8161a7fc2f35c4f8947c2901cee0f02b](https://user-images.githubusercontent.com/69051504/125151293-13d54080-e178-11eb-8a3b-068be31ff29b.png)
 
             -   stub管理——删除重复stub和类似大纲管理标签的想法如图注：
 
-            -   ![](media/36c35a92c84c761e3935ef6031994e33.png)
+            -   ![36c35a92c84c761e3935ef6031994e33](https://user-images.githubusercontent.com/69051504/125151247-0029da00-e178-11eb-8f40-e17114d90bec.png)
 
                 -   另外，如果自己之前设置的stub内容自己不想用了，可以直接对stub进行修改（批量修改标签挺方便的，但是有个问题就是自己在批量设置stub的时候还是挺麻烦的，当前自己操作是一个一个设置有点浪费时间）
 
@@ -384,7 +384,7 @@ python3 obTool.py obVault目录
 
         -   批量修改之前所有的daily document的一些条目
 
-            -   ![](media/d36d62e944c836a587c5748f38b73a45.png)
+            -   ![d36d62e944c836a587c5748f38b73a45](https://user-images.githubusercontent.com/69051504/125151346-310a0f00-e178-11eb-9432-2f77f322fc26.png)
 
     -   原因：
 
@@ -445,7 +445,7 @@ python3 obTool.py obVault目录
 
                                 pro功能
 
-                                ![](media/f37f170e091044a89a47a23f97daf925.png)
+                                ![f37f170e091044a89a47a23f97daf925](https://user-images.githubusercontent.com/69051504/125151380-3ff0c180-e178-11eb-991c-c68e332f5118.png)
 
                             -   其他：
 
@@ -481,7 +481,7 @@ python3 obTool.py obVault目录
 
     -   有群友从谷歌商店下载remnote解决
 
-    -   ![](media/b42fafef5fe4176f2fb4ff670422bb70.png)
+    -   ![b42fafef5fe4176f2fb4ff670422bb70](https://user-images.githubusercontent.com/69051504/125151328-28193d80-e178-11eb-9df6-162dd6e45fb6.png)
 
         -   群文件里有如上图
 
@@ -522,7 +522,7 @@ python3 obTool.py obVault目录
 
 -   **怎么加入有序列表？**
 
--   ![](media/ab3d89e49f0a648638430d17bb86fb06.png)
+-   ![ab3d89e49f0a648638430d17bb86fb06](https://user-images.githubusercontent.com/69051504/125151322-251e4d00-e178-11eb-8ac0-3a311820b9e4.png)
 
     -   内容后用语法注意后边有个点"::1."或按上图操作
 
@@ -630,7 +630,7 @@ RN订阅付费及学生优惠
 
     -   <https://www.remnote.io/pricing> (页面拉到最底部FAQ里)
 
-    -   ![](media/3564c96e033b0afe094f1133b2fa1423.png)
+    -   ![3564c96e033b0afe094f1133b2fa1423](https://user-images.githubusercontent.com/69051504/125151284-1041b980-e178-11eb-89b2-75e83353c1b0.png)
 
 -   自行在连接内查找上图内容，点击here
 
@@ -638,7 +638,7 @@ RN订阅付费及学生优惠
 
 优惠回馈的邮件可能**会被outlook分类为垃圾邮件**，而桌面版outlook的垃圾邮件**默认是隐藏**显示的。👇所以，如果发现很久都没有受到折扣通知邮件，到垃圾邮件里找一找。
 
-![](media/ccd7e6841836af9c1dee6d3d79f45cce.png)
+![ccd7e6841836af9c1dee6d3d79f45cce](https://user-images.githubusercontent.com/69051504/125151340-2e0f1e80-e178-11eb-9976-260ae2c0528f.png)
 
 威廉的RemNote专栏文章总汇
 
@@ -853,7 +853,7 @@ Quicker：
 
 **AHK脚本动作可通过群文件获得**
 
-![](media/f9160db33e699bcae36929e662870732.png)
+![f9160db33e699bcae36929e662870732](https://user-images.githubusercontent.com/69051504/125151384-42531b80-e178-11eb-9b66-d31643aea0b6.png)
 
 我的RemNote备份方案
 
@@ -867,7 +867,7 @@ C:\\Users\\UserName\\AppData\\Roaming\\RemNote
 
 >   创建本地数据库时选择Onedrive的路径即可
 
->   ![](media/d9a02ab0eef6ef46bb9b8026a12569d3.png)
+>   ![d9a02ab0eef6ef46bb9b8026a12569d3](https://user-images.githubusercontent.com/69051504/125151345-30717880-e178-11eb-975f-6a9121049066.png)
 
 >   另一台电脑只需要创建时选择该电脑对应的的Onedrive文件夹即可
 
@@ -877,7 +877,7 @@ C:\\Users\\UserName\\AppData\\Roaming\\RemNote
 
 >   删除Roaming\\RemNote时坚果云会提示,直接选删除即可,千万不要!!!!!勾选从云端删除
 
->   ![](media/beaa7d36b391601a33fcfccfd0ab7ebb.png)
+>   ![beaa7d36b391601a33fcfccfd0ab7ebb](https://user-images.githubusercontent.com/69051504/125151333-2a7b9780-e178-11eb-8c61-6b6c4e543f63.png)
 
 >   打卡坚果云会发现数据都在
 
@@ -885,17 +885,17 @@ C:\\Users\\UserName\\AppData\\Roaming\\RemNote
 
 >   关闭RN,找到Roaming\\RemNote文件夹,清空里面的文件
 
->   ![](media/8fa28f278d24349d0ef29b27a294bd3d.png)
+>   ![8fa28f278d24349d0ef29b27a294bd3d](https://user-images.githubusercontent.com/69051504/125151224-f4d6ae80-e177-11eb-9020-4a75b8a4e2df.png)
 
 >   打开坚果云选择同步到本地,选到Roaming即可
 
->   ![](media/ae440648f098de56cf8c5c93cb4238ea.png)
+>   ![ae440648f098de56cf8c5c93cb4238ea](https://user-images.githubusercontent.com/69051504/125151325-264f7a00-e178-11eb-8ff9-bcefbe23688b.png)
 
->   ![](media/b188c9388b9b0e6f000cd02c8b3973a6.png)![](media/10fbc53e957c457e6ce2070e314e6a54.png)
+>   ![b188c9388b9b0e6f000cd02c8b3973a6](https://user-images.githubusercontent.com/69051504/125151330-28b1d400-e178-11eb-8989-4da09e463cfa.png)![10fbc53e957c457e6ce2070e314e6a54](https://user-images.githubusercontent.com/69051504/125151233-f99b6280-e177-11eb-9e30-1e0e2adc8f8a.png)
 
 >   打开RemNote发现已经同步完毕
 
->   ![](media/28ec1de9ae3c0a1911629c026dfe8fc9.png)
+>   ![28ec1de9ae3c0a1911629c026dfe8fc9](https://user-images.githubusercontent.com/69051504/125151243-fdc78000-e177-11eb-8be5-3a5b03c4a036.png)
 
 ## 利用Onedrive同步本地库
 
@@ -946,11 +946,11 @@ Remnote离线数据的同步、备份、转移——杂项
 
 下文已经单独分享到知乎<https://zhuanlan.zhihu.com/p/357810865>
 
-![](media/1424be9c55edce5fe6c2a22c772a99d0.png)![](media/283be42521e4ca328ae4d9ef5fa8a2f0.png)
+![1424be9c55edce5fe6c2a22c772a99d0](https://user-images.githubusercontent.com/69051504/125151281-0f108c80-e178-11eb-9e20-a9b13e7e169a.png)![283be42521e4ca328ae4d9ef5fa8a2f0](https://user-images.githubusercontent.com/69051504/125151270-0a4bd880-e178-11eb-9fc9-4450a5a098e6.png)
 
 如上图导出anki笔记，后用RemNote导入，导入后复制文本粘贴到Typora内开启代码模式，
 
-![](media/17d6da4acc08bc7eda6ba97faabbbb2f.png)![](media/789dd46c727093af24f86b60009df06d.png)![](media/8e7677e5542aa404de420389e9dcdac3.png)
+![17d6da4acc08bc7eda6ba97faabbbb2f](https://user-images.githubusercontent.com/69051504/125151237-facc8f80-e177-11eb-851c-ef3b7fb9ac24.png)![789dd46c727093af24f86b60009df06d](https://user-images.githubusercontent.com/69051504/125151274-0cae3280-e178-11eb-8f98-ebf83e1fadaf.png)![8e7677e5542aa404de420389e9dcdac3](https://user-images.githubusercontent.com/69051504/125151222-f3a58180-e177-11eb-984d-0a3500ebdea4.png)
 
 用<https://getquicker.net/sharedaction?code=c803a348-0518-48cf-df7c-08d8dae40d7d>
 进行处理。相关知乎文章<https://zhuanlan.zhihu.com/p/352401903>
@@ -998,7 +998,7 @@ Remnote离线数据的同步、备份、转移——杂项
 一些朋友刚开始使用 **Custom CSS**
 代码的时候可能会因为界面是英文的而没有注意到一些使用提示👇
 
-![](media/43b61470a8abef76bebd2972ff786fda.png)
+![43b61470a8abef76bebd2972ff786fda](https://user-images.githubusercontent.com/69051504/125151249-01f39d80-e178-11eb-9848-a76c5f661d99.png)
 
 虽然有些没必要，但是还是决定将这段话翻译一下：
 
@@ -1008,7 +1008,7 @@ todo 框**来禁用代码块。
 
 警告！仅从您信任的来源添加CSS。
 
-![](media/a74d6549afe44c85ee6f021f4aec84a9.png)ǒ
+![a74d6549afe44c85ee6f021f4aec84a9](https://user-images.githubusercontent.com/69051504/125151318-22bbf300-e178-11eb-9fef-ea29010e4d60.png)ǒ
 
 举个例子：
 
@@ -1018,11 +1018,11 @@ CSS，作用为**将所有文本的颜色都改为红色**（请避免使用这�
 目前这段代码的**上级Rem**（即“Red Text”）是被勾选的（即 TODO
 状态为“finished”）可以看到，目前这段代码未生效。👇
 
-![](media/51a50465a11231e618a066e936de7368.png)
+![51a50465a11231e618a066e936de7368](https://user-images.githubusercontent.com/69051504/125151258-04ee8e00-e178-11eb-8bbc-2c14a0ed5d60.png)
 
 当我们取消勾选时，这段 CSS 代码开始全局生效，所有文字变为红色。👇
 
-j![](media/8b20f030d47f834786232ebe50ff655e.png)
+j![8b20f030d47f834786232ebe50ff655e](https://user-images.githubusercontent.com/69051504/125151220-f2745480-e177-11eb-8c67-ebbab8a325b9.png)
 
 🌈RemNote的CSS主题分享
 
@@ -1032,7 +1032,7 @@ j![](media/8b20f030d47f834786232ebe50ff655e.png)
 
 -   下边主题分享人：小汤园叁號
 
-![](media/c3a2a6974cd0b426b3c355ea0b871a7c.png)
+![c3a2a6974cd0b426b3c355ea0b871a7c](https://user-images.githubusercontent.com/69051504/125151334-2b142e00-e178-11eb-95f9-0596fdfc80d0.png)
 
 -   <https://www.remnote.io/a/dark-theme/605443e87a2f21004286e761>
 
@@ -1084,7 +1084,7 @@ padding-right: 15px;
 
 效果：
 
-![](media/8eb7b23eb7963f8fbc1cd6e35aedcc82.png)
+![8eb7b23eb7963f8fbc1cd6e35aedcc82](https://user-images.githubusercontent.com/69051504/125151223-f43e1800-e177-11eb-806b-baebe2da4478.png)
 
 : 隐藏Tag（圆点指示），鼠标掠过（hover）的时候显现：（by Jacey）
 
@@ -1134,7 +1134,7 @@ CSS: 用高亮按钮设置颜色（by Jacey）
 
 效果如下：
 
-![](media/284b6316dc79a29eb6aa4a6bb75f26a3.png)
+![284b6316dc79a29eb6aa4a6bb75f26a3](https://user-images.githubusercontent.com/69051504/125151271-0ae46f00-e178-11eb-9692-582b81d56c24.png)
 
 上面一行是平时高亮按钮产生的效果。
 
@@ -1264,7 +1264,7 @@ opacity:1; /\*文字透明度，0-1之间。\*/
 
 CSS: 隐藏外部链接，hover时显示链接名称(by Jacey)
 
-在笔记里经常会插入外部网址链接，或者zotero和bookxnote的[]()格式的外部回链（用于直接跳转）。此方法通过修改linknode的css将所有外部链接都隐藏为一个浅色小点，鼠标掠过时恢复显示链接名称。![](media/7f1fc09ada1cc0d6b8ff6a261a00a088.png)
+在笔记里经常会插入外部网址链接，或者zotero和bookxnote的[]()格式的外部回链（用于直接跳转）。此方法通过修改linknode的css将所有外部链接都隐藏为一个浅色小点，鼠标掠过时恢复显示链接名称。![7f1fc09ada1cc0d6b8ff6a261a00a088](https://user-images.githubusercontent.com/69051504/125151215-f1dbbe00-e177-11eb-8fbb-a132f6d39d5a.png)
 
 /\* 外部链接 \*/
 
@@ -1437,13 +1437,13 @@ HTML JS入门教程
 -   感兴趣的朋友可以按 1、html 2、css
     3、JS的顺序学习，学会后就可以很好的自定义主题，简单为RN写一些小插件。
 
--   ![](media/61193fdf51b47af54edf62338580021c.png)
+-   ![61193fdf51b47af54edf62338580021c](https://user-images.githubusercontent.com/69051504/125151297-159f0400-e178-11eb-91a7-9697fdd58786.png)
 
 -   
 
 如何更新你分享的RemNote笔记
 
-![](media/b7ff05d89157956f2b8ee55f2afba607.png)
+![b7ff05d89157956f2b8ee55f2afba607](https://user-images.githubusercontent.com/69051504/125151326-26e81080-e178-11eb-8072-b4b909d0122a.png)
 
 用Export分享后的笔记只需要点Reshare（上图）就可以进行内容更新。
 
@@ -1515,7 +1515,7 @@ win10平台使用微软拼音输入法 按win+. 快捷键就可以输入表情
 
 win7系统可以用搜狗输入法输入emoji
 
-![](media/c3e442cda59cfa0b7f67bb4fb3e95598.png)
+![c3e442cda59cfa0b7f67bb4fb3e95598](https://user-images.githubusercontent.com/69051504/125151335-2bacc480-e178-11eb-9f4f-8215629cd766.png)
 
 免费版如何使用别名功能
 
@@ -1537,7 +1537,7 @@ win7系统可以用搜狗输入法输入emoji
 
 使用键盘大师临时解决Mac端搜索和新建笔记的Bug
 
-![](media/6de16553eb11dd5844de29ad1d855821.png)![](media/a9bdb4313b722e9d070501cc1710959a.png)l
+![6de16553eb11dd5844de29ad1d855821](https://user-images.githubusercontent.com/69051504/125151211-f011fa80-e177-11eb-9b85-722fe8da3c36.png)![a9bdb4313b722e9d070501cc1710959a](https://user-images.githubusercontent.com/69051504/125151317-20f22f80-e178-11eb-8839-ebbf6a3fecc8.png)l
 
 夜伴轻雨的B站RemNote教程
 
@@ -1574,7 +1574,7 @@ win7系统可以用搜狗输入法输入emoji
 -   注意: chfs 虽然是跨平台支持
     (支持主流平台：Windows，Linux和Mac)，但只有Windows有GUI程序，也就是有界面的程序，这种使用起来最傻瓜最方便。笔者Win10用户，所以教程是Win10下GUI程序的使用指南
 
--   ![](media/9f834fad7595cc43b65a2b38b1405651.png)
+-   ![9f834fad7595cc43b65a2b38b1405651](https://user-images.githubusercontent.com/69051504/125151230-f86a3580-e177-11eb-8264-886ce2f13e52.png)
 
 -   正文详解步骤
 
@@ -1591,19 +1591,19 @@ win7系统可以用搜狗输入法输入emoji
 
         -   变成正方形后，右边会有website之类的信息出来
 
-        -   ![](media/451960e80de5047f3f025b4385f2b193.png)
+        -   ![451960e80de5047f3f025b4385f2b193](https://user-images.githubusercontent.com/69051504/125151305-19cb2180-e178-11eb-817e-865aeb8f4709.png)
 
     -   4.
         如上图，再看看“随软件启动运行服务”的勾打上没？没有的话，就勾上吧。右上角点击三横杠，勾上“开机启动”
 
-        -   ![](media/223675c748ca8dbf07bd394fd6b00f41.png)
+        -   ![223675c748ca8dbf07bd394fd6b00f41](https://user-images.githubusercontent.com/69051504/125151302-1899f480-e178-11eb-8694-bb2861bd81f3.png)
 
     -   5.
         因为默认80端口，会跟其他软件的服务有可能产生冲突，建议改成其他端口，比如8080。
 
         -   先停止服务，点左上角的，变成三角形就是停止了。然后点“监听端口”，修改80到8080。
 
-        -   ![](media/b15c4ea4b54a8bc30571cc922107182c.png)
+        -   ![b15c4ea4b54a8bc30571cc922107182c](https://user-images.githubusercontent.com/69051504/125151327-2780a700-e178-11eb-97a9-9e99e0a6a9f4.png)
 
     -   6\. 因为本工具本来是个局域网建站共享工具，所以我们要修改共享目录。
 
@@ -1613,13 +1613,13 @@ win7系统可以用搜狗输入法输入emoji
 
             -   比如我的资源文件都放到myfiles下(下面有5个子分类)，所以我把myfiles进行共享
 
-            -   ![](media/f5f5cdf02d8a4d5aa2a0f07ea078b510.png)
+            -   ![f5f5cdf02d8a4d5aa2a0f07ea078b510](https://user-images.githubusercontent.com/69051504/125151377-3ebf9480-e178-11eb-8526-2ffa32f2d4fb.png)
 
-            -   ![](media/6c68d5e87038a7ee332fe70c06d3d08a.png)
+            -   ![6c68d5e87038a7ee332fe70c06d3d08a](https://user-images.githubusercontent.com/69051504/125151209-ef796400-e177-11eb-9caf-91da606f31f7.png)
 
     -   7\. 删除chfs所在的文件夹
 
-        -   ![](media/73471b3210ccb4857a52cc753c1be686.png)
+        -   ![73471b3210ccb4857a52cc753c1be686](https://user-images.githubusercontent.com/69051504/125151299-16d03100-e178-11eb-9378-9e623eb850da.png)
 
     -   8\. 然后左上角，启动服务器。
 
@@ -1646,7 +1646,7 @@ win7系统可以用搜狗输入法输入emoji
 
     -   特别注意：因为直接点击pdf，浏览器如果有pdf阅读插件，会自动开始阅读，所以pdf文件用第二种方式复制链接
 
-    -   ![](media/eb1031d128d18ba858e083deef198341.png)
+    -   ![eb1031d128d18ba858e083deef198341](https://user-images.githubusercontent.com/69051504/125151373-3cf5d100-e178-11eb-96ea-d283a9e9befe.png)
 
     -   第二种方式，点击二维码小图标，点复制链接按钮
 
@@ -1726,7 +1726,7 @@ AutoHotkey直接自动上传图片chfs服务器，并粘贴图片地址到剪切
         -   C:/Users/Lenovo/Pictures/Snipaste/Snipaste_\$yyyy-MM-dd_HH-mm-ss\$
             .jpg
 
-        -   ![](media/a0d2230cffeb2b8d7b3a87b00177f7a7.png)
+        -   ![a0d2230cffeb2b8d7b3a87b00177f7a7](https://user-images.githubusercontent.com/69051504/125151312-1df73f00-e178-11eb-9efc-92e8e740fa46.png)
 
     -   AutoHotkey
 
@@ -1734,7 +1734,7 @@ AutoHotkey直接自动上传图片chfs服务器，并粘贴图片地址到剪切
 
             -   那么只需要改一处地方的源码，就是dest_path
 
-            -   ![](media/08c301c574b069f4f71ad825b3bebbf5.png)
+            -   ![08c301c574b069f4f71ad825b3bebbf5](https://user-images.githubusercontent.com/69051504/125151217-f1dbbe00-e177-11eb-84a7-6462ff71dc3b.png)
 
             -   将其设置为自己chfs服务器中存放图片的路径即可
 
@@ -1744,11 +1744,11 @@ AutoHotkey直接自动上传图片chfs服务器，并粘贴图片地址到剪切
 
             -   二则需要将Snipaste_Pic_dir设置为自己的Snipaste自动保存图片的地址即可，例如你的Snipaste自动保存文件夹是放在D盘的images目录下，按照下面的格式修改即可
 
-                -   ![](media/34f14163e1284ad9bcee40cb5d17f226.png)
+                -   ![34f14163e1284ad9bcee40cb5d17f226](https://user-images.githubusercontent.com/69051504/125151246-0029da00-e178-11eb-8ad6-c816f5b3c155.png)
 
 -   可以实现的效果+使用方法
 
-    -   使用Snipaste正常截图，然后在RemNote中按Alt+V即可自动上传图片到本地图床chfs（Ctrl+V粘贴图片的功能不受影响，还是粘贴的原图），这样在用Alt+V粘贴的时候，直接粘贴的就是图片的本地地址，整个过程用户完全感受不到，非常丝滑。而且这个脚本可以限制在RemNote的这个软件中使用，其他地方Alt+V的功能不受影响。![](media/6addf41b6b9412144d3b6326a0b0f123.gif)
+    -   使用Snipaste正常截图，然后在RemNote中按Alt+V即可自动上传图片到本地图床chfs（Ctrl+V粘贴图片的功能不受影响，还是粘贴的原图），这样在用Alt+V粘贴的时候，直接粘贴的就是图片的本地地址，整个过程用户完全感受不到，非常丝滑。而且这个脚本可以限制在RemNote的这个软件中使用，其他地方Alt+V的功能不受影响。![6addf41b6b9412144d3b6326a0b0f123](https://user-images.githubusercontent.com/69051504/125151208-edafa080-e177-11eb-82e1-de8c7016954f.gif)
 
     -   这个脚本可以正常使用的前提是你已经正常安装了chfs服务器，并且上面的需要修改的地方全部修改成自己对应的参数了
 
@@ -1773,17 +1773,17 @@ RemNote引用（[[）显示“面包屑”的可能原因
 
     -   **“Rem”的层级结构是最直接的原因**。例如，上图中将层级结构拉平，则引用内容不会显示“面包屑”。
 
-![](media/cde96c131a2d52d1da346bf348c26e5e.png)
+![cde96c131a2d52d1da346bf348c26e5e](https://user-images.githubusercontent.com/69051504/125151341-2ea7b500-e178-11eb-81b9-06e052ffc3d3.png)
 
 -   另外，对于多层级结构（如下图红色标注框所示）
 
-![](media/15641ad54365adbec7f0a508010387a7.png)
+![15641ad54365adbec7f0a508010387a7](https://user-images.githubusercontent.com/69051504/125151295-146dd700-e178-11eb-98da-349233aef511.png)
 
-![](media/9b383456c84a94e44d747d82402fc9fd.png)
+![9b383456c84a94e44d747d82402fc9fd](https://user-images.githubusercontent.com/69051504/125151227-f6a07200-e177-11eb-9124-56ea0adb00ae.png)
 
 若将被引用内容调整为『Concept』对象，则引用内容也不会显示“面包屑”。
 
-![](media/8daa6fd20b5f6b4fbdfd274f9956736a.png)
+![8daa6fd20b5f6b4fbdfd274f9956736a](https://user-images.githubusercontent.com/69051504/125151221-f30ceb00-e177-11eb-98e2-76b99c76fd6b.png)
 
 -   下面内容分享/更新人：小二，上酒！（20210404101455）
 
@@ -1795,7 +1795,7 @@ RemNote引用（[[）显示“面包屑”的可能原因
 
 -   关于引用多级列表下级元素显示面包屑的问题，RN中引用父级只有两个以下字符的【Children】会显示父级，三个及以上就不会。中英文都一样
 
-![](media/9b24868910f5fcd0e136009870c3ca84.png)
+![9b24868910f5fcd0e136009870c3ca84](https://user-images.githubusercontent.com/69051504/125151228-f7390880-e177-11eb-9db3-d0047ecb9a9b.png)
 
 -   下边内容分享/更新人：Focus（2021.04.04-10:57:09）
 
@@ -1811,13 +1811,13 @@ RemNote引用（[[）显示“面包屑”的可能原因
 
 -   会产生面包屑路径
 
-![](media/16bffca4c20b13db3501ea9ab7fc5345.png)
+![16bffca4c20b13db3501ea9ab7fc5345](https://user-images.githubusercontent.com/69051504/125151236-fa33f900-e177-11eb-86d1-45f57ce7ca30.png)
 
 -   多于3个字符
 
 -   不会产生面包屑路径
 
-![](media/26f87f8a3a9896afe2f4fd47756fa8e1.png)
+![26f87f8a3a9896afe2f4fd47756fa8e1](https://user-images.githubusercontent.com/69051504/125151242-fd2ee980-e177-11eb-9300-f55943674182.png)
 
 -   引用了
 
@@ -1827,13 +1827,13 @@ RemNote引用（[[）显示“面包屑”的可能原因
 
 -   会产生面包屑路径
 
-![](media/96630f5bb916189cc9368cc799269d96.png)
+![96630f5bb916189cc9368cc799269d96](https://user-images.githubusercontent.com/69051504/125151301-18015e00-e178-11eb-930d-f4f3b83fdf3b.png)
 
 -   有其他任意字符
 
 -   不会产生面包屑路径
 
-![](media/06280d1654bb95715bdd1f783c46c349.png)
+![06280d1654bb95715bdd1f783c46c349](https://user-images.githubusercontent.com/69051504/125151287-120b7d00-e178-11eb-872c-d0037988e54d.png)
 
 通过CSS Tag 对单个Rem 字体的样式修改
 
@@ -1841,7 +1841,7 @@ RemNote引用（[[）显示“面包屑”的可能原因
 
 效果预览：
 
-![](media/09a295212aa094c0b2593ff421dbc507.png)![](media/f2214119e8dd4512d7737fa194dafc91.png)
+![09a295212aa094c0b2593ff421dbc507](https://user-images.githubusercontent.com/69051504/125151225-f56f4500-e177-11eb-91e7-0310b64e9de0.png)![f2214119e8dd4512d7737fa194dafc91](https://user-images.githubusercontent.com/69051504/125151385-42ebb200-e178-11eb-8d87-afc528bef988.png)
 
 如下：
 
@@ -1886,15 +1886,15 @@ CSS，所以只给出了CSS代码。**请根据需求采用，全部用上会冲
 
 **部分效果展示**
 
-**![](media/9f5c64a40c88801bbb154ab867d4b597.png)**
+**![9f5c64a40c88801bbb154ab867d4b597](https://user-images.githubusercontent.com/69051504/125151229-f7d19f00-e177-11eb-9ff0-68220ff67e59.png)**
 
 **👆实际启用的CSS如下👇**
 
-**![](media/e4028c107ef3d2f74cd3911b4a4b7a8f.png)**
+**![e4028c107ef3d2f74cd3911b4a4b7a8f](https://user-images.githubusercontent.com/69051504/125151367-3b2c0d80-e178-11eb-93b6-fdd02665ca36.png)**
 
 1.  **大号复习窗口**（原本的窗口放大了也太小，从论坛找到一个，改小了一点）
 
-![](media/64306b4faa5a30597f95793da505a2bf.png)
+![64306b4faa5a30597f95793da505a2bf](https://user-images.githubusercontent.com/69051504/125151298-16379a80-e178-11eb-9dd4-2cfebd4df6da.png)
 
 CSS：
 
@@ -1938,7 +1938,7 @@ background-color: \#F1F1F1;
 
 1.  **界面字体大小**(不只左边，只是目的是改左边的字体大小）
 
-    ![](media/ea9b8b618a46a23995d91228ea0daec7.png)
+    ![ea9b8b618a46a23995d91228ea0daec7](https://user-images.githubusercontent.com/69051504/125151369-3c5d3a80-e178-11eb-93ea-3aa384f77c23.png)
 
     CSS：
 
@@ -1948,7 +1948,7 @@ font-size: 15px;}
 
 1.  **Rem字体和标题字体加大，一级标题样式修改**
 
-    ![](media/facf16644aa2027d00247ded81bae3dc.png)
+    ![facf16644aa2027d00247ded81bae3dc](https://user-images.githubusercontent.com/69051504/125151386-43844880-e178-11eb-9d67-313408372e0a.png)
 
     CSS：
 
@@ -1986,7 +1986,7 @@ font-size:19px;
 
     虽然在配置CSS时我们发现高亮都是有对应的颜色名的，但在悬浮的选择窗口中会根据实际配置的颜色显示，名称统一是Highlight👇，所以不用担心出现选择错颜色的问题
 
-    **![](media/a9a31cf53862e03331fc471c268d4969.png)**![](media/d93eeb51b122ca56d37363b9d41d7619.png)
+    **![a9a31cf53862e03331fc471c268d4969](https://user-images.githubusercontent.com/69051504/125151315-20f22f80-e178-11eb-8292-5fc315c5f85d.png)**![d93eeb51b122ca56d37363b9d41d7619](https://user-images.githubusercontent.com/69051504/125151347-31a2a580-e178-11eb-8ec2-5ef50bbc3bd4.png)
 
     CSS:
 
@@ -2133,13 +2133,13 @@ padding-left: 20px!important;
     [wiki 文档
     修改高亮样式效果为改变文本颜色-v3](https://github.com/5eagull/RemNote-CN/wiki/Custom-CSS%EF%BC%88%E8%87%AA%E5%AE%9A%E4%B9%89-CSS%EF%BC%89%E4%B8%93%E5%8C%BA#%E4%BF%AE%E6%94%B9%E9%AB%98%E4%BA%AE%E6%A0%B7%E5%BC%8F%E6%95%88%E6%9E%9C%E4%B8%BA%E6%94%B9%E5%8F%98%E6%96%87%E6%9C%AC%E9%A2%9C%E8%89%B2-v3)
 
-    ![](media/cfced1e825b5a115a6b3e6ae7b621e9f.png)
+    ![cfced1e825b5a115a6b3e6ae7b621e9f](https://user-images.githubusercontent.com/69051504/125151342-2f404b80-e178-11eb-915b-f0e691107367.png)
 
-    ![](media/e3e3462ec4fd8c5ae8ea321002a08b8a.png)
+    ![e3e3462ec4fd8c5ae8ea321002a08b8a](https://user-images.githubusercontent.com/69051504/125151359-36fff000-e178-11eb-971b-ab69363e5b24.png)
 
     如果加上自定义颜色👇（如果保留高亮，悬浮窗显示的颜色为高亮底色）
 
-    ![](media/e9e9da7d5e2e2a681df7c8aa3266efd2.png)CSS：
+    ![e9e9da7d5e2e2a681df7c8aa3266efd2](https://user-images.githubusercontent.com/69051504/125151366-3a937700-e178-11eb-90dd-15601673ce39.png)CSS：
 
 .highlight-color--red {
 
@@ -2223,7 +2223,7 @@ font-size: 19px;
 
 1.  **search portal 的浅浅灰色背景**
 
-    ![](media/32c9c11df54e35ebb0084a4f255989fe.png)**![](media/095fdd61f0b18b7a472f97d3b38f8fdf.png)**
+    ![32c9c11df54e35ebb0084a4f255989fe](https://user-images.githubusercontent.com/69051504/125151244-fe601680-e177-11eb-9797-f2c91cdd9dfa.png)**![095fdd61f0b18b7a472f97d3b38f8fdf](https://user-images.githubusercontent.com/69051504/125151265-07e97e80-e178-11eb-98c9-96cc0b5f03bc.png)**
 
 \#hierarchy-editor .isSearchResult {
 
@@ -2235,7 +2235,7 @@ border-radius: 5px;
 
 1.  **一个字体族**（这些字体**应该**是系统默认就有的，覆盖Windows、mac、Linux，总有一个有）
 
-    ![](media/a220d6054f95dc896f6f4f764bda453e.png)
+    ![a220d6054f95dc896f6f4f764bda453e](https://user-images.githubusercontent.com/69051504/125151319-23548980-e178-11eb-8ac1-cdbc8549f055.png)
 
     CSS:
 
@@ -2245,7 +2245,7 @@ div { font-family: "lucida grande", "lucida sans unicode", lucida, helvetica,
 1.  **缩小history pane / thinking trail history / 面包屑 /
     历史记录（鬼知道这玩意儿该叫啥……）触发高度为10%，触发后恢复全高100%**
 
-    啥意思呢，就是👇**鼠标放到绿色框上才触发history**，移到红色部分是没事的，而默认是鼠标移到这一溜都会打开history![](media/451a28b661c8a53f488b2e16eaa2f907.png)
+    啥意思呢，就是👇**鼠标放到绿色框上才触发history**，移到红色部分是没事的，而默认是鼠标移到这一溜都会打开history![451a28b661c8a53f488b2e16eaa2f907](https://user-images.githubusercontent.com/69051504/125151272-0ae46f00-e178-11eb-887e-ebaad0e54e28.png)
 
     CSS：
 
@@ -2268,7 +2268,7 @@ height: inherit;
 
 1.  修改引用样式
 
-    ![](media/e4b7c06f80666ac0f6fd4e2c240dbffe.png)
+    ![e4b7c06f80666ac0f6fd4e2c240dbffe](https://user-images.githubusercontent.com/69051504/125151361-38311d00-e178-11eb-9ad0-19949b11d8a2.png)
 
     CSS：
 
@@ -2280,7 +2280,7 @@ background-color: \#f5f5ef; }
 
 1.  **缩小滚动条宽度，换浅色**（默认的滚动条贼粗贼丑）
 
-    ![](media/905270861e9d05e3160165653677d6e5.png)
+    ![905270861e9d05e3160165653677d6e5](https://user-images.githubusercontent.com/69051504/125151310-1c2d7b80-e178-11eb-8f2a-63c8e8b9ffc9.png)
 
     CSS：
 
@@ -2324,15 +2324,15 @@ background: \#ccc;
     [https://hannesfrank.github.io/remnote-library/\#/library](https://hannesfrank.github.io/remnote-library/#/library)
     里几个好用的插件👇
 
-    ![](media/69cd6129e3f66b11161a6723647117bb.png)
+    ![69cd6129e3f66b11161a6723647117bb](https://user-images.githubusercontent.com/69051504/125151260-04ee8e00-e178-11eb-9d8a-4ba4a89b1bd1.png)
 
 2.  **👆Column Table**（在library找不到了，可能是从论坛找的，这里给一份）
 
-    ![](media/d9052bf07ae3409f16819221ce7dac4e.png)
+    ![d9052bf07ae3409f16819221ce7dac4e](https://user-images.githubusercontent.com/69051504/125151353-349d9600-e178-11eb-994a-7dbd35f65100.png)
 
     **打上Tag👇**
 
-    ![](media/84a4e8f9dda5b55f325f4f20522be8eb.png)CSS：
+    ![84a4e8f9dda5b55f325f4f20522be8eb](https://user-images.githubusercontent.com/69051504/125151262-061fbb00-e178-11eb-8e48-c8bb203f4f7f.png)CSS：
 
 .tree-node-container[data-rem-container-tags\~=column-table] \> .TreeNode \>
 .tree-node-container {
@@ -2455,7 +2455,7 @@ grid-column: 6;
 
 1.  **微调Blockquote**（灰色条条、灰色字体）
 
-    ![](media/7835b34cbdf1aee620b2ea3444d682d4.png)
+    ![7835b34cbdf1aee620b2ea3444d682d4](https://user-images.githubusercontent.com/69051504/125151290-133caa00-e178-11eb-922f-a825f49f6013.png)
 
     Code：
 
@@ -2538,7 +2538,7 @@ background-color: \#dce2ff;
 
 1.  **抬高 References的位置（有朋友嫌reference离内容太远，太下面了）**
 
-    ![](media/17d4585f849effdfd733066684366cbf.png)
+    ![17d4585f849effdfd733066684366cbf](https://user-images.githubusercontent.com/69051504/125151239-fbfdbc80-e177-11eb-9f02-1f9a9cade89e.png)
 
     CSS:
 
@@ -2546,7 +2546,7 @@ background-color: \#dce2ff;
 
 1.  **在 Column-Table 的基础上修改，支持标签定义宽距**
 
-    **![](media/eced5442223d8f85832d3b8c3e87ead3.png)**
+    **![eced5442223d8f85832d3b8c3e87ead3](https://user-images.githubusercontent.com/69051504/125151376-3e26fe00-e178-11eb-9645-7188bff0aad2.png)**
 
 .tree-node-container[data-rem-container-tags\~=column-table] \> .TreeNode \>
 .tree-node-container {
@@ -2715,7 +2715,7 @@ grid-column: span 12;
 
     一些需要**强提醒**的信息，用动态字可以很容易发现，或许是一种使用场景
 
-    ![](media/02682b1849a4118a70cd0a43f0456c8f.gif)
+    ![02682b1849a4118a70cd0a43f0456c8f](https://user-images.githubusercontent.com/69051504/125151282-0fa92300-e178-11eb-8098-596b653e614d.gif)
 
     可以自定义速度、方向、颜色。
 
@@ -2754,11 +2754,11 @@ background-position: -100% 0;
 
 1.  **通过打Tag为当前Rem加删除线**（这个CSS不知道是谁截图进我的列表里来的…所以没有Code）
 
-    ![](media/957e94438a65b6075a9a152f84230c78.png)
+    ![957e94438a65b6075a9a152f84230c78](https://user-images.githubusercontent.com/69051504/125151277-0d46c900-e178-11eb-8fdb-51099cbc40f6.png)
 
     👆这种实现方式只能应用于整个Rem，可以参考**第7点**将文本高亮转换为字体颜色的方式，**为某种高亮颜色配置CSS样式为删除线👇**
 
-    **![](media/78e10e0cc631e1987d9980de2ecc8425.png)**
+    **![78e10e0cc631e1987d9980de2ecc8425](https://user-images.githubusercontent.com/69051504/125151261-05872480-e178-11eb-9135-c5438ec4fa94.png)**
 
     **CSS：**
 
@@ -2789,7 +2789,7 @@ text-decoration-line: line-through;
 
     为了加大距离，我们将下划线样式重定义，得到如下效果👇
 
-    ![](media/4820e26274efa24f87d028cb6032d374.png)
+    ![4820e26274efa24f87d028cb6032d374](https://user-images.githubusercontent.com/69051504/125151286-120b7d00-e178-11eb-8b8b-f0904b2d79f8.png)
 
     CSS：
 
@@ -2813,7 +2813,7 @@ padding-bottom: 1px;
 
 >   **💡提醒1**：因为**使用边框伪装为下划线**，所以如果**高亮**或者其他样式设置了**圆角**（border-radius），这个「下划线」就会弯起来，如下图的黄色高亮👇
 
->   ![](media/96557d24a230f31c98be86361dd1c190.png)
+>   ![96557d24a230f31c98be86361dd1c190](https://user-images.githubusercontent.com/69051504/125151300-1768c780-e178-11eb-9807-2aaa98b0a70a.png)
 
 >   **💡提醒2**：下面这段CSS也能达到同样的目的，但是**不能和加粗兼容**（显示效果为加粗的文字不显示下划线，原因不明）
 
@@ -2836,11 +2836,11 @@ text-underline-position: under;
 
     默认情况下，将在预览和引用的 portal 中看到别名👇
 
-    ![](media/df23c704d620f0861d40b54deeb5de32.png)
+    ![df23c704d620f0861d40b54deeb5de32](https://user-images.githubusercontent.com/69051504/125151358-36675980-e178-11eb-8f29-d50b9bd2558a.png)
 
     使用 CSS 隐藏后👇
 
-    ![](media/959c00d814a2733b6195f7bd6c16eed3.png)
+    ![959c00d814a2733b6195f7bd6c16eed3](https://user-images.githubusercontent.com/69051504/125151279-0e77f600-e178-11eb-8f6c-a451a5cff1dc.png)
 
     CSS:
 
@@ -2870,7 +2870,7 @@ display: none;
 
     打 Tag 前👇
 
-    ![](media/34bbbda969f9accc385f5d159e4468ec.png)
+    ![34bbbda969f9accc385f5d159e4468ec](https://user-images.githubusercontent.com/69051504/125151245-ff914380-e177-11eb-8698-94e262d77f2b.png)
 
     通过打 Tag 进行侧边批注👇（一左一右两个tag：**left** **sidenoteright**）
 
@@ -2926,7 +2926,7 @@ border-radius:10px;
 
     **效果**
 
-    ![](media/e9bb394fa42c103a325af6ae9955b2c3.png)![](media/d290c1cebae0cbb40581b4926cb61853.png)
+    ![e9bb394fa42c103a325af6ae9955b2c3](https://user-images.githubusercontent.com/69051504/125151365-39fae080-e178-11eb-96f8-9dae8f427ed1.png)![d290c1cebae0cbb40581b4926cb61853](https://user-images.githubusercontent.com/69051504/125151349-323b3c00-e178-11eb-8abd-36246e2c795a.png)
 
     **代码**
 
@@ -2947,7 +2947,7 @@ border-color: \#A0C2DF;
 
     **效果**
 
-    **![](media/154ff137866316ab7234b324be971896.png)![](media/4289faaf0e0de34beaba244227ae6c5c.png)**
+    **![154ff137866316ab7234b324be971896](https://user-images.githubusercontent.com/69051504/125151269-09b34200-e178-11eb-8c18-10a417bc5223.png)![4289faaf0e0de34beaba244227ae6c5c](https://user-images.githubusercontent.com/69051504/125151285-10da5000-e178-11eb-96ed-366ade85afd5.png)**
 
     **代码**
 
@@ -2967,9 +2967,9 @@ rgba(85,205,196,0) 0%);
 
     **效果**
 
-    **![](media/685384c6428585f4a983c092691086b7.png)**
+    **![685384c6428585f4a983c092691086b7](https://user-images.githubusercontent.com/69051504/125151307-1afc4e80-e178-11eb-9d8b-e276b9119260.png)**
 
-    **![](media/49d62805b839240f7fff4217fb22f3c1.png)**
+    **![49d62805b839240f7fff4217fb22f3c1](https://user-images.githubusercontent.com/69051504/125151255-03bd6100-e178-11eb-892f-b0959438e08b.png)**
 
     **代码**
 
@@ -2998,12 +2998,12 @@ box-shadow: 0px 0px 0px 1px \#a0c0e0;
 
 **如果你刚好有使用**[**OneQuick**](https://onequick.org/)**，可以使用本方法**👇
 
-![](media/e41393c3783a60f7467dd0d5d4664cee.png)
+![e41393c3783a60f7467dd0d5d4664cee](https://user-images.githubusercontent.com/69051504/125151368-3bc4a400-e178-11eb-8bf4-fec33a1d481b.png)
 
 👆输入一样的两个 [
 就行，onequick的短语替换识别逻辑**不区分中英符号（所以英文输入两个[[也是一样的）**
 
-效果：![](media/dd384c1cfb6f253e0c2925706120d932.gif)
+效果：![dd384c1cfb6f253e0c2925706120d932](https://user-images.githubusercontent.com/69051504/125151356-36675980-e178-11eb-8a2c-4e3d394208b6.gif)
 
 替换逻辑为：将**键入**的内容删除，再输入**替换为**的内容（模拟键盘输入，而不是粘贴）
 
@@ -3030,13 +3030,13 @@ Rem，逻辑和前面的描述原因一致，不再赘述。
 
 具体参考可以如下, 建议绑定RN进程
 
-![](media/e4a02cfe203725c4767ad7fc9765b3bf.png)
+![e4a02cfe203725c4767ad7fc9765b3bf](https://user-images.githubusercontent.com/69051504/125151360-37988680-e178-11eb-87cb-14e75bed6386.png)
 
-![](media/ae910af002f20f33fbd0e537190d3095.png)
+![ae910af002f20f33fbd0e537190d3095](https://user-images.githubusercontent.com/69051504/125151324-25b6e380-e178-11eb-9f40-cab532090694.png)
 
-![](media/be89bd04775bb11be5f48451e4016494.png)
+![be89bd04775bb11be5f48451e4016494](https://user-images.githubusercontent.com/69051504/125151332-29e30100-e178-11eb-8590-96f5778a8169.png)
 
-![](media/ecbbe2a6bb4e9ee97187c5cf66a6b815.png)
+![ecbbe2a6bb4e9ee97187c5cf66a6b815](https://user-images.githubusercontent.com/69051504/125151374-3d8e6780-e178-11eb-8f33-4b500e510b64.png)
 
 使用\#1 输入 \#\# (英文输入法)
 
@@ -3044,11 +3044,11 @@ Rem，逻辑和前面的描述原因一致，不再赘述。
 
 使用pp 替换 ctrl + p 动作(推荐) **中文输入发下, 光标不激活也可以正常使用**
 
-![](media/f110b2fbc15f6f976e1b366a5fab5b9d.png)
+![f110b2fbc15f6f976e1b366a5fab5b9d](https://user-images.githubusercontent.com/69051504/125151381-40895800-e178-11eb-94fe-e5d58428a7de.png)
 
-![](media/f6eec3d4c6b9013ceafdde1327af7df8.png)
+![f6eec3d4c6b9013ceafdde1327af7df8](https://user-images.githubusercontent.com/69051504/125151378-3f582b00-e178-11eb-8cda-a755a35e0ce9.png)
 
-![](media/e7df2f2f01c589bdb24d28e0e32807e4.png)
+![e7df2f2f01c589bdb24d28e0e32807e4](https://user-images.githubusercontent.com/69051504/125151364-38c9b380-e178-11eb-87ad-78d16e901b1f.png)
 
 可以用上面免费的Onequick, 如下简化设置也可以
 
@@ -3056,7 +3056,7 @@ Rem，逻辑和前面的描述原因一致，不再赘述。
 
 使用[1 替换输入 [[(英文输入法
 
-![](media/504159f36e4ab48a4c493e9525f1e1f2.png)
+![504159f36e4ab48a4c493e9525f1e1f2](https://user-images.githubusercontent.com/69051504/125151306-1a63b800-e178-11eb-8112-c7a8c3303bdd.png)
 
 侧边栏(Sidebar)文件夹自定义
 
@@ -3065,25 +3065,25 @@ Rem，逻辑和前面的描述原因一致，不再赘述。
 **背景介绍：**
 
 打开Settings→Sidebar→Customize Sidebar Sections
-👇![](media/f235c2b28c998be9baa6e3efd56379b0.png)
+👇![f235c2b28c998be9baa6e3efd56379b0](https://user-images.githubusercontent.com/69051504/125151382-4121ee80-e178-11eb-871a-e79d34cac14e.png)
 
 可以看到3个**search
 portal**，内容和左边**Sidebar**内容一致👇（直接×掉搜索框左边对应的列表就没了）![5d29ef7b4ea569f1f0a44c2e1f3765b3](https://user-images.githubusercontent.com/69051504/125151204-ec7e7380-e177-11eb-8207-c74e0d13cfd0.png)
 
 展开Pinned查看，可以发现，搜索参数是名为Pinned的一个**power-up Rem**👇
 
-![](media/1821681e7acd142decba43667141e88b.png)
+![1821681e7acd142decba43667141e88b](https://user-images.githubusercontent.com/69051504/125151309-1c2d7b80-e178-11eb-84d2-921574822c58.png)
 
 点进去可以修改名称👇
 
-![](media/dcbd8e13abf56ac3eeed670cde489942.png)
+![dcbd8e13abf56ac3eeed670cde489942](https://user-images.githubusercontent.com/69051504/125151355-35cec300-e178-11eb-95e2-24c3c627f876.png)
 
 **自定义**：
 
 所以自定义侧边栏的方式就是直接在Document Sidebar 里建立自己所需的**search
 portal👇**
 
-**![](media/40dc5706e414f6d2f6489b40c901e296.png)**
+**![40dc5706e414f6d2f6489b40c901e296](https://user-images.githubusercontent.com/69051504/125151248-015b0700-e178-11eb-99cf-093202edb85b.png)**
 
 **tips**：直接在search
 portal里搜索文本👆，**几乎必然得不到满意的搜索内容**。建议使用搜索**标签**等方式调整适合自己的搜索方案。（软件可以解决一部分问题，但是对于内容的个性化管理总是需要使用者自己定制）
@@ -3103,7 +3103,7 @@ sidebar页面一次，侧边栏显示立刻就好了。
 
 效果：彩色字，tag也用彩色字
 
-![](media/955aefda1d675203ea57a3330db08b4b.png)
+![955aefda1d675203ea57a3330db08b4b](https://user-images.githubusercontent.com/69051504/125151276-0d46c900-e178-11eb-8176-3d9ad37e2569.png)
 
 CSS:
 
@@ -3239,7 +3239,7 @@ color: \#9C7ACC;
 
 方案二：用彩色字，tag仍然是高亮
 
-效果：![](media/a8f053594ac0366097a5eb584c4112e4.png)
+效果：![a8f053594ac0366097a5eb584c4112e4](https://user-images.githubusercontent.com/69051504/125151314-1fc10280-e178-11eb-82a7-b91dc9c07deb.png)
 
 CSS代码：
 
@@ -3441,12 +3441,12 @@ display : none;
 
 如果父Rem只有两个字的话，引用该Rem的时候会显示一个带有父Rem的路径，如下图所示：
 
-![](media/89b26259de314c845399ab3c2f05c8d0.png)
+![89b26259de314c845399ab3c2f05c8d0](https://user-images.githubusercontent.com/69051504/125151263-06b85180-e178-11eb-9782-981342e77322.png)
 
 解决方法如下：设置-\>Interface-\>Add Custom CSS-\>Add Blank CSS
 Block，如下图所示：
 
-![](media/db1d47cfbe52ea29da77db04559eb6e9.png)
+![db1d47cfbe52ea29da77db04559eb6e9](https://user-images.githubusercontent.com/69051504/125151354-349d9600-e178-11eb-8d9f-13a9d546cf0f.png)
 
 添加如下代码：
 
@@ -3472,7 +3472,7 @@ display : none;
 
 设置完成后的效果如下：
 
-![](media/f522cebe786fab31a3e534fb730f277b.png)
+![f522cebe786fab31a3e534fb730f277b](https://user-images.githubusercontent.com/69051504/125151383-41ba8500-e178-11eb-94a5-c4c6e4cd369e.png)
 
 隐藏挖空cloze右边的倒三角形
 
@@ -3490,7 +3490,7 @@ display: none;
 
 before（鼠标未放在该Rem上）:
 
-![](media/19d403691c409256b4d015711b0b4fe9.png)
+![19d403691c409256b4d015711b0b4fe9](https://user-images.githubusercontent.com/69051504/125151240-fbfdbc80-e177-11eb-8070-e67efe751ed1.png)
 
 after（鼠标未放在该Rem上）:
 
@@ -3518,11 +3518,11 @@ display: none;
 
 另外建议在“始终隐藏cloze右边的倒三角形”这条CSS的标题后面加上一个好记的代码，比如666
 
-![](media/a977e6d66a7c552c3bf389b6b534b44a.png)
+![a977e6d66a7c552c3bf389b6b534b44a](https://user-images.githubusercontent.com/69051504/125151320-23ed2000-e178-11eb-9d0d-cdc9011e2dcd.png)
 
 这样就可以通过快捷键**ctrl + p**快速搜索到这条CSS
 
-![](media/865061bf0d48fc221bbc934d47da6a88.png)
+![865061bf0d48fc221bbc934d47da6a88](https://user-images.githubusercontent.com/69051504/125151308-1b94e500-e178-11eb-8b88-d3d67ff69ab3.png)
 
 （tag as document将其钉在左侧栏Draft里也行）
 
@@ -3564,11 +3564,11 @@ display: none;
 
 before:
 
-![](media/012f78f4ab11e2c902af9a929ac40e22.png)
+![012f78f4ab11e2c902af9a929ac40e22](https://user-images.githubusercontent.com/69051504/125151235-f99b6280-e177-11eb-8c4f-1a4ea5bc6166.png)
 
 after:
 
-![](media/38536de433614a987a13545c8b66b485.png)
+![38536de433614a987a13545c8b66b485](https://user-images.githubusercontent.com/69051504/125151296-15066d80-e178-11eb-95c0-a4668a8b0994.png)
 
 （参考：[CSS
 相邻兄弟选择器](https://www.w3school.com.cn/css/css_selector_adjacent_sibling.asp)）
@@ -3577,13 +3577,13 @@ after:
 
 如果两个挖空之间全是普通字符，没有带格式的字符（即斜体、粗体、高亮等）或者公式、引用等内容，那么卡片中后面的那个挖空将不会显示。比如下面这个例子，一共3个挖空，但卡片中只显示了前2个：
 
-![](media/9fa2971c4a848e51d8100029cb0a1334.png)
+![9fa2971c4a848e51d8100029cb0a1334](https://user-images.githubusercontent.com/69051504/125151231-f902cc00-e177-11eb-80ea-4eba6bc37459.png)
 
-![](media/47bcfe067f6f413658d699fe20ec685e.png)
+![47bcfe067f6f413658d699fe20ec685e](https://user-images.githubusercontent.com/69051504/125151252-0324ca80-e178-11eb-8b35-1c6ad5937f1d.png)
 
 解决办法就是，在两个挖空之间找到一个标点或空格，将其设置为斜体或粗体或高亮（可以自己修改CSS将其中一种高亮颜色改为白色）。修改后👇
 
-![](media/6607d168105c903f17003aabe3035539.png)
+![6607d168105c903f17003aabe3035539](https://user-images.githubusercontent.com/69051504/125151288-12a41380-e178-11eb-876b-b8f722320fdd.png)
 
 行间公式挖空下划线缩短
 
@@ -3595,20 +3595,20 @@ before:
 
 after:
 
-![](media/95d2cc1801c2654c37c892dadcc9b396.png)
+![95d2cc1801c2654c37c892dadcc9b396](https://user-images.githubusercontent.com/69051504/125151266-08821500-e178-11eb-8b46-816d5b198ebc.png)
 
 该CSS存在的Bug:
 可能会导致行内公式挖空的下划线不整齐，我认为该bug目前无解。如下图👇
 
-![](media/fdcc7afe21d45a9af52263763ae4f4a8.png)
+![fdcc7afe21d45a9af52263763ae4f4a8](https://user-images.githubusercontent.com/69051504/125151387-43844880-e178-11eb-99d8-84a92a9af1d7.png)
 
 该bug也存在于行间公式中，比如：
 
-![](media/520a69067e19e7e0bc24645455be35be.png)
+![520a69067e19e7e0bc24645455be35be](https://user-images.githubusercontent.com/69051504/125151273-0c159c00-e178-11eb-8560-2343055324c6.png)
 
 解决办法就是在公式源码的外侧套一对花括号{ }，然后就正常了：
 
-![](media/eb5ed6ca5a786a607ef985b3f9dfbabf.png)
+![eb5ed6ca5a786a607ef985b3f9dfbabf](https://user-images.githubusercontent.com/69051504/125151371-3c5d3a80-e178-11eb-9750-92f665415bb1.png)
 
 /\* 行间公式挖空下划线缩短 \*/
 
@@ -3665,14 +3665,14 @@ maestro来解决的方案。主要解决方式是把中文输入端换成KM内�
 
 -   **一、新建一个Remnote的group，设置为桌面端的remnote app启动时，可以运行**
 
-    -   ![](media/d7c4a1245a7ed00fefc6534b9405d21a.png)
+    -   ![d7c4a1245a7ed00fefc6534b9405d21a](https://user-images.githubusercontent.com/69051504/125151343-2fd8e200-e178-11eb-8655-7ee339e287a2.png)
 
 -   **二、具体的运行设置，可以参考下图**
 
--   ![](media/c68a83c46f43d63b6ee9640d4963b946.png)
+-   ![c68a83c46f43d63b6ee9640d4963b946](https://user-images.githubusercontent.com/69051504/125151337-2c455b00-e178-11eb-92ca-ed918a5d6d68.png)
 
     -   注意：这一段是我激活keyboard
-        maestro内置输入器的关键词。同理也可以换成快捷键。![](media/ff6a48b48df1ad4de4862b17ec67369f.png)
+        maestro内置输入器的关键词。同理也可以换成快捷键。![ff6a48b48df1ad4de4862b17ec67369f](https://user-images.githubusercontent.com/69051504/125151388-441cdf00-e178-11eb-928d-dd46935d3f51.png)
 
     -   最后的clipboard 0是为了把上一步输入进去的内容删掉，避免占用剪贴板。
 
@@ -3695,7 +3695,7 @@ https://zhuanlan.zhihu.com/p/372744428
 
 ![2f244a8d6d1649e6beda861483a38fe4](https://user-images.githubusercontent.com/69051504/125151192-e8525600-e177-11eb-961a-5a1995e459fe.png)直接默认隐藏最舒服，默认一条横在那还是太丑了
 
-![](media/a87861860baab071c607311499eacf9c.gif)
+![a87861860baab071c607311499eacf9c](https://user-images.githubusercontent.com/69051504/125151321-2485b680-e178-11eb-9240-999d11d9eaf1.gif)
 
 .mosaic-tile .mosaic-window-toolbar .mosaic-window-controls.bp3-button-group \>
 button {
@@ -3791,7 +3791,7 @@ background-color: var(--main-background-c);
 
 复习模式：在大纲正文中隐藏所有卡片背面
 
-![](media/c45f1e9871f568038eb64ac77984d6c5.png)
+![c45f1e9871f568038eb64ac77984d6c5](https://user-images.githubusercontent.com/69051504/125151336-2c455b00-e178-11eb-8746-1a0f81a766a9.png)
 
 👉 [点击此处获取CSS](https://hannesfrank.github.io/remnote-library/#/library)
 
@@ -3824,9 +3824,9 @@ Lists and Sets.
 安装方法：
 
 点击上面这个按钮，然后在Custom CSS界面末尾空白处直接粘贴
-，不用新建代码块。下图表示CSS代码正确添加👇![](media/9a3f9c2fe97fec203f8188e97f903563.jpeg)
+，不用新建代码块。下图表示CSS代码正确添加👇![9a3f9c2fe97fec203f8188e97f903563](https://user-images.githubusercontent.com/69051504/125151226-f607db80-e177-11eb-8a59-0e29cf5fd1fe.jpeg)
 
-![](media/7dbab93b4085c04a08eb1786b4a00d6b.png)
+![7dbab93b4085c04a08eb1786b4a00d6b](https://user-images.githubusercontent.com/69051504/125151212-f0aa9100-e177-11eb-86f5-615cbf9656cf.png)
 
 如果发现有公式没有被遮挡完全的话，参考这个[issue](https://github.com/hannesfrank/remnote-library/issues/12)(官方已解决)，在前3个CSS中添加代码：
 
