@@ -195,7 +195,7 @@ h
 
 remnote测试版地址
 
-![](media/2dc3a2ea477215c9251df0b669651042.png)
+![2dc3a2ea477215c9251df0b669651042](https://user-images.githubusercontent.com/69051504/125151191-e7b9bf80-e177-11eb-9280-246b725eb856.png)
 
 测试版pro用户和终身买断用户可以使用，大部分新功能和bug修复都在测试版上优先进行，可以到设置里看到版本号。<https://beta.remnote.io/beta_server>
 
@@ -332,7 +332,7 @@ python3 obTool.py obVault目录
 
     -   <https://github.com/remnoteio/remnote-issues/issues>
 
-    -   如果你英文不太好，可以用翻译工具把中文翻为英文，英文又翻译为中文你能看懂的话，这样老外开发者差不多也能看懂。![](media/1d0a8109ca724919119172c0041d06e2.png)![](media/99ee6489bc8eae1c342e903989849e23.png)
+    -   如果你英文不太好，可以用翻译工具把中文翻为英文，英文又翻译为中文你能看懂的话，这样老外开发者差不多也能看懂。![1d0a8109ca724919119172c0041d06e2](https://user-images.githubusercontent.com/69051504/125151187-e4becf00-e177-11eb-806c-62d67341651f.png)
 
         -   在线翻译DeepL墙裂推荐，很多专业内容要比谷歌翻译准确一些，学校强势英专生天天用：D
 
@@ -560,7 +560,7 @@ RN订阅付费及学生优惠
 
             -   不是所有的借记卡都可以使用, 猜测的可用卡号范围在622\~628范围内
 
-                ![](media/3debef9e1df80af461462149f66ec496.png)
+                ![3debef9e1df80af461462149f66ec496](https://user-images.githubusercontent.com/69051504/125151196-e9838300-e177-11eb-80b8-5aa78de55f55.png)
 
                 **而常见的621开头的借记卡是不行的**
 
@@ -1040,7 +1040,7 @@ j![](media/8b20f030d47f834786232ebe50ff655e.png)
     自用](https://www.remnote.io/a/custom-css/605b0fa0a0cb6f003998df4a),
     点击左边链接，预览图如下：
 
-    ![](media/2c579d21f961f8fafbc13f500fef54d7.png)
+    ![2c579d21f961f8fafbc13f500fef54d7](https://user-images.githubusercontent.com/69051504/125151190-e6889280-e177-11eb-9a0c-8d022626d695.png)
 
 CSS：只修改背景色
 
@@ -1567,7 +1567,7 @@ win7系统可以用搜狗输入法输入emoji
         -   2.
             走file协议不会闪图，但无法自动读取html文件内的网页标题，显示效果太抽象
 
-        -   ![](media/5f51088bd3c77929981b8b2048b1b79b.png)
+        -   ![5f51088bd3c77929981b8b2048b1b79b](https://user-images.githubusercontent.com/69051504/125151205-ec7e7380-e177-11eb-8df4-cea87febd32b.png)
 
         -   3\. 使用chfs可以解决图片和html文件的问题，而且chfs使用很傻瓜式
 
@@ -1587,7 +1587,7 @@ win7系统可以用搜狗输入法输入emoji
 
     -   3\. 双击启动后，先观察左上角是正方形还是三角形。
 
-        -   如果是三角形，表示没启动，右边也会显示“服务未运行”，点一下变成正方形即可。![](media/0c394cb4956b0c15a087c62f3a0c63a4.png)![](media/bd8b7ba5eb500b9d13f86348d9e032c3.png)
+        -   如果是三角形，表示没启动，右边也会显示“服务未运行”，点一下变成正方形即可。![0c394cb4956b0c15a087c62f3a0c63a4](https://user-images.githubusercontent.com/69051504/125151167-c8bb2d80-e177-11eb-92c0-2ba4204321ba.png)
 
         -   变成正方形后，右边会有website之类的信息出来
 
@@ -1625,7 +1625,7 @@ win7系统可以用搜狗输入法输入emoji
 
         -   可以看到右边的绿字出来了,网址是可以点击的。鼠标移动上去还有二维码，方便手机访问。可以自己试试看访问效果。(比如把电脑上的电影共享一下，就可以直接在手机端看了)
 
-            -   ![](media/06e3304dc89a5ea4d52de22de0c54626.png)
+            -   ![06e3304dc89a5ea4d52de22de0c54626](https://user-images.githubusercontent.com/69051504/125151207-ed170a00-e177-11eb-973a-1d8599275ecd.png)
 
         -   对于Remnote本地库用户，用127.0.0.1:8080也同样可以访问这个本地站，网站还比较美观。
 
@@ -1636,7 +1636,7 @@ win7系统可以用搜狗输入法输入emoji
     -   9\. 127.0.0.1:8080
         在浏览器登录后，界面一看就懂怎么操作了，里面全是跟本地文件夹对应的结构
 
-        -   ![](media/3e3bcffc1a98f3efc2899015a0f3d259.png)
+        -   ![3e3bcffc1a98f3efc2899015a0f3d259](https://user-images.githubusercontent.com/69051504/125151197-ea1c1980-e177-11eb-8dd7-71d603a9c3f4.png)
 
     -   10\. 复制网址
 
@@ -1650,7 +1650,7 @@ win7系统可以用搜狗输入法输入emoji
 
     -   第二种方式，点击二维码小图标，点复制链接按钮
 
-    -   ![](media/1ae5c6fd00405a92f8b191e7864c39ee.png)
+    -   ![1ae5c6fd00405a92f8b191e7864c39ee](https://user-images.githubusercontent.com/69051504/125151186-e4263880-e177-11eb-8c35-3e996b5df113.png)
 
     -   11\. 更方便的管理文件并得到地址的方式：使用我的quicker动作
 
@@ -1670,7 +1670,7 @@ win7系统可以用搜狗输入法输入emoji
 
     -   同样一下先停止服务，然后如图操作，“账户控制”-“白名单”-填入“127.0.0.1”。只让127.0.0.1访问，也是只有自己当前的机器能访问。
 
-    -   ![](media/5bf12e0601f64fc3e376e6d51c7f7197.png)
+    -   ![5bf12e0601f64fc3e376e6d51c7f7197](https://user-images.githubusercontent.com/69051504/125151202-ebe5dd00-e177-11eb-992b-d97c0af9685b.png)
 
     -   15.
         还有很多其他功能，Remnote本地库用户不需要，自己去官网学习吧。比如进行更深的账号管理和权限管理，可以给局域网不同用户分配不同的访问权限。
@@ -1767,7 +1767,7 @@ RemNote引用（[[）显示“面包屑”的可能原因
 -   **问题：**使用“[[”引用方式时，引用内容有时会显示为“面包屑”样式，如下图右侧的两个红色标注框所示（Spaced
     Reptition；Forgetting Curve）。
 
-![](media/4baada7d2c9d5859e9ff8d0d4349370e.png)
+![4baada7d2c9d5859e9ff8d0d4349370e](https://user-images.githubusercontent.com/69051504/125151198-ea1c1980-e177-11eb-8eaf-82a82f077f11.png)
 
 -   **原因：**
 
@@ -1791,7 +1791,7 @@ RemNote引用（[[）显示“面包屑”的可能原因
     Descriptor】单独作为一个【Rem】，那么引用它的children将会显示面包屑，这时候需要在【Universal
     Descriptor】后面加上一点字符就可以解决。
 
-![](media/4e29df1b5e50631bce370a92f1f40604.png)
+![4e29df1b5e50631bce370a92f1f40604](https://user-images.githubusercontent.com/69051504/125151199-eab4b000-e177-11eb-8ea9-f1dcbc038c6c.png)
 
 -   关于引用多级列表下级元素显示面包屑的问题，RN中引用父级只有两个以下字符的【Children】会显示父级，三个及以上就不会。中英文都一样
 
@@ -2785,7 +2785,7 @@ text-decoration-line: line-through;
 
     **需求背景**：默认的下划线距离与文字的距离近👇，中文紧贴下划线，英文穿过下划线。
 
-    ![](media/2a906d61de02229c497e4e274baafec0.png)
+    ![2a906d61de02229c497e4e274baafec0](https://user-images.githubusercontent.com/69051504/125151189-e6889280-e177-11eb-8ddf-0e03238490b4.png)
 
     为了加大距离，我们将下划线样式重定义，得到如下效果👇
 
@@ -2832,7 +2832,7 @@ text-underline-position: under;
 
     举例：一个带别名的 Rem👇
 
-    ![](media/0f49c3dbfbf7f42d14a9cd4971068b6f.png)
+    ![0f49c3dbfbf7f42d14a9cd4971068b6f](https://user-images.githubusercontent.com/69051504/125151185-e2f50b80-e177-11eb-885b-1e6506e9bbed.png)
 
     默认情况下，将在预览和引用的 portal 中看到别名👇
 
@@ -2874,7 +2874,7 @@ display: none;
 
     通过打 Tag 进行侧边批注👇（一左一右两个tag：**left** **sidenoteright**）
 
-    ![](media/3b887170b58a3add3deff3b53263279c.png)
+    ![3b887170b58a3add3deff3b53263279c](https://user-images.githubusercontent.com/69051504/125151194-e8525600-e177-11eb-8d44-0616411d015c.png)
 
     CSS：
 
@@ -3068,7 +3068,7 @@ Rem，逻辑和前面的描述原因一致，不再赘述。
 👇![](media/f235c2b28c998be9baa6e3efd56379b0.png)
 
 可以看到3个**search
-portal**，内容和左边**Sidebar**内容一致👇（直接×掉搜索框左边对应的列表就没了）![](media/5d29ef7b4ea569f1f0a44c2e1f3765b3.png)
+portal**，内容和左边**Sidebar**内容一致👇（直接×掉搜索框左边对应的列表就没了）![5d29ef7b4ea569f1f0a44c2e1f3765b3](https://user-images.githubusercontent.com/69051504/125151204-ec7e7380-e177-11eb-8207-c74e0d13cfd0.png)
 
 展开Pinned查看，可以发现，搜索参数是名为Pinned的一个**power-up Rem**👇
 
@@ -3494,7 +3494,7 @@ before（鼠标未放在该Rem上）:
 
 after（鼠标未放在该Rem上）:
 
-![](media/1ed7fed99240e442339ec71e757ac4b2.png)
+![1ed7fed99240e442339ec71e757ac4b2](https://user-images.githubusercontent.com/69051504/125151188-e5effc00-e177-11eb-8d50-26fe9a4c7549.png)
 
 **如果想始终隐藏**（即使鼠标选中该Rem也隐藏）倒三角形按钮的话，就这样写：
 
@@ -3591,7 +3591,7 @@ after:
 
 before:
 
-![](media/4f0fe5469f49e250cf9f5b52cc0cc967.png)
+![4f0fe5469f49e250cf9f5b52cc0cc967](https://user-images.githubusercontent.com/69051504/125151200-eb4d4680-e177-11eb-9e98-c2ff6cf58813.png)
 
 after:
 
@@ -3693,7 +3693,7 @@ https://zhuanlan.zhihu.com/p/372744428
 
 代码作者：。。。
 
-![](media/2f244a8d6d1649e6beda861483a38fe4.png)直接默认隐藏最舒服，默认一条横在那还是太丑了
+![2f244a8d6d1649e6beda861483a38fe4](https://user-images.githubusercontent.com/69051504/125151192-e8525600-e177-11eb-961a-5a1995e459fe.png)直接默认隐藏最舒服，默认一条横在那还是太丑了
 
 ![](media/a87861860baab071c607311499eacf9c.gif)
 
