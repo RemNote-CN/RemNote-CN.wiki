@@ -1,6 +1,7 @@
 RemNote协作知识库-新🌴
-目录
-[利用Onedrive同步本地库](#利用Onedrive同步本地库)
+目录  
+
+[利用Onedrive同步本地库](#利用Onedrive同步本地库)  
 
 **GITHUB社区**
 
@@ -896,7 +897,7 @@ C:\\Users\\UserName\\AppData\\Roaming\\RemNote
 
 >   ![](media/28ec1de9ae3c0a1911629c026dfe8fc9.png)
 
-利用Onedrive同步本地库
+## 利用Onedrive同步本地库
 
 下边内容添加人：如鱼得水
 
