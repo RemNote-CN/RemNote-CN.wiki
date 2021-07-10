@@ -793,7 +793,7 @@ python3 obTool.py obVault目录
     -   [谈谈RemNote的几个缺陷--离线不完美、搜索缺陷、数据支持缺陷 -
         知乎](https://zhuanlan.zhihu.com/p/353372124)
 
-    -   [RemNote威廉笔记教学024之RN如何以传统线性文本方式分享（markdown无序列表和标题互相转换的办法）Logseq标题转列表适用
+    -   [RemNote威廉笔记教学024之RN如何以传统线性文本方式分享（markdown无序列表和标题互相转换的办法）
         \- 知乎](https://zhuanlan.zhihu.com/p/353511183)
 
     -   [优雅的WorkFlowy双向链笔记软件，双向链云笔记的首选！（双向链wiki块引用和块嵌入用功能测评-续承了RoamResearch的主力特征）
