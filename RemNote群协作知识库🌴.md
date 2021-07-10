@@ -1,4 +1,6 @@
 RemNote协作知识库-新🌴
+[本文图床](https://github.com/RemNote-CN/RemNote-CN/discussions/35)
+
 目录  
 
 [利用Onedrive同步本地库](#利用Onedrive同步本地库)  
