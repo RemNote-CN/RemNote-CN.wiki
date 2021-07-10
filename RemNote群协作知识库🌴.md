@@ -1,6 +1,7 @@
 RemNote协作知识库-新🌴
 [本文图床](https://github.com/RemNote-CN/RemNote-CN/discussions/35)
 
+---
 - 目录
 	- [🚩新手小白看过来（如何入门）](#🚩新手小白看过来（如何入门）)
 	- [此文档使用提醒](#此文档使用提醒)
@@ -57,7 +58,7 @@ RemNote协作知识库-新🌴
 	- [AutoHotkey直接自动上传图片chfs服务器，并粘贴图片地址到剪切板](#AutoHotkey直接自动上传图片chfs服务器，并粘贴图片地址到剪切板)
 		- [必备的CSS能解决一些问题](#必备的CSS能解决一些问题)
 		- [HTML JS入门教程](#HTML JS入门教程)  
-
+---
 
 **GITHUB社区**
 
