@@ -3,7 +3,6 @@ RemNote协作知识库-新🌴
 
 目录  
 
-[利用Onedrive同步本地库](#利用Onedrive同步本地库)  
 
 **GITHUB社区**
 
@@ -16,7 +15,7 @@ RemNote协作知识库-新🌴
 
 访问方式3 [RemNote-CN](https://github.com.cnpmjs.org/RemNote-CN/RemNote-CN)
 
-此文档使用提醒
+## 此文档使用提醒
 
 小伙伴们请注意：下边这段是知识库sx的使用规则，如果你不向知识库内添加内容（欢迎添加），可以直接Ctrl+F搜索你感兴趣的关键词使用本库，无需阅读本节。
 
@@ -122,7 +121,7 @@ h
 
     -   这个文档为公开共享文档，请勿在此书写任何你不想无条件公开的内容。
 
-怎么备份RN（演示格式）
+## 怎么备份RN（演示格式）
 
 -   下边内容分享/更新人：Seagull 、糖油粑粑（20210402175204）
 
@@ -176,7 +175,7 @@ h
 
 ![d276d3deaf77fb7d4bb3551f58e6decb](https://user-images.githubusercontent.com/69051504/125151348-323b3c00-e178-11eb-8d91-9b00a5184afd.png)![46ebac46b2877e0b7333c80667f10eba](https://user-images.githubusercontent.com/69051504/125151251-028c3400-e178-11eb-9854-34f696d86224.png)
 
-🚩新手小白看过来（如何入门）
+## 🚩新手小白看过来（如何入门）
 
 -   下边内容分享/更新人：Seagull
 
@@ -201,7 +200,7 @@ remnote测试版地址
 
 测试版pro用户和终身买断用户可以使用，大部分新功能和bug修复都在测试版上优先进行，可以到设置里看到版本号。<https://beta.remnote.io/beta_server>
 
-怎么迁移Obsidian文档到;RemNote
+## 怎么迁移Obsidian文档到RemNote
 
 首先查看文档
 
@@ -238,7 +237,7 @@ python3 obTool.py obVault目录
 
 -   导入压缩包到Rn(具体参考文首的知乎文档)
 
-💡群内常见问题与解答
+## 💡群内常见问题与解答
 
 -   （可以把你的遇到的问题写在下方给知道的成员来回答）
 
@@ -538,7 +537,7 @@ python3 obTool.py obVault目录
 
     -   Ctrl+F搜索时间戳可以进行文内双向链接跳转
 
-RN订阅付费及学生优惠
+## RN订阅付费及学生优惠
 
 -   下边均是群友经验仅供参考，106788769群与RemNote无任何利益关系
 
@@ -642,7 +641,7 @@ RN订阅付费及学生优惠
 
 ![ccd7e6841836af9c1dee6d3d79f45cce](https://user-images.githubusercontent.com/69051504/125151340-2e0f1e80-e178-11eb-9976-260ae2c0528f.png)
 
-威廉的RemNote专栏文章总汇
+## 威廉的RemNote专栏文章总汇
 
 -   下边内容分享/更新人：Seagull
 
@@ -815,7 +814,7 @@ RN订阅付费及学生优惠
     -   [flowchart一款输入文字变流程图双向链接笔记小工具，可把你RemNote笔记贴入后快速观察结构
         \- 知乎](https://zhuanlan.zhihu.com/p/357209594)
 
-群内RN增强脚本说明
+## 群内RN增强脚本说明
 
 >   本群群友分享和撰写的好用RN脚本， 方便大家更方便快捷的使用RN。
 
@@ -857,7 +856,7 @@ Quicker：
 
 ![f9160db33e699bcae36929e662870732](https://user-images.githubusercontent.com/69051504/125151384-42531b80-e178-11eb-9b66-d31643aea0b6.png)
 
-我的RemNote备份方案
+## 我的RemNote备份方案
 
 下边内容添加人：entropy
 
@@ -934,7 +933,7 @@ C:\\Users\\UserName\\AppData\\Roaming\\RemNote
 
 -   这样可以实现不同的设备remnote本地库的双向同步。
 
-Remnote离线数据的同步、备份、转移——杂项
+## Remnote离线数据的同步、备份、转移——杂项
 
 -   在C:\\Users\\\*\*\*\\AppData\\Roaming\\RemNote的文件夹下，随便添加文件或文件夹，不会影响Remnote的正常运行。
 
@@ -942,7 +941,7 @@ Remnote离线数据的同步、备份、转移——杂项
 
     -   当然，也可以把OneNote、OB、思源等其他软件的数据也放在这个文件夹下。便于多端同步、手动备份、U盘移动。
 
-借助RemNote把anki打印为漂亮的PDF
+## 借助RemNote把anki打印为漂亮的PDF
 
 下边内容添加人：Seagull
 
@@ -961,7 +960,7 @@ Remnote离线数据的同步、备份、转移——杂项
 <https://github.com/hannesfrank/remnote-library/tree/master/public/scrolls/print-helper>
 （它可以插入分页 ,隐藏黑点 增加行间距，感谢dvlcis的提供）
 
-浏览器的安全设置建议
+## 浏览器的安全设置建议
 
 \- 谷歌浏览器
 
@@ -995,7 +994,7 @@ Remnote离线数据的同步、备份、转移——杂项
 
 \- 设置-系统-关闭 Microsoft Edge后继续运行后台应用-关闭
 
-❗❗Custom CSS 代码生效逻辑
+## ❗❗Custom CSS 代码生效逻辑
 
 一些朋友刚开始使用 **Custom CSS**
 代码的时候可能会因为界面是英文的而没有注意到一些使用提示👇
@@ -1026,7 +1025,7 @@ CSS，作用为**将所有文本的颜色都改为红色**（请避免使用这�
 
 j![8b20f030d47f834786232ebe50ff655e](https://user-images.githubusercontent.com/69051504/125151220-f2745480-e177-11eb-8c67-ebbab8a325b9.png)
 
-🌈RemNote的CSS主题分享
+## 🌈RemNote的CSS主题分享
 
 **欢迎大家通过RemNote的分享功能分享主题到下方**
 
@@ -1088,7 +1087,32 @@ padding-right: 15px;
 
 ![8eb7b23eb7963f8fbc1cd6e35aedcc82](https://user-images.githubusercontent.com/69051504/125151223-f43e1800-e177-11eb-806b-baebe2da4478.png)
 
-: 隐藏Tag（圆点指示），鼠标掠过（hover）的时候显现：（by Jacey）
+## CSS：只修改背景色
+代码作者：夜伴轻雨、Jacey、开源AI
+    body {
+        background: #EAEAEF;
+    }
+    #document {
+        background: #EAEAEF;
+    }
+.hierarchy-editor-toolbar-container--opened #hierarchy-editor-toolbar {
+border-color: transparent;
+border-top: solid #EAEAEF;
+background-color: #EAEAEF;
+border-width: thin;
+white-space: nowrap;
+display: flex;
+align-items: center;
+height: 100%;
+padding-left: 15px;
+padding-right: 15px;
+}
+效果：
+ 
+
+
+## 隐藏Tag（圆点指示）鼠标掠过（hover）的时候显现（by Jacey）
+
 
 tag隐藏后的样式大家可以凭自己喜好发挥的，这里只是提供一种思路。
 
@@ -1201,7 +1225,7 @@ color:\#9C7ACC;
 
 }
 
-CSS：修改字体/Font的一些注意事项(by Jacey)
+## CSS：修改字体/Font的一些注意事项(by Jacey)
 
 >   总结一下自己和群友在字体设置方面的经验教训。有些小细节没顾到字体就无法生效。
 
@@ -1264,7 +1288,7 @@ opacity:1; /\*文字透明度，0-1之间。\*/
 
         比如我的这个字体CSS代码与暗黑主题相冲突了，那么我要么将暗黑主题来关闭，要么将字体CSS代码放到暗黑主题后面，就不会再有这个问题了。
 
-CSS: 隐藏外部链接，hover时显示链接名称(by Jacey)
+## CSS: 隐藏外部链接，hover时显示链接名称(by Jacey)
 
 在笔记里经常会插入外部网址链接，或者zotero和bookxnote的[]()格式的外部回链（用于直接跳转）。此方法通过修改linknode的css将所有外部链接都隐藏为一个浅色小点，鼠标掠过时恢复显示链接名称。![7f1fc09ada1cc0d6b8ff6a261a00a088](https://user-images.githubusercontent.com/69051504/125151215-f1dbbe00-e177-11eb-8fbb-a132f6d39d5a.png)
 
@@ -1337,7 +1361,7 @@ background-color: transparent;
 
 }
 
-CSS：修改(search) Portal/面包屑文字样式 (by Jacey)
+## CSS：修改(search) Portal/面包屑文字样式 (by Jacey)
 
 官方论坛上有人发过统一修改Portal和Search Portal路径的CSS：如下
 
@@ -1432,7 +1456,7 @@ display : ;
 
 }
 
-HTML JS入门教程
+## HTML JS入门教程
 
 -   有高级定制需求的可看一下这些教程，好的入门后再学习高级内容会很轻松。
 
@@ -1443,13 +1467,13 @@ HTML JS入门教程
 
 -   
 
-如何更新你分享的RemNote笔记
+## 如何更新你分享的RemNote笔记
 
 ![b7ff05d89157956f2b8ee55f2afba607](https://user-images.githubusercontent.com/69051504/125151326-26e81080-e178-11eb-8072-b4b909d0122a.png)
 
 用Export分享后的笔记只需要点Reshare（上图）就可以进行内容更新。
 
-必备的CSS能解决一些问题
+## 必备的CSS能解决一些问题
 
 分享人：Seagull
 
@@ -1511,7 +1535,7 @@ background-color: \#c9c9c9; }
 \#thinking-trail-history .thinking-trail-history__document-dot--active {
 background-color: \#8cc1ff!important; }
 
-免费版如何输入emoji（表情符号）
+## 免费版如何输入emoji（表情符号）
 
 win10平台使用微软拼音输入法 按win+. 快捷键就可以输入表情
 
@@ -1519,16 +1543,16 @@ win7系统可以用搜狗输入法输入emoji
 
 ![c3e442cda59cfa0b7f67bb4fb3e95598](https://user-images.githubusercontent.com/69051504/125151335-2bacc480-e178-11eb-9f4f-8215629cd766.png)
 
-免费版如何使用别名功能
+## 免费版如何使用别名功能
 
 <https://getquicker.net/sharedaction?code=876d12ff-d73c-47cf-526c-08d8deaca81b>
 
-免费版PDF功能代替方案
+## 免费版PDF功能代替方案
 
 -   [RemNote如何打造最强PDF跳转方案？ -
     知乎](https://zhuanlan.zhihu.com/p/352395553)
 
-免费版anki代替方案
+## 免费版anki代替方案
 
 原理：<https://zhuanlan.zhihu.com/p/26745DJ1435>
 
@@ -1537,11 +1561,11 @@ win7系统可以用搜狗输入法输入emoji
 快捷动作
 ：<https://getquicker.net/Sharedaction?code=32a1da42-229d-4bf7-e9c2-08d8e554e33d>
 
-使用键盘大师临时解决Mac端搜索和新建笔记的Bug
+## 使用键盘大师临时解决Mac端搜索和新建笔记的Bug
 
 ![6de16553eb11dd5844de29ad1d855821](https://user-images.githubusercontent.com/69051504/125151211-f011fa80-e177-11eb-9b85-722fe8da3c36.png)![a9bdb4313b722e9d070501cc1710959a](https://user-images.githubusercontent.com/69051504/125151317-20f22f80-e178-11eb-8839-ebbf6a3fecc8.png)l
 
-夜伴轻雨的B站RemNote教程
+## 夜伴轻雨的B站RemNote教程
 
 -   频道主页：<https://space.bilibili.com/10229821/channel/detail?cid=177223>
 
@@ -1703,7 +1727,7 @@ win7系统可以用搜狗输入法输入emoji
 
 <https://getquicker.net/sharedaction?code=c79fe4aa-265d-478c-982b-08d8f4a77a77>
 
-AutoHotkey直接自动上传图片chfs服务器，并粘贴图片地址到剪切板
+## AutoHotkey直接自动上传图片chfs服务器，并粘贴图片地址到剪切板
 
 -   使用软件
 
@@ -1762,7 +1786,7 @@ AutoHotkey直接自动上传图片chfs服务器，并粘贴图片地址到剪切
 
 -   下载下来后，将软件后缀名中的txt，去掉即可。
 
-RemNote引用（[[）显示“面包屑”的可能原因
+## RemNote引用（[[）显示“面包屑”的可能原因
 
 -   下边内容分享/更新人：糖油粑粑（20210331010028）
 
@@ -1837,7 +1861,7 @@ RemNote引用（[[）显示“面包屑”的可能原因
 
 ![06280d1654bb95715bdd1f783c46c349](https://user-images.githubusercontent.com/69051504/125151287-120b7d00-e178-11eb-872c-d0037988e54d.png)
 
-通过CSS Tag 对单个Rem 字体的样式修改
+## 通过CSS Tag 对单个Rem 字体的样式修改
 
 分享人：Don't Judge
 
@@ -1872,7 +1896,7 @@ Style）**和代码中的名称**（text-style）**是不一致的**，目前发
 
 2.  对应Tag名中的空格用连字符（减号）代替
 
-🗂️CSS片段分享
+## 🗂️CSS片段分享
 
 以下 CSS 相关内容已转到 [GitHub
 Wiki](https://github.com/5eagull/RemNote-CN/wiki)：[Custom CSS（自定义
@@ -2983,7 +3007,7 @@ box-shadow: 0px 0px 0px 1px \#a0c0e0;
 
 }
 
-⌨️中文输入法输入[[ \#\#及搜索(ctrl+p)崩溃解决
+## ⌨️中文输入法输入[[ \#\#及搜索(ctrl+p)崩溃解决
 
 （OneQuick & Quicker方案）
 
@@ -3060,7 +3084,7 @@ Rem，逻辑和前面的描述原因一致，不再赘述。
 
 ![504159f36e4ab48a4c493e9525f1e1f2](https://user-images.githubusercontent.com/69051504/125151306-1a63b800-e178-11eb-8112-c7a8c3303bdd.png)
 
-侧边栏(Sidebar)文件夹自定义
+## 侧边栏(Sidebar)文件夹自定义
 
 分享人：Don't Judge
 
@@ -3099,7 +3123,7 @@ Sidebar页面里，用Portal列出（自己想显示在左侧别栏的）任意R
 sidebar也列在侧边栏，当侧边栏不显示内容的情况出现就点击一下进入到document
 sidebar页面一次，侧边栏显示立刻就好了。
 
-不喜欢高亮，用彩字代替的CSS
+## 不喜欢高亮，用彩字代替的CSS
 
 方案一：
 
@@ -3399,7 +3423,7 @@ color: black;
 
 下边内容分享/更新人：开源AI（20210502102930）
 
-/\* 暗黑模式dark mode增加对比度 \*/
+/\* ## 暗黑模式dark mode增加对比度 \*/
 
 .dark-mode \#document, .dark-mode, .dark-mode-background {
 
@@ -3429,7 +3453,7 @@ filter: invert(0%);!important
 
 隐藏非顶级Rem引用前的竖线
 
-/\* 隐藏非顶级Rem引用前的竖线\*/
+/\* ## 隐藏非顶级Rem引用前的竖线\*/
 
 .rem-indented-indicator {
 
@@ -3437,7 +3461,7 @@ display : none;
 
 }
 
-隐藏非顶级Rem引用前的层级路径
+## 隐藏非顶级Rem引用前的层级路径
 
 下边内容分享/更新人：开源AI（20210501220001）
 
@@ -3476,7 +3500,7 @@ display : none;
 
 ![f522cebe786fab31a3e534fb730f277b](https://user-images.githubusercontent.com/69051504/125151383-41ba8500-e178-11eb-94a5-c4c6e4cd369e.png)
 
-隐藏挖空cloze右边的倒三角形
+## 隐藏挖空cloze右边的倒三角形
 
 代码作者：开源AI（202105061459）
 
@@ -3550,7 +3574,7 @@ display: none;
 
 }
 
-合并中的多个连续挖空
+## 合并中的多个连续挖空
 
 代码作者：开源AI（202105061505）
 
@@ -3612,7 +3636,7 @@ after:
 
 ![eb5ed6ca5a786a607ef985b3f9dfbabf](https://user-images.githubusercontent.com/69051504/125151371-3c5d3a80-e178-11eb-9750-92f665415bb1.png)
 
-/\* 行间公式挖空下划线缩短 \*/
+/\* ## 行间公式挖空下划线缩短 \*/
 
 .cloze {
 
@@ -3658,7 +3682,7 @@ background-color: rgba(210,225,248,.35);
 
 }
 
-Mac桌面端中文输入法光标位移的不完美解决（官方解决了）
+## Mac桌面端中文输入法光标位移的不完美解决（官方解决了）
 
 我不太会代码，想到一个使用keyboard
 maestro来解决的方案。主要解决方式是把中文输入端换成KM内置的……所以比较曲折，适合小段文字输入。
@@ -3683,7 +3707,7 @@ maestro来解决的方案。主要解决方式是把中文输入端换成KM内�
 
 视频时间戳
 
-RemNote利用YoutubeToRemNote插件产生YouTube视频时间戳
+RemNote利用YoutubeToRemNote插件产生YouTube## 视频时间戳
 
 作者：Focus
 
@@ -3691,7 +3715,7 @@ RemNote利用YoutubeToRemNote插件产生YouTube视频时间戳
 
 https://zhuanlan.zhihu.com/p/372744428
 
-美化多窗口模式
+## 美化多窗口模式
 
 代码作者：。。。
 
@@ -3783,7 +3807,7 @@ color: rgb(116, 120, 120);
 
 代码作者：Jacey
 
-/\* 多窗口模式开启后，背景色设置 \*/
+## 多窗口模式开启后，背景色设置 
 
 .tile__document {
 
@@ -3791,7 +3815,7 @@ background-color: var(--main-background-c);
 
 }
 
-复习模式：在大纲正文中隐藏所有卡片背面
+## 复习模式：在大纲正文中隐藏所有卡片背面
 
 ![c45f1e9871f568038eb64ac77984d6c5](https://user-images.githubusercontent.com/69051504/125151336-2c455b00-e178-11eb-8746-1a0f81a766a9.png)
 
