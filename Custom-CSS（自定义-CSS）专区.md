@@ -331,32 +331,24 @@ font-size:1em;
 
 ![image-20210720233654335](img/image-20210720233654335.png)
 
+
+
 CSS:
 
 ```css
 /* 换行符 + 箭号 */
-.gray:before{
+#document-hover-preview__popup .gray:before{
 	content: '\A ⇒';
 	white-space: pre;
 }
 
 /* 文本样式 */
-.gray{
+#document-hover-preview__popup .gray{
     color: #008000;
     font-size: 1.25em;
     font-weight:bold;
 }
 ```
-
-> ❗目前已知，对 gray 修改会影响搜索（Ctrl + P）中的内容呈现
->
-> ![image-20210720233819505](img/image-20210720233819505.png)
->
-> 👇
->
-> ![image-20210720233834334](img/image-20210720233834334.png)
->
-> 是否采用换行符和箭号自行定夺
 
 
 
