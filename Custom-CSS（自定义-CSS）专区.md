@@ -90,7 +90,7 @@ CSS 有一些基本的了解。
 > 2. 生成的目录在 Typora 中无法正常跳转（GitHub 及VS Code 中正常）
 >
 > 3. ```code
->    ​``` css 会被转化为 ```{.css}
+>    ``` css 会被转化为 ```{.css}
 >    ```
 
 也可以自行在目录**手动添加目录项**，只要显示效果正常即可，懒得添加目录的，也可以等待他人重新生成目录。
@@ -335,6 +335,8 @@ font-size:1em;
 
 CSS:
 
+> `\A` 是换行符；用箭号或是其他符号皆可（emoji 也行）；冒号`:`暂时没有隐藏的方法
+
 ```css
 /* 换行符 + 箭号 */
 #document-hover-preview__popup .gray:before{
@@ -347,6 +349,20 @@ CSS:
     color: #008000;
     font-size: 1.25em;
     font-weight:bold;
+}
+```
+
+> ❗副作用：对预览窗口里的标签中的 gray 也生效，若需要修复使用以下代码段
+
+```css
+/* 修复标签里的 gray 也被修改样式的问题 */
+.hierarchy-editor__tag-bar .gray:before{
+	content: ''!important;
+}
+.hierarchy-editor__tag-bar .gray{
+	color: #646464!important;
+    font-size: 1em!important;
+    font-weight:normal!important;
 }
 ```
 
