@@ -52,6 +52,7 @@
         alias](#在预览和引用-portal-中隐藏别名-alias)
     -   [侧边批注（通过打 Tag 实现）](#侧边批注通过打-tag-实现)
     -   [Pop 批注（通过打 Tag 实现）](#Pop-批注通过打-tag-实现)
+    -   [Pop 批注 V2](#Pop-批注-V2)
     -   [修改引用 Rem Reference 样式（竖线及文本）](#修改引用-Rem-Reference-样式竖线及文本)
     -   [在引用 Rem Reference 前后添加方括号](#在引用-Rem-Reference-前后添加方括号)
     -   [隐藏引用 Rem Reference 的父级 Rem 名](#隐藏引用-Rem-Reference-的父级-Rem-名)
@@ -2224,6 +2225,8 @@ body {
 
 ## Pop 批注（通过打 Tag 实现）
 
+> 建议使用 [第 2 版](#Pop-批注-V2)
+
 作为侧边批注的补充形式，优势是内容默认不显示，占用位置小。
 
 ![popnote](img/popnote.gif)
@@ -2318,6 +2321,42 @@ CSS：
 > ```css
 > [data-rem-container-tags~="popnote"]:hover {position: relative;}
 > ```
+
+
+
+## Pop 批注 V2
+
+> 根据 [论坛](https://forum.remnote.io/t/sidenotes-or-marginnotes/1371) 里的 CSS 做的修改版，使用逻辑与第一版一致，同时不存在第一版里一些未能解决的问题，且代码量更少
+
+CSS：
+
+```css
+[data-rem-container-tags~=popnote] {
+  position: absolute;
+  right:-20px;
+  border:2px dotted #ddd;
+  background: #fbfbfb;
+  border-radius:10px;
+  z-index: 99;  
+}
+
+[data-rem-container-tags~=popnote]:not(:hover):not(:focus-within)::before {
+  content: "📑";
+  background: #FFE894;
+}
+
+[data-rem-container-tags~=popnote]:not(:hover):not(:focus-within) > div {
+  display: none;
+}
+
+[data-rem-container-tags~=popnote]:hover,
+[data-rem-container-tags~=popnote]:focus-within {
+  display: inline-block;
+  width: 800px;
+}
+```
+
+
 
 ## 修改引用 Rem Reference 样式（竖线及文本）
 
