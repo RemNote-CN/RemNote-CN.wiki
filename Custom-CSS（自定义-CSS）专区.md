@@ -5,7 +5,12 @@
     -   [Custom CSS 的入口](#custom-css-的入口)
     -   [Custom CSS 的使用](#custom-css-的使用)
     -   [Custom CSS 代码生效逻辑](#custom-css-代码生效逻辑)
+    -   [❗关于 1.4 版本后的 CSS](#❗关于-1.4-版本后的-css)
 -   [CSS 片段](#css-片段)
+    -   [1.4 版本依然好用的一些 CSS](#1.4-版本依然好用的一些-css)
+    -   [隐藏默认的卡片箭头](#隐藏默认的卡片箭头)
+    -   [隐藏部分悬浮元素和空 Rem 占位符](#隐藏部分悬浮元素和空-Rem-占位符)
+-   [CSS 片段（Version 1.4 前）](#css-片段version-1.4-前)
     -   [通过 CSS Tag 修改单个 Rem
         的文本样式](#通过-css-tag-修改单个-rem-的文本样式)
     -   [通过 CSS Tag 为当前 Rem
@@ -59,6 +64,7 @@
     -   [修改多窗口模式的窗口样式（节约窗口空间）](#修改多窗口模式的窗口样式节约窗口空间)
     -   [应对多窗口和小窗口下 Rem 前的 ··· 无法完整显示的问题](#应对多窗口和小窗口下-Rem-前的-···-无法完整显示的问题)
     -   [修改当前聚焦的 Rem 的显示样式（添加醒目边框）](#修改当前聚焦的-Rem-的显示样式添加醒目边框)
+    -   [修改当前聚焦的 Rem 的显示样式（高亮前面的线）](#修改当前聚焦的-Rem-的显示样式高亮前面的线)
     -   [修改复选框（checkbox）为圆形](#修改复选框checkbox为圆形)
 -   [CSS 主题](#css-主题)
     -   [Light Blue Theme（示例）](#light-blue-theme示例)
@@ -165,7 +171,111 @@ Text"）是被勾选的（即 TODO
 
 ![CSS 已生效](img/iyDwMNR_g0eGIy6-UP9lXg)
 
+## ❗关于 1.4 版本后的 CSS
+
+由于 1.4 版本更新后，RemNote 的 CSS 产生了许多变化，有必要在此做出一些说明。
+
+
+
+**🌈CSS 生效问题**
+
+1. 对于不是通过打标签生效的 CSS，如果没有发生布局样式的改变，依然能够生效（如字体、字号）
+
+2. 对于通过打标签生效的 CSS，似乎是由于 Rem 的选择方式（tree-node-container）发生了变化，导致<u>对多个Rem（Rem 及其子 Rem） 起作用的 CSS 失效</u>（如各种表格样式、看板、block-quote-tree）。
+
+   对于<u>只对单个 Rem 生效的 CSS，应该是可以正常生效的</u>（如 divider、block-quote），把 CSS 里的 `data-rem-container-tags~=` 改成 `data-rem-tags~=` 即可
+
+   
+
+**💡一些注意点**
+
+1. 由于目前 Custom CSS 的优先级存在一定的混乱，导致自定义的 Custom CSS 优先级低于 RemNote 预设的 CSS，许多的 CSS 需要加上 `!important` 才能生效。
+
+   优先级混乱可能会导致 CSS 相互影响，所以如果不确定，建议不要随意改动，等待后续修复。
+
+2. 原本许多 CSS 本身只是因为 RemNote 存在的一些缺陷或者不方便的地方而做出的无奈之举，所以失效也没什么可惜的。至于确实有实际用处的 CSS，后续也会慢慢修复，这也需要时间。
+
+3. 1.4 版本更新确实使 RemNote 的整体使用体验得到了大幅改善，许多问题也得以解决（如深受困扰的公式、图片抖动问题），强烈建议更新。但是如果对表格、看板之类的 CSS 存在刚需，且对于更新后的改进点还能忍耐的用户，建议再等等。
+
+
+
+**💬关于 CSS 片段**
+
+1. 为了避免混乱，原 CSS 片段原则上不再更新
+2. 新开 1.4 版本后的 CSS 片段进行记录
+
+
+
 # CSS 片段
+
+## 1.4 版本依然好用的一些 CSS
+
+> 不是全部，只是稍微捞了几个
+
+1. [隐藏标签的"X"](#隐藏标签的x)
+2. [修改当前聚焦的 Rem 的显示样式（添加醒目边框）](#修改当前聚焦的-Rem-的显示样式添加醒目边框)
+3. [修改当前聚焦的 Rem 的显示样式（高亮前面的线）](#修改当前聚焦的-Rem-的显示样式高亮前面的线)
+4. [修改多窗口模式的窗口样式（节约窗口空间）](#修改多窗口模式的窗口样式节约窗口空间)
+5. [隐藏引用 Rem Reference 的父级 Rem 名](#隐藏引用-Rem-Reference-的父级-Rem-名)
+6. [修改引用 Rem Reference 样式（竖线及文本）](#修改引用-Rem-Reference-样式竖线及文本)
+7. [加大链接的下划线和文字间的距离](#加大链接的下划线和文字间的距离)
+8. [下划线重定义（加大下划线和文字间的距离）](#下划线重定义加大下划线和文字间的距离)
+9. [抬高 References 的位置](#抬高-references-的位置)
+10. [修改滚动条样式（缩小宽度）](#修改滚动条样式缩小宽度)
+11. [修改引用 Quote 的文本样式](#修改引用-Quote-的文本样式)
+12. [修改预览窗口中回答的文本样式](#修改预览窗口中回答的文本样式)
+
+
+
+## 隐藏默认的卡片箭头
+
+使用了 Rem Type and Practice Direction 的 CSS，新版本的箭头和原来的箭号会共存
+
+![image-20210918004415057](img/image-20210918004415057.png)
+
+使用以下代码段可隐藏默认的黑色箭头
+
+```css
+.separator-symbol{
+	font-size:0px;
+}
+```
+
+## 隐藏部分悬浮元素和空 Rem 占位符
+
+隐藏六个点、展开伸缩三角形、空 Rem 前的加号、空 Rem 占位符
+
+![image-20210918005052152](img/image-20210918005052152.png)
+
+> 不用担心隐藏了六个点怎么移动 Rem，拖动 Rem 前的圆点即可（portal 的六个点不会被隐藏，另外，<u>拖动 portal 的边框也可以移动 portal</u>）
+
+💡 前三个无所谓，可以考虑隐藏占位符，在对空 Rem 进行中文输入的时候会重叠👇
+
+![image-20210918005329533](img/image-20210918005329533.png)
+
+```css
+/* 六个点 */
+div.six-dot{
+	display:none;
+}
+
+/* 展开收缩三角形 */
+span.toggle-collapse-button{
+	display:none;
+}
+
+/* 加号 */
+span.plus-button{
+	display:none;
+}
+
+/* 空 Rem 提示文本*/
+div.rich-text-editor-placeholder{
+	display:none;
+}
+```
+
+# CSS 片段（Version 1.4 前）
 
 ## 通过 CSS Tag 修改单个 Rem 的文本样式
 
@@ -337,6 +447,8 @@ font-size:1em;
 CSS:
 
 > `\A` 是换行符；用箭号或是其他符号皆可（emoji 也行）；冒号`:`暂时没有隐藏的方法
+>
+> **🔖ps**：箭头换成小灯泡💡也挺好看的
 
 ```css
 /* 换行符 + 箭号 */
@@ -2567,6 +2679,30 @@ CSS：
     box-shadow: 4px 4px 4px #72A2D8;
 }
 ```
+
+## 修改当前聚焦的 Rem 的显示样式（高亮前面的线）
+
+> 从某个主题精简过来的，原本间隔的线颜色好像会变化，被我砍了
+
+![image-20210918011423890](img/image-20210918011423890.png)
+
+
+
+CSS:
+
+```css
+#hierarchy-editor .TreeNode:hover {
+    border-color: #72A2D8 !important;
+}
+#hierarchy-editor .TreeNode:focus-within {
+    border-color: #72A2D8 !important;
+    border-width: 2px;
+}
+```
+
+
+
+
 
 ## 修改复选框（checkbox）为圆形
 
