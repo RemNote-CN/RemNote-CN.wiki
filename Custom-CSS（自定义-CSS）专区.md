@@ -5,12 +5,12 @@
     -   [Custom CSS 的入口](#custom-css-的入口)
     -   [Custom CSS 的使用](#custom-css-的使用)
     -   [Custom CSS 代码生效逻辑](#custom-css-代码生效逻辑)
-    -   [❗关于 1.4 版本后的 CSS](#❗关于-1.4-版本后的-css)
+    -   [❗关于 1.4 版本后的 CSS](#❗关于-14-版本后的-css)
 -   [CSS 片段](#css-片段)
-    -   [1.4 版本依然好用的一些 CSS](#1.4-版本依然好用的一些-css)
+    -   [1.4 版本依然好用的一些 CSS](#14-版本依然好用的一些-css)
     -   [隐藏默认的卡片箭头](#隐藏默认的卡片箭头)
     -   [隐藏部分悬浮元素和空 Rem 占位符](#隐藏部分悬浮元素和空-Rem-占位符)
--   [CSS 片段（Version 1.4 前）](#css-片段version-1.4-前)
+-   [CSS 片段（Version 1.4 前）](#css-片段version-14-前)
     -   [通过 CSS Tag 修改单个 Rem
         的文本样式](#通过-css-tag-修改单个-rem-的文本样式)
     -   [通过 CSS Tag 为当前 Rem
