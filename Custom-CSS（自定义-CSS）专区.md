@@ -10,6 +10,7 @@
     -   [1.4 版本依然好用的一些 CSS](#14-版本依然好用的一些-css)
     -   [隐藏默认的卡片箭头](#隐藏默认的卡片箭头)
     -   [隐藏部分悬浮元素和空 Rem 占位符](#隐藏部分悬浮元素和空-Rem-占位符)
+    -   [修改 Tag 样式（收缩到一个点）](#修改-Tag-样式收缩到一个点)
 -   [CSS 片段（Version 1.4 前）](#css-片段version-14-前)
     -   [通过 CSS Tag 修改单个 Rem
         的文本样式](#通过-css-tag-修改单个-rem-的文本样式)
@@ -274,6 +275,37 @@ div.rich-text-editor-placeholder{
 	display:none;
 }
 ```
+
+
+## 修改 Tag 样式（收缩到一个点）
+
+> 突然发现之前一直没有记录这段，现在补上
+
+
+
+![image-20210919202110000](img/image-20210919202110000.png)
+
+CSS：
+
+```css
+/* 隐藏标签的X */
+.hierarchy-editor__tag-bar__tag .hierarchy-editor__tag-bar__tag__delete {display: none;}
+
+/* 标签默认收缩至一个圆点 */
+.hierarchy-editor__tag-bar__tag {
+	font-size:0px!important;/* 默认 11*/
+	padding: 5px 3px!important;
+}
+
+/* 鼠标放上去时恢复 */
+
+.hierarchy-editor__tag-bar__tag:hover { 
+	font-size:11px!important;    
+
+} 
+.hierarchy-editor__tag-bar__tag:hover .hierarchy-editor__tag-bar__tag__delete {display: inline;}
+```
+
 
 # CSS 片段（Version 1.4 前）
 
