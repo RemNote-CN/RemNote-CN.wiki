@@ -293,6 +293,8 @@ div.rich-text-editor-placeholder{
 
 ![image-20210919202110000](img/image-20210919202110000.png)
 
+
+
 CSS：
 
 ```css
@@ -301,18 +303,111 @@ CSS：
 
 /* 标签默认收缩至一个圆点 */
 .hierarchy-editor__tag-bar__tag {
-	font-size:0px!important;/* 默认 11*/
-	padding: 5px 3px!important;
+	font-size:0px!important;/* 默认 12*/
+	padding: 6px 6px!important;/* 这个数值可能需要根据具体情况微调 */
 }
 
 /* 鼠标放上去时恢复 */
 
 .hierarchy-editor__tag-bar__tag:hover { 
-	font-size:11px!important;    
-
+	font-size:12px!important;    
 } 
 .hierarchy-editor__tag-bar__tag:hover .hierarchy-editor__tag-bar__tag__delete {display: inline;}
 ```
+
+> 💡这里提供的代码是**对所有标签生效**的，<u>实际上我并不建议这么做</u>。我认为标签本身是能够承载信息的，每次都要移动到标签上才能看到标签名可能存在效率的损失。（当然这可能是因为我很少使用标签所产生的主观臆断，毕竟每个人的用法也是不同的）
+>
+> 同时，在存在多个标签时，展开这些标签也显得困难（移开就会收缩），可能存在一些不便（这个是客观存在的）。
+>
+> 
+>
+> 所以我更建议对自己确实需要隐藏的标签应用这些 CSS，以 Rem 名 `Tag` 为例：
+>
+> ```css
+> [data-rem-tags~="tag"] .hierarchy-editor__tag-bar__tag .hierarchy-editor__tag-bar__tag__delete {display: none;}
+> ```
+>
+> 在前面添加 `[data-rem-tags~="Tag"]` 即可隐藏标签名为 `Tag` 的标签的 `X`
+
+
+
+## 关于 ">>" 和 "← →" 挤在一起的解决方案
+
+> 本来被隐藏的前进后退不知道什么时候又被加回来了，结果和 sidebar 的展开按钮重叠了😓
+
+![image-20210921061654266](img/image-20210921061654266.png)
+
+把按钮往右推一点就行了
+
+![image-20210921061815405](img/image-20210921061815405.png)
+
+CSS：
+
+```css
+.navigation-bar{
+	padding-left:50px;
+}
+```
+
+
+
+## 修改窗口过小时展开 SiderBar 的 ">>" 所在位置
+
+目前窗口太小的时候会变成这样👇（它居然另起一行……）
+
+![image-20210921060010069](img/image-20210921060010069.png)
+
+> 令本就逼仄的空间更加雪上加霜❄❄
+
+frank 给了个解决方案：[CSS for help. Put the top bar on the left corner](https://forum.remnote.io/t/css-for-help-put-the-top-bar-on-the-left-corner/6567)
+
+我在这段神奇代码之上改了两版
+
+> 看 frank 的说法，这个按钮具体放在哪里好像他们还没想明白，后续可能还会变动
+
+
+
+**1. 保持原位**
+
+![image-20210921061044370](img/image-20210921061044370.png)
+
+```css
+.document-sidebar--collapsed--horizontal {
+  width: 30px !important;
+  height: 30px !important;
+  position: absolute;
+  z-index: 10;
+  border:  white;
+  }
+```
+
+
+
+**2. 下移**
+
+![image-20210921061143205](img/image-20210921061143205.png)
+
+```css
+.document-sidebar--collapsed--horizontal {
+  width: 30px !important;
+  height: 30px !important;
+  position: absolute;
+  bottom: 16px;
+  left: 16px;
+  z-index: 10;
+  border: 1px solid #c8c8c8;
+  border-radius: 4px;
+  background: white;
+}
+.document-sidebar--collapsed--horizontal > div > div {
+  left: 0 !important;
+  height: 22px !important;
+  width: 22px !important;
+}
+```
+
+> 其实下移就是改了个按钮的大小，感觉原来的太大了😓
+
 
 
 # CSS 片段（Version 1.4 前）
@@ -591,6 +686,23 @@ background-color: #F1F1F1;
 .hierarchy-editor__tag-bar__tag .hierarchy-editor__tag-bar__tag__delete {display: none}
 .hierarchy-editor__tag-bar__tag:hover .hierarchy-editor__tag-bar__tag__delete {display: inline}
 ```
+
+
+
+> 💡多出两个小间隔，好像是 1.4 版本新加的，如果觉得碍眼可以去掉
+
+```css
+/* 这个是标签最左侧的间隔 */
+.pl-2{
+	padding-left:0;
+}
+/* 这个是 X 左边的间隔*/
+.ml-1{
+	margin-left:0;
+}
+```
+
+
 
 ## 修改 Rem 文本样式
 
