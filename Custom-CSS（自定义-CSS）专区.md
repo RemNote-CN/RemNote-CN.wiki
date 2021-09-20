@@ -178,11 +178,19 @@ Text"）是被勾选的（即 TODO
 
 
 
+> 这是 frank 对 CSS 的说明：[链接](https://forum.remnote.io/t/css-all-breaks-down-and-can-t-be-customized/6557/6)
+>
+> ![image-20210920191643484](img/image-20210920191643484.png)
+>
+> 因为后面的机翻云里雾里的，就不全部展示了
+
+
+
 **🌈CSS 生效问题**
 
 1. 对于不是通过打标签生效的 CSS，如果没有发生布局样式的改变，依然能够生效（如字体、字号）
 
-2. 对于通过打标签生效的 CSS，似乎是由于 Rem 的选择方式（tree-node-container）发生了变化，导致<u>对多个Rem（Rem 及其子 Rem） 起作用的 CSS 失效</u>（如各种表格样式、看板、block-quote-tree）。
+2. 对于通过打标签生效的 CSS，似乎是由于 Rem 的选择方式（tree-node-container）发生了变化（咱也不懂），导致<u>对多个Rem（Rem 及其子 Rem） 起作用的 CSS 失效</u>（如各种表格样式、看板、block-quote-tree）
 
    对于<u>只对单个 Rem 生效的 CSS，应该是可以正常生效的</u>（如 divider、block-quote），把 CSS 里的 `data-rem-container-tags~=` 改成 `data-rem-tags~=` 即可
 
