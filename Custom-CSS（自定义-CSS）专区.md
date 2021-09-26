@@ -14,6 +14,7 @@
     -   [关于 ">>" 和 "← →" 挤在一起的解决方案](#关于--和---挤在一起的解决方案)
     -   [修改窗口过小时展开 SiderBar 的 ">>" 所在位置](#修改窗口过小时展开-siderbar-的--所在位置)
     -   [悬浮 pdf 顶栏（精简按钮节约空间)](#悬浮-pdf-顶栏精简按钮节约空间)
+    -   [悬浮 pdf 顶栏（背景透明)](#悬浮-pdf-顶栏背景透明)
 -   [CSS 片段（Version 1.4 前）](#css-片段version-14-前)
     -   [通过 CSS Tag 修改单个 Rem
         的文本样式](#通过-css-tag-修改单个-rem-的文本样式)
@@ -415,7 +416,7 @@ frank 给了个解决方案：[CSS for help. Put the top bar on the left corner]
 
 ## 悬浮 pdf 顶栏（精简按钮节约空间）
 
-> 默认都隐藏了关闭按钮`X`，建议配合[修改多窗口模式的窗口样式（节约窗口空间）](#修改多窗口模式的窗口样式节约窗口空间)使用
+> 💡默认隐藏了关闭按钮`X`，建议配合[修改多窗口模式的窗口样式（节约窗口空间）](#修改多窗口模式的窗口样式节约窗口空间)使用
 
 ![image-20210926181355770](img/image-20210926181355770.png)
 
@@ -474,17 +475,23 @@ svg.pdf-viewer__button.css-drbSAB{
 }
 ```
 
+## 悬浮 pdf 顶栏（背景透明）
 
+> 按钮默认 50% 透明度，鼠标放上去恢复 100%
+>
+> 💡默认隐藏了关闭按钮`X`，建议配合[修改多窗口模式的窗口样式（节约窗口空间）](#修改多窗口模式的窗口样式节约窗口空间)使用
 
-补充一个按钮齐全，背景透明的版本
-
-![image-20210926195653811](img/image-20210926195653811.png)
+![image-20210926201250907](img/image-20210926201250907.png)
 
 CSS:
 
 ```css
 /* 按钮颜色 */
-.pdf-viewer__button{color:black!important;}
+.pdf-viewer__button{
+	color:black!important;
+	opacity:0.5;
+}
+.pdf-viewer__button:hover{opacity:1;}
 
 /* 大纲按钮颜色 */
 .pdf-viewer__button.pdf-viewer__button__add-outline.css-gBppKj{
@@ -516,7 +523,9 @@ CSS:
   	color:black!important;
   	background:transparent;
   	border-radius:5px;
+  	opacity:0.5;
 }
+.pdf-viewer__header__page-number:hover{opacity:1;}
 /* 页码左侧 */
 .pdf-viewer__header__page-number__input {
 	color:black!important;
@@ -535,7 +544,7 @@ CSS:
   	background:white;
   	border-radius:5px;
   	background:transparent;
-	}
+}
 
 /* 缩放按钮 */
 svg.pdf-viewer__button.css-czspST{
@@ -546,7 +555,7 @@ svg.pdf-viewer__button.css-czspST{
 
 /* X */
 .pdf-viewer__button.css-eNRPYZ{
-	display:none;
+	display:none;/* 如果要显示它，可能需要稍微调整一下位置 */
 }
 ```
 
