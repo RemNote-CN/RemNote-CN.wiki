@@ -415,6 +415,8 @@ frank 给了个解决方案：[CSS for help. Put the top bar on the left corner]
 
 ## 悬浮 pdf 顶栏（精简按钮节约空间）
 
+> 默认都隐藏了关闭按钮`X`，建议配合[修改多窗口模式的窗口样式（节约窗口空间）](#修改多窗口模式的窗口样式节约窗口空间)使用
+
 ![image-20210926181355770](img/image-20210926181355770.png)
 
 CSS:
@@ -424,8 +426,7 @@ CSS:
 .pdf-viewer__button{color:black!important;}
 
 /* 大纲按钮颜色 */
-/* 不确定会不会失效啊，这个鬼样子 */
-.pdf-viewer__header__left.flex.items-center > div > svg{
+.pdf-viewer__button.pdf-viewer__button__add-outline.css-gBppKj{
 	stroke: black;
 }
 
@@ -449,7 +450,7 @@ CSS:
 /* 页码 */
 .pdf-viewer__header__page-number{
 	position: fixed;
-  	left:50%;
+  	left:45%;
   	top:0px;
   	color:black!important;
   	background:white;
@@ -470,6 +471,82 @@ CSS:
 /* 问号 */
 svg.pdf-viewer__button.css-drbSAB{
 	display:none!important;
+}
+```
+
+
+
+补充一个按钮齐全，背景透明的版本
+
+![image-20210926195653811](img/image-20210926195653811.png)
+
+CSS:
+
+```css
+/* 按钮颜色 */
+.pdf-viewer__button{color:black!important;}
+
+/* 大纲按钮颜色 */
+.pdf-viewer__button.pdf-viewer__button__add-outline.css-gBppKj{
+	stroke: black;
+}
+
+/* 回收纵向空间 */
+.PdfHighlighter {
+    height: calc(100% + 10px);
+}
+
+/* PDF 切换和大纲按钮 */
+.pdf-viewer__header{
+  	position: fixed;
+  	left:30px;
+  	top:0px;
+  	height:30px;
+  	z-index: 999;
+  	border:  white;
+  	border-radius:5px;
+  	background:transparent;
+}
+
+/* 页码 */
+.pdf-viewer__header__page-number{
+	position: fixed;
+  	left:45%;
+  	top:0px;
+  	color:black!important;
+  	background:transparent;
+  	border-radius:5px;
+}
+/* 页码左侧 */
+.pdf-viewer__header__page-number__input {
+	color:black!important;
+}
+.pdf-viewer__header .pdf-viewer__header__page-number .pdf-viewer__header__page-number__input:focus {
+    background-color: transparent!important;
+    border-radius:5px;
+}
+
+/* header 右侧 */
+.pdf-viewer__header__right{
+	position: fixed;
+  	right:50px;
+  	top:0px;
+  	color:black!important;
+  	background:white;
+  	border-radius:5px;
+  	background:transparent;
+	}
+
+/* 缩放按钮 */
+svg.pdf-viewer__button.css-czspST{
+	stroke: black;	
+	fill:transparent;
+	height:18px;
+}
+
+/* X */
+.pdf-viewer__button.css-eNRPYZ{
+	display:none;
 }
 ```
 
