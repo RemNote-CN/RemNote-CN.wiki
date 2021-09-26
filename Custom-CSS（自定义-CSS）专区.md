@@ -13,6 +13,7 @@
     -   [修改 Tag 样式（收缩到一个点）](#修改-Tag-样式收缩到一个点)
     -   [关于 ">>" 和 "← →" 挤在一起的解决方案](#关于--和---挤在一起的解决方案)
     -   [修改窗口过小时展开 SiderBar 的 ">>" 所在位置](#修改窗口过小时展开-siderbar-的--所在位置)
+    -   [悬浮 pdf 顶栏（精简按钮节约空间)](#悬浮-pdf-顶栏精简按钮节约空间)
 -   [CSS 片段（Version 1.4 前）](#css-片段version-14-前)
     -   [通过 CSS Tag 修改单个 Rem
         的文本样式](#通过-css-tag-修改单个-rem-的文本样式)
@@ -409,6 +410,68 @@ frank 给了个解决方案：[CSS for help. Put the top bar on the left corner]
 ```
 
 > 其实下移就是改了个按钮的大小，感觉原来的太大了😓
+
+
+
+## 悬浮 pdf 顶栏（精简按钮节约空间）
+
+![image-20210926181355770](img/image-20210926181355770.png)
+
+CSS:
+
+```css
+/* 按钮颜色 */
+.pdf-viewer__button{color:black!important;}
+
+/* 大纲按钮颜色 */
+/* 不确定会不会失效啊，这个鬼样子 */
+.pdf-viewer__header__left.flex.items-center > div > svg{
+	stroke: black;
+}
+
+/* 回收纵向空间 */
+.PdfHighlighter {
+    height: calc(100% + 10px);
+}
+
+/* PDF 切换和大纲按钮 */
+.pdf-viewer__header{
+  	position: fixed;
+  	left:30px;
+  	top:0px;
+  	height:30px;
+  	z-index: 999;
+  	border:  white;
+  	border-radius:5px;
+  	background:white;
+}
+
+/* 页码 */
+.pdf-viewer__header__page-number{
+	position: fixed;
+  	left:50%;
+  	top:0px;
+  	color:black!important;
+  	background:white;
+  	border-radius:5px;
+}
+/* 页码左侧 */
+.pdf-viewer__header__page-number__input {
+	color:black!important;
+}
+.pdf-viewer__header .pdf-viewer__header__page-number .pdf-viewer__header__page-number__input:focus {
+    background-color: #fff!important;
+    border-radius:5px;
+}
+
+/* header 右侧 */
+.pdf-viewer__header__right{display:none!important;}
+
+/* 问号 */
+svg.pdf-viewer__button.css-drbSAB{
+	display:none!important;
+}
+```
 
 
 
@@ -2763,7 +2826,7 @@ CSS：
   font-weight: 400;
   text-decoration: inherit;
   text-align: center;
-  font-size: 1em;
+  font-size: 1em;/* version 1.4 之后好像要大概 1.4em 更合适*/
   color: rgb(116, 120, 120);
 }
 ```
