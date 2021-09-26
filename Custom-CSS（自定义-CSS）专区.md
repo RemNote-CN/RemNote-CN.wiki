@@ -9,7 +9,9 @@
 -   [CSS 片段](#css-片段)
     -   [1.4 版本依然好用的一些 CSS](#14-版本依然好用的一些-css)
     -   [隐藏默认的卡片箭头](#隐藏默认的卡片箭头)
+    -   [修改默认箭头的颜色](#修改默认箭头的颜色)
     -   [隐藏部分悬浮元素和空 Rem 占位符](#隐藏部分悬浮元素和空-Rem-占位符)
+    -   [修改悬浮元素灰色图案的颜色](#修改悬浮元素灰色图案的颜色)
     -   [修改 Tag 样式（收缩到一个点）](#修改-Tag-样式收缩到一个点)
     -   [关于 ">>" 和 "← →" 挤在一起的解决方案](#关于--和---挤在一起的解决方案)
     -   [修改窗口过小时展开 SiderBar 的 ">>" 所在位置](#修改窗口过小时展开-siderbar-的--所在位置)
@@ -254,6 +256,31 @@ Text"）是被勾选的（即 TODO
 }
 ```
 
+> ❗这个还是有点问题，因为加箭头的方式是跟着symbol走的，更新后的 CSS 有的地方会出现不只一个symbol，连带着导致 Rem Type and Practice Direction 的箭头也变成两个了
+>
+> 所以我目前使用的是[修改默认箭头的颜色](#修改默认箭头的颜色)，目前使用感觉还行
+
+
+
+## 修改默认箭头的颜色
+
+![image-20210927025549703](img/image-20210927025549703.png)
+
+CSS:
+
+ ```css
+ .rem-container--forwards-practice-enabled .separator-symbol{color:green;}
+ .rem-container--backwards-practice-enabled .separator-symbol{color:blue;}
+ .rem-container--forwards-practice-enabled.rem-container--backwards-practice-enabled
+  .separator-symbol{color:goldenrod;}
+ .rem-container.rem-container--forwards-practice-disabled.rem-container--backwards-practice-disabled
+   .separator-symbol{color:red;}
+ ```
+
+>  看颜色也知道对应的是是啥，不解释了
+
+
+
 ## 隐藏部分悬浮元素和空 Rem 占位符
 
 隐藏六个点、展开伸缩三角形、空 Rem 前的加号、空 Rem 占位符
@@ -262,7 +289,7 @@ Text"）是被勾选的（即 TODO
 
 > 不用担心隐藏了六个点怎么移动 Rem，拖动 Rem 前的圆点即可（portal 的六个点不会被隐藏，另外，<u>拖动 portal 的边框也可以移动 portal</u>）
 
-💡 前三个无所谓，可以考虑隐藏占位符，在对空 Rem 进行中文输入的时候会重叠👇
+💡 前三个无所谓，可以考虑**隐藏占位符**，在对空 Rem 进行中文输入的时候会重叠👇
 
 ![image-20210918005329533](img/image-20210918005329533.png)
 
@@ -287,6 +314,41 @@ div.rich-text-editor-placeholder{
 	display:none;
 }
 ```
+
+## 修改悬浮元素灰色图案的颜色
+
+![image-20210927030252068](img/image-20210927030252068.png)
+
+就是六个点、展开折叠三角形、加号 这三个图案的颜色
+
+```css
+/* 灰色图案颜色 */
+.text-gray-15{
+	color:#506CF7;
+	opacity:0.8; /* 有试过同一种颜色，靠透明度在 区分是否 hover，但是感觉效果不太理想，所以还是用了两种颜色 */
+}
+
+/* 当鼠标放到图案上时，颜色变化 */
+.six-dot:hover .text-gray-15{
+	color:#0231BF;
+}
+.toggle-collapse-button:hover .text-gray-15{
+	color:#0231BF;
+}
+.plus-button:hover .text-gray-15{
+	color:#0231BF;
+}
+
+/* 六个点左边加个棍儿 不想要就删掉 */
+.six-dot{
+	border-left:2px solid #7389F9;
+	border-radius:0px;
+	padding-left:5px;
+}
+```
+
+
+
 
 
 ## 修改 Tag 样式（收缩到一个点）
