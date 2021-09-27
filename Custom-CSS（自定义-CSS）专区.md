@@ -17,6 +17,7 @@
     -   [修改窗口过小时展开 SiderBar 的 ">>" 所在位置](#修改窗口过小时展开-siderbar-的--所在位置)
     -   [悬浮 pdf 顶栏（精简按钮节约空间)](#悬浮-pdf-顶栏精简按钮节约空间)
     -   [悬浮 pdf 顶栏（背景透明)](#悬浮-pdf-顶栏背景透明)
+    -   [移除 PDF 间的间隙](#移除-PDF-间的间隙)
 -   [CSS 片段（Version 1.4 前）](#css-片段version-14-前)
     -   [通过 CSS Tag 修改单个 Rem
         的文本样式](#通过-css-tag-修改单个-rem-的文本样式)
@@ -618,6 +619,26 @@ svg.pdf-viewer__button.css-czspST{
 /* X */
 .pdf-viewer__button.css-eNRPYZ{
 	display:none;/* 如果要显示它，可能需要稍微调整一下位置 */
+}
+```
+
+
+
+## 移除 PDF 间的间隙
+
+> 这就不上图了，啥意思都明白，就是上下两张 pdf 之间的空间嘛
+>
+> 
+>
+> 💡我试了一下，删除了之后感觉不是很有辨识度（当然这和 pdf 本身的内容有关）
+>
+> 所以可以稍微留一点，本来是 `margin: 0 auto 10px;` 改成 `margin: 0 auto 2px;` 的样子
+
+CSS：
+
+```css
+.pdfViewer.removePageBorders .page {
+	margin: 0 auto 0; /* 第二个 0 设成 2px 左右可能更好一点 */
 }
 ```
 
