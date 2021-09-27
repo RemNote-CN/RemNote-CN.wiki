@@ -20,7 +20,7 @@
     - [RN中文翻译协作2](https://github.com/TimKingNF/RemNote-Tutorials-Translated)
         - [中文RemNote官方帮助文档](https://github.com/5eagull/RemNote-CN/discussions/28)
 - 功能主题
-    - [🎨Custom CSS（自定义 CSS）专区-高能](https://github.com/5eagull/RemNote-CN/wiki/Custom-CSS%EF%BC%88%E8%87%AA%E5%AE%9A%E4%B9%89-CSS%EF%BC%89%E4%B8%93%E5%8C%BA)
+    - [🎨Custom CSS（自定义 CSS）专区-高能](https://github.com/RemNote-CN/RemNote-CN/wiki/Custom-CSS-%E4%B8%93%E5%8C%BA)
     - [基础编辑功能](github.com/RemNote-CN/RemNote-CN/wiki/基础编辑功能)
 - 新手与问题
     - [新手入门](github.com/RemNote-CN/RemNote-CN/wiki/新手入门)
