@@ -549,12 +549,21 @@ svg.pdf-viewer__button.css-drbSAB{
 CSS:
 
 ```css
+/* 顶栏默认 50% 透明度*/
+.pdf-viewer__header{
+	opacity:0.5;
+}
+/* 鼠标放上去恢复 100% 透明度 */
+.pdf-viewer__header:hover{
+	opacity:1;
+}
+
+
 /* 按钮颜色 */
 .pdf-viewer__button{
 	color:black!important;
-	opacity:0.5;
 }
-.pdf-viewer__button:hover{opacity:1;}
+
 
 /* 大纲按钮颜色 */
 .pdf-viewer__button.pdf-viewer__button__add-outline.css-gBppKj{
@@ -578,7 +587,7 @@ CSS:
   	background:transparent;
 }
 
-/* 页码 */
+/* 页码悬浮 */
 .pdf-viewer__header__page-number{
 	position: fixed;
   	left:45%;
@@ -586,19 +595,19 @@ CSS:
   	color:black!important;
   	background:transparent;
   	border-radius:5px;
-  	opacity:0.5;
 }
-.pdf-viewer__header__page-number:hover{opacity:1;}
-/* 页码左侧 */
+
+/* 当前页码颜色修改 白→黑 */
 .pdf-viewer__header__page-number__input {
 	color:black!important;
 }
+
+/* 当前页码背景色修改 黑→透明 */
 .pdf-viewer__header .pdf-viewer__header__page-number .pdf-viewer__header__page-number__input:focus {
     background-color: transparent!important;
-    border-radius:5px;
 }
 
-/* header 右侧 */
+/* header 右侧悬浮 */
 .pdf-viewer__header__right{
 	position: fixed;
   	right:50px;
@@ -609,14 +618,14 @@ CSS:
   	background:transparent;
 }
 
-/* 缩放按钮 */
-svg.pdf-viewer__button.css-czspST{
+/* 缩放按钮颜色修改，大小微调 */
+.pdf-viewer__button.css-czspST{
 	stroke: black;	
 	fill:transparent;
 	height:18px;
 }
 
-/* X */
+/* 隐藏关闭按钮 X */
 .pdf-viewer__button.css-eNRPYZ{
 	display:none;/* 如果要显示它，可能需要稍微调整一下位置 */
 }
@@ -632,7 +641,7 @@ svg.pdf-viewer__button.css-czspST{
 >
 > 💡我试了一下，删除了之后感觉不是很有辨识度（当然这和 pdf 本身的内容有关）
 >
-> 所以可以稍微留一点，本来是 `margin: 0 auto 10px;` 改成 `margin: 0 auto 2px;` 的样子
+> 所以可以稍微留一点，本来是 `margin: 0 auto 10px;` 改成 `margin: 0 auto 2px;` 的样子
 
 CSS：
 
