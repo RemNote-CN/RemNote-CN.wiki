@@ -18,6 +18,7 @@
     -   [悬浮 pdf 顶栏（精简按钮节约空间)](#悬浮-pdf-顶栏精简按钮节约空间)
     -   [悬浮 pdf 顶栏（背景透明)](#悬浮-pdf-顶栏背景透明)
     -   [移除 PDF 间的间隙](#移除-PDF-间的间隙)
+    -   [顶部显示完整 Rem 路径层级](#顶部显示完整-rem-路径层级)
 -   [CSS 片段（Version 1.4 前）](#css-片段version-14-前)
     -   [通过 CSS Tag 修改单个 Rem
         的文本样式](#通过-css-tag-修改单个-rem-的文本样式)
@@ -323,6 +324,10 @@ div.rich-text-editor-placeholder{
 就是六个点、展开折叠三角形、加号 这三个图案的颜色
 
 ```css
+/* 按钮背景色 */
+.six-dot, .toggle-collapse-button, .plus-button{
+	/* background:red; */
+}
 /* 灰色图案颜色 */
 .text-gray-15{
 	color:#506CF7;
@@ -649,6 +654,26 @@ CSS：
 .pdfViewer.removePageBorders .page {
 	margin: 0 auto 0; /* 第二个 0 设成 2px 左右可能更好一点 */
 }
+```
+
+
+
+## 顶部显示完整 Rem 路径层级
+
+目前顶部的路径是**只能显示一行**的，一旦过长就看不见了，在需要明确往上回溯在具体层级的时候会遇到困难
+
+![image-20210929212742275](img/image-20210929212742275.png)
+
+用了 CSS 以后可以显示（相对）完整的路径
+
+![image-20210929213255831](img/image-20210929213255831.png)
+
+当然你也看到了，实际上也显示不完整的，大概极限是在三行的样子。大部分情况下已经够用了，所以暂时懒得折腾了😂
+
+CSS:
+
+```CSS
+.document-header-top-bar .flex {display:inline;}
 ```
 
 
