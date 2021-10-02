@@ -317,6 +317,25 @@ div.rich-text-editor-placeholder{
 }
 ```
 
+
+
+> 💡有人觉得把加号隐藏之后一片空白不容易骗人，所以有了以下这段 CSS，作用是把加号隐藏，然后补上一个和 bullet 差不多的点点 `\00A0` 是一个空格，`●` 就是点点，具体点点要多大可能需要根据实际情况调整
+>
+> 点击 `●`，和原本的加号功能一样，只是换了个图案，就不上图了
+>
+> ```css
+> /* 加号替换为 bullet(伪) */
+> span.plus-button .text-gray-15{
+> 	display:none;
+> }
+> span.plus-button:before{
+> 	content:'\00A0\00A0\00A0●';
+> 	font-size:8px;
+> }
+> ```
+
+
+
 ## 修改悬浮元素灰色图案的颜色
 
 ![image-20210927030252068](img/image-20210927030252068.png)
