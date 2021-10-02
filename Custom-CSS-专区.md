@@ -19,6 +19,7 @@
     -   [悬浮 pdf 顶栏（背景透明)](#悬浮-pdf-顶栏背景透明)
     -   [移除 PDF 间的间隙](#移除-PDF-间的间隙)
     -   [顶部显示完整 Rem 路径层级](#顶部显示完整-rem-路径层级)
+    -   [h123改变小圆点颜色和大小](#h123改变小圆点颜色和大小)
 -   [CSS 片段（Version 1.4 前）](#css-片段version-14-前)
     -   [通过 CSS Tag 修改单个 Rem
         的文本样式](#通过-css-tag-修改单个-rem-的文本样式)
@@ -695,6 +696,69 @@ CSS:
 .document-header-top-bar .flex {display:inline;}
 ```
 
+## h123改变小圆点颜色和大小
+
+```CSS
+.rem-container--header-1 .rem-bullet,
+.rem-container--header-1 .rem-bullet--in-list {
+  border-color: #fff;
+  height: 12px;
+  width: 12px;
+}
+.rem-container--header-1 .rem-bullet__number {
+  color: #e92525;
+}
+.rem-container--header-1 .rem-bullet__container .rem-bullet,
+.rem-container--header-1 .rem-bullet__container .rem-bullet--in-list {
+  background-color: #e92525;
+}
+.rem-container--header-1 .rem-bullet__container .rem-bullet__icon > path {
+  fill: #e92525;
+}
+.rem-container--header-1 .rem-text.rem-header--1 {
+  font-size: 1rem;
+}
+.rem-container--header-2 .rem-bullet,
+.rem-container--header-2 .rem-bullet--in-list {
+  border-color: #fff;
+  height: 10px;
+  width: 10px;
+}
+.rem-container--header-2 .rem-bullet__number {
+  color: #2f00ff;
+}
+.rem-container--header-2 .rem-bullet__container .rem-bullet,
+.rem-container--header-2 .rem-bullet__container .rem-bullet--in-list {
+  background-color: #2f00ff;
+}
+.rem-container--header-2 .rem-bullet__container .rem-bullet__icon > path {
+  fill: #2f00ff;
+}
+.rem-container--header-2 .rem-text.rem-header--2 {
+  font-size: 1rem;
+}
+.rem-container--header-3 .rem-bullet,
+.rem-container--header-3 .rem-bullet--in-list {
+  border-color: #fff;
+  height: 8px;
+  width: 8px;
+}
+.rem-container--header-3 .rem-bullet__number {
+  color: #f751f7;
+}
+.rem-container--header-3 .rem-bullet__container .rem-bullet,
+.rem-container--header-3 .rem-bullet__container .rem-bullet--in-list {
+  background-color: #f751f7;
+}
+.rem-container--header-3 .rem-bullet__container .rem-bullet__icon > path {
+  fill: #f751f7;
+}
+.rem-container--header-3 .rem-text.rem-header--3 {
+  font-size: 1rem;
+}
+```
+
+> color和fill的都是颜色，border-color是收缩时的阴影色
 
 
 # CSS 片段（Version 1.4 前）
