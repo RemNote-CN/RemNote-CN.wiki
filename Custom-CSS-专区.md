@@ -297,22 +297,22 @@ CSS:
 ![image-20210918005329533](img/image-20210918005329533.png)
 
 ```css
-/* 六个点 */
+/* 隐藏六个点 */
 div.six-dot{
 	display:none;
 }
 
-/* 展开收缩三角形 */
+/* 隐藏展开收缩三角形 */
 span.toggle-collapse-button{
 	display:none;
 }
 
-/* 加号 */
+/* 隐藏加号 */
 span.plus-button{
 	display:none;
 }
 
-/* 空 Rem 提示文本*/
+/* 隐藏空 Rem 提示文本*/
 div.rich-text-editor-placeholder{
 	display:none;
 }
@@ -323,6 +323,8 @@ div.rich-text-editor-placeholder{
 > 💡有人觉得把加号隐藏之后一片空白不容易骗人，所以有了以下这段 CSS，作用是把加号隐藏，然后补上一个和 bullet 差不多的点点 `\00A0` 是一个空格，`●` 就是点点，具体点点要多大可能需要根据实际情况调整
 >
 > 点击 `●`，和原本的加号功能一样，只是换了个图案，就不上图了
+>
+> ❗啊，记得要把隐藏加号的 CSS 去掉哦
 >
 > ```css
 > /* 加号替换为 bullet(伪) */
