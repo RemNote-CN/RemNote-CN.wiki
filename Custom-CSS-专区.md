@@ -20,6 +20,7 @@
     -   [移除 PDF 间的间隙](#移除-PDF-间的间隙)
     -   [顶部显示完整 Rem 路径层级](#顶部显示完整-rem-路径层级)
     -   [h123改变小圆点颜色和大小](#h123改变小圆点颜色和大小)
+    -   [css标签 —— 带图标引用](#css标签-带图标引用)
 -   [CSS 片段（Version 1.4 前）](#css-片段version-14-前)
     -   [通过 CSS Tag 修改单个 Rem
         的文本样式](#通过-css-tag-修改单个-rem-的文本样式)
@@ -763,9 +764,45 @@ CSS:
   font-size: 1rem;
 }
 ```
-
 > color和fill的都是颜色，border-color是收缩时的阴影色
 
+## css标签-带图标引用
+
+```CSS
+.rem[data-rem-tags~="warn"] > div:first-child .rem-text > div {
+  background-color: #fff8e8;
+  border-left: 5px solid #f1b13a;
+  padding: 6px 11px !important;
+}
+.rem[data-rem-tags~="warn"]
+  > div:first-child
+  .rem-container--compact
+  .rem-text
+  > div {
+  margin: -2.5px 0;
+}
+.rem[data-rem-tags~="warn"]
+  > div:first-child
+  .rem-container
+  .rem-text
+  > div:before {
+  background: #f1b13a;
+  content: "";
+  float: left;
+  height: 16px;
+  left: -1px;
+  -webkit-mask-image: url(https://hannesfrank.github.io/remnote-css-rem-types/assets/concept.svg);
+  mask-image: url(https://hannesfrank.github.io/remnote-css-rem-types/assets/concept.svg);
+  -webkit-mask-repeat: no-repeat;
+  mask-repeat: no-repeat;
+  -webkit-mask-size: contain;
+  mask-size: contain;
+  position: relative;
+  top: 3px;
+  width: 20px;
+}
+```
+> 可以根据需要做加几个颜色和图标不同的标签
 
 # CSS 片段（Version 1.4 前）
 
