@@ -426,7 +426,7 @@ CSS：
 >
 > 
 >
-> > ❗注意，以标签 `Tag` 为例，当目标 Rem 打上 `Tag` 标签后，目标 Rem 如果存在多个标签，那这几个标签都会被应用该效果（它的生效范围是被打上 tag 的那个 Rem 的 `tag-bar` 里的内容，而不是某个具体的 tag 标签）
+> > ❗注意，以标签 `Tag` 为例，当目标 Rem 打上 `Tag` 标签后，目标 Rem 如果存在多个标签，那这几个标签都会被应用该效果（它的生效范围是被打上 tag 的那个 Rem 的 `tag-bar` 里的内容，而不是某个具体的 tag 标签）
 
 
 
@@ -998,6 +998,44 @@ CSS:
 
 ```css
 /* 修复标签里的 gray 也被修改样式的问题 */
+.hierarchy-editor__tag-bar .gray:before{
+	content: ''!important;
+}
+.hierarchy-editor__tag-bar .gray{
+	color: #646464!important;
+    font-size: 1em!important;
+    font-weight:normal!important;
+}
+```
+
+
+
+> 💡补充一点，图中可以看到，前面的问题部分文本是加粗的，所以也可以对前面的文本做出自定义，效果如下
+
+![image-20211012163921180](img/image-20211012163921180.png)
+
+👆这里只改动了字体颜色，没有做换行处理，需要换行的，之前提供的 CSS 依然可用，上图这种效果的 CSS 如下
+
+```css
+/* 问题文本 */
+#document-hover-preview__popup .bold{
+	color:#2156DB;
+	/* 不需要加粗可以设成字重 400 */
+	/* font-weight:400; */
+}
+/* 换行符 + 灯泡 */
+/*#document-hover-preview__popup .gray:before{
+	content: '\A💡:';
+	white-space: pre;
+}*/
+/* 回答文本 */
+#document-hover-preview__popup .gray{
+    color: #008000;
+    font-size: 1.1em;
+    font-weight:bold;
+}
+
+/* 修复标签里的 gray 也被修改的问题 */
 .hierarchy-editor__tag-bar .gray:before{
 	content: ''!important;
 }
