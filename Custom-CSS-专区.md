@@ -906,7 +906,7 @@ body > div > div > div.relative.flex.max-h-\[40vh\]{
 
 ## 避免图片比例改变
 
-> 一些图片插入后显示的比例会被改变，是什么原因忘了，反正用下面的 CSS 可以修复（是谁写的来着，也忘了😓）
+> 一些图片插入后显示的比例会被改变，是什么原因忘了，反正用下面的 CSS 可以修复（from[@yoyooyooo](https://github.com/yoyooyooo)）
 
 CSS：
 
