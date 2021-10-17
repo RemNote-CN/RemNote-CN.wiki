@@ -839,7 +839,7 @@ body > div{
 CSS：
 
 ```css
-/* 弹出的左侧菜单按钮放到上面，去掉边框 */
+/* 弹出的左侧菜单按钮放到上面，加上边框 */
 body > div > div > div.relative.flex.max-h-\[40vh\] > div.w-\[300px\].border-solid.border-0.border-r.border-divider.overflow-y-auto.overflow-x-hidden{
 	position: absolute;
 	border:1px solid #E7E7EF;
