@@ -22,6 +22,8 @@
     -   [h123改变小圆点颜色和大小](#h123改变小圆点颜色和大小)
     -   [css标签 —— 带图标引用](#css标签-带图标引用)
     -   [修改图片放大时的背景色](#修改图片放大时的背景色)
+    -   [Reference 弹出窗口改造](#Reference-弹出窗口改造)
+    -   [避免图片比例改变](#避免图片比例改变)
 -   [CSS 片段（Version 1.4 前）](#css-片段version-14-前)
     -   [通过 CSS Tag 修改单个 Rem
         的文本样式](#通过-css-tag-修改单个-rem-的文本样式)
@@ -821,6 +823,101 @@ body > div{
 /* 修正弹出菜单的背景色 */
 .popup-menu{
 	background-color:white!important;
+}
+```
+
+
+
+## Reference 弹出窗口改造
+
+> 目的：使单击/右键 reference 显示的弹出菜单展示更多信息（因为这个可以滚动，比 preview 强点），精简菜单项
+>
+> 已知副作用：**所有**点击弹出的窗口（如点击rem前的6个点弹出的窗口、点击闪卡箭头弹出的窗口等）会变得宽。（元素是按层级关系硬推的，这些窗口都没名字啊😭）半屏使用影响不大，全屏使用较为影响
+
+![image-20211017221748505](img/image-20211017221748505.png)
+
+CSS：
+
+```css
+/* 弹出的左侧菜单按钮放到上面，去掉边框 */
+body > div > div > div.relative.flex.max-h-\[40vh\] > div.w-\[300px\].border-solid.border-0.border-r.border-divider.overflow-y-auto.overflow-x-hidden{
+	position: absolute;
+	border:1px solid #E7E7EF;
+	padding-bottom:0px;
+}
+
+
+/* 给这些按钮留出空间 */
+body > div > div > div.relative.flex.max-h-\[40vh\] > div.max-h-full.w-96{
+	padding-top:18px;
+}
+
+/* 不想要的按钮全部隐藏 */
+body > div > div > div.relative.flex.max-h-\[40vh\] > div.w-\[300px\].border-solid.border-0.border-r.border-divider.overflow-y-auto.overflow-x-hidden > div:nth-child(1), 
+body > div > div > div.relative.flex.max-h-\[40vh\] > div.w-\[300px\].border-solid.border-0.border-r.border-divider.overflow-y-auto.overflow-x-hidden > div:nth-child(2), 
+body > div > div > div.relative.flex.max-h-\[40vh\] > div.w-\[300px\].border-solid.border-0.border-r.border-divider.overflow-y-auto.overflow-x-hidden > div:nth-child(3), 
+body > div > div > div.relative.flex.max-h-\[40vh\] > div.w-\[300px\].border-solid.border-0.border-r.border-divider.overflow-y-auto.overflow-x-hidden > div:nth-child(4), 
+body > div > div > div.relative.flex.max-h-\[40vh\] > div.w-\[300px\].border-solid.border-0.border-r.border-divider.overflow-y-auto.overflow-x-hidden > div:nth-child(5), 
+body > div > div > div.relative.flex.max-h-\[40vh\] > div.w-\[300px\].border-solid.border-0.border-r.border-divider.overflow-y-auto.overflow-x-hidden > div:nth-child(6){
+	display:none;
+}
+
+/* 减小这两个按钮的外间距 */
+body > div > div > div.relative.flex.max-h-\[40vh\] > div.w-\[300px\].border-solid.border-0.border-r.border-divider.overflow-y-auto.overflow-x-hidden > div:nth-child(7) .p-2, body > div > div > div.relative.flex.max-h-\[40vh\] > div.w-\[300px\].border-solid.border-0.border-r.border-divider.overflow-y-auto.overflow-x-hidden > div:nth-child(8) .p-2{
+	padding:0;
+}
+
+/* 重设一下这两个按钮的大小 */
+body > div > div > div.relative.flex.max-h-\[40vh\] > div.w-\[300px\].border-solid.border-0.border-r.border-divider.overflow-y-auto.overflow-x-hidden > div:nth-child(7), body > div > div > div.relative.flex.max-h-\[40vh\] > div.w-\[300px\].border-solid.border-0.border-r.border-divider.overflow-y-auto.overflow-x-hidden > div:nth-child(8){
+	height:24px;
+	width:150px;
+}
+
+/* 把第二个按钮硬放到上面去和第一个按钮并排 */
+body > div > div > div.relative.flex.max-h-\[40vh\] > div.w-\[300px\].border-solid.border-0.border-r.border-divider.overflow-y-auto.overflow-x-hidden > div:nth-child(8){
+	position:absolute;
+	top:0;
+	right:0;
+}
+
+/* 整个窗口 */
+body > div > div{
+    width:80%;
+}
+
+/* 标题 */
+body > div > div > div.relative.max-w-\[285px\].p-2.overflow-y-auto.font-semibold.border-0.border-b.border-solid.popup-menu__item--static.text-text.border-divider.max-h-20{
+	max-width:100%;
+	border:none;
+	color:#0231BF;
+	font-size:1.5em;
+}
+
+/* 内容 */
+body > div > div > div.relative.flex.max-h-\[40vh\] > div.max-h-full.w-96{
+	width:100vw;
+}
+body > div > div > div.relative.flex.max-h-\[40vh\]{
+	max-height:50vh;
+}
+```
+
+
+
+## 避免图片比例改变
+
+> 一些图片插入后显示的比例会被改变，是什么原因忘了，反正用下面的 CSS 可以修复（是谁写的来着，也忘了😓）
+
+CSS：
+
+```css
+.image-node {
+  height: unset;
+}
+.RichTextViewer  > .inline-block > .inline-block,
+.EditorContainer .inline-block[data-slate-node="element"] > .inline-block {
+    height: unset !important;
+    max-height: unset !important;
 }
 ```
 
