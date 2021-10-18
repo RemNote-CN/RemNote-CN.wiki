@@ -708,6 +708,8 @@ CSS:
 
 ## h123改变小圆点颜色和大小
 
+![image-20211018134221529](img/image-20211018134221529.png)
+
 ```CSS
 .rem-container--header-1 .rem-bullet,
 .rem-container--header-1 .rem-bullet--in-list {
@@ -770,6 +772,8 @@ CSS:
 > color和fill的都是颜色，border-color是收缩时的阴影色
 
 ## css标签-带图标引用
+
+![image-20211018134246757](img/image-20211018134246757.png)
 
 ```CSS
 .rem[data-rem-tags~="warn"] > div:first-child .rem-text > div {
