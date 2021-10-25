@@ -24,6 +24,7 @@
     -   [修改图片放大时的背景色](#修改图片放大时的背景色)
     -   [Reference 弹出窗口改造](#Reference-弹出窗口改造)
     -   [避免图片比例改变](#避免图片比例改变)
+    -   [对于一些效果类标签的处理方式](#对于一些效果类标签的处理方式)
 -   [CSS 片段（Version 1.4 前）](#css-片段version-14-前)
     -   [通过 CSS Tag 修改单个 Rem
         的文本样式](#通过-css-tag-修改单个-rem-的文本样式)
@@ -926,6 +927,23 @@ CSS：
 ```
 
 
+
+## 对于一些效果类标签的处理方式
+
+> 由于 RemNote 所提供的文本格式较少，为了满足特定需求，我们通常会使用 CSS 来丰富文本的呈现形式，在使用标签生效的 CSS 时会产生一个问题：即标签占位问题。这些标签只是为了给这个 Rem 提供某种样式效果而做的标记，并不包含任何有效信息。
+>
+> 这里提供一种解决方案：在未聚焦时隐藏标签，在聚焦时显示标签。以标签 `blockquote` 为例
+
+```css
+[data-rem-tags~="blockquote"] .rem-container--focused .hierarchy-editor__tag-bar__tag  {display:inline!important;}
+[data-rem-tags~="blockquote"] .hierarchy-editor__tag-bar__tag  {display:none!important;}
+```
+
+> ❗注意：这类针对标签本身起作用的 CSS 会对被标记的 Rem 的所有标签生效，而不是只对那个标签起作用
+
+
+
+💡其他处理方法：收缩标签，hover 时展开；保留一个`x`，隐藏标签文字；……
 
 # CSS 片段（Version 1.4 前）
 
