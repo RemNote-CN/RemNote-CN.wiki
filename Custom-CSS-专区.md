@@ -691,7 +691,7 @@ CSS：
 
 ## 顶部显示完整 Rem 路径层级
 
-目前顶部的路径是**只能显示一行**的，一旦过长就看不见了，在需要明确往上回溯在具体层级的时候会遇到困难
+目前顶部的路径是**只能显示一行**的，一旦过长就看不见了，在需要明确往上回溯在具体层级的时候会遇到困难（找不到当前 rem 的父 rem）
 
 ![image-20210929212742275](img/image-20210929212742275.png)
 
@@ -699,13 +699,34 @@ CSS：
 
 ![image-20210929213255831](img/image-20210929213255831.png)
 
-当然你也看到了，实际上也显示不完整的，大概极限是在三行的样子。大部分情况下已经够用了，所以暂时懒得折腾了😂
+~~当然你也看到了，实际上也显示不完整的，大概极限是在三行的样子。大部分情况下已经够用了，所以暂时懒得折腾了😂~~问题解决，往下看
 
 CSS:
 
 ```CSS
 .document-header-top-bar .flex {display:inline;}
 ```
+
+💡在论坛（[how-to-show-full-breadcrumbs-on-document-view](https://forum.remnote.io/t/how-to-show-full-breadcrumbs-on-document-view/8084)）发现了一段，和上面这个配合起来刚好可以用
+
+```css
+.document-header-top-bar {
+	height: fit-content;
+}
+.document-header-top-bar > div > div {
+	flex-wrap: wrap;
+}
+```
+
+👆只用这个会把中间的路径省略掉，但是**父 Rem 是保留的**，一般情况下已经够了👇
+
+![image-20211108065847351](img/image-20211108065847351.png)
+
+
+
+如果配合前面的那段，就可以完整显示全部的路径👇可以看到，不会挤在一起了
+
+![image-20211108065943453](img/image-20211108065943453.png)
 
 ## h123改变小圆点颜色和大小
 
