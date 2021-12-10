@@ -188,7 +188,7 @@ Text"）是被勾选的（即 TODO
 
 ## ❗关于 1.4 版本后的 CSS
 
-⚠ **1.5 版本补充：**目前 RemNote 已经更新到 1.5 版本，`data-rem-container-tags` 已恢复，相关 CSS 试了一下，表格和看板都已经修复，以下内容暂且保留
+⚠ **1.5 版本补充：**目前 RemNote 已经更新到 1.5 版本，`data-rem-container-tags` 已恢复，相关 CSS 试了一下，表格和看板都已经修复，以下内容暂且保留
 
 ---
 
@@ -342,7 +342,10 @@ div.rich-text-editor-placeholder{
 > }
 > span.plus-button:before{
 > 	content:'\00A0\00A0\00A0●';
+>     /*👆1.5版本修改为 '\00A0\00A0●' */
 > 	font-size:8px;
+>     /*👆1.5版本修改为 14px */
+>     /* 不确定后续版本是否还会修改比例 */
 > }
 > ```
 
@@ -2398,7 +2401,8 @@ CSS：
 
 /* width */
 ::-webkit-scrollbar {
-width: 6px;
+width:6px!important;
+height:6px;
 }
 
 /* Track */
@@ -2985,9 +2989,11 @@ CSS：
     font-size:0.75em;/* 字体大小 */
     color:#555;/* 文字颜色 */
     width: 45%;/* 批注窗口宽度 */
+    /*👆1.5版本修改为25% */
 	
     /* 相对上级元素位置 */
     left: -55%;
+    /*👆1.5版本修改为1% */
     position: absolute;
 }
 
@@ -2995,9 +3001,11 @@ CSS：
     font-size:0.75em;/* 字体大小 */
     color:#555;/* 文字颜色 */
     width: 45%;/* 批注窗口宽度 */
+    /*👆1.5版本修改为25% */
 	
     /* 相对上级元素位置 */
     right: -50%;
+    /*👆1.5版本修改为1% */
     position: absolute;
 }
 
@@ -3030,7 +3038,8 @@ CSS：
 
 [data-rem-container-tags~="sidenoteright"] .hierarchy-editor__tag-bar__tag
 {    
-	padding: 6px 3px; 		
+	padding: 6px 3px; 
+    /* 👆 1.5版本删除该行 */
 	font-size: 0px;/* 隐藏tag文字 */          
            
 }
@@ -3039,6 +3048,7 @@ CSS：
 [data-rem-container-tags~="sidenoteright"] .hierarchy-editor__tag-bar__tag:hover
 {
 	font-size: 1em;
+    /* 👆 1.5版本删除该行 */
 } 
 ```
 
@@ -3248,7 +3258,42 @@ CSS：
 }
 ```
 
-
+> 💡**1.5版本**修复了`data-rem-container-tags`，但是 CSS 的位置关系发生了变化，目前暂时采用以下代码段
+>
+> ```css
+> [data-rem-container-tags~=popnote] {
+>   position: absolute;
+>   right:10%;/* 1.4的时候是 -20px的 */
+>   border:2px dotted #ddd;
+>   background: #fbfbfb;
+>   border-radius:10px;
+>   z-index: 99;  
+> }
+> 
+> [data-rem-container-tags~=popnote]:not(:hover):not(:focus-within)::before {
+>   content: "📑";
+>   background: #FFE894;
+> }
+> 
+> [data-rem-container-tags~=popnote]:not(:hover):not(:focus-within) > div {
+>   display: none;
+> }
+> 
+> [data-rem-container-tags~=popnote]:hover,
+> [data-rem-container-tags~=popnote]:focus-within {
+>   display: inline-block;
+>   width: 800px;
+> }
+> 
+> [data-rem-container-tags~="popnote"] .hierarchy-editor__tag-bar__tag .hierarchy-editor__tag-bar__tag__delete
+> {
+> 	display: inline;
+> }
+> [data-rem-container-tags~="popnote"] .hierarchy-editor__tag-bar__tag
+> {font-size: 0px;/* 隐藏tag文字 */}
+> ```
+>
+> 
 
 ## 修改引用 Rem Reference 样式（竖线及文本）
 
