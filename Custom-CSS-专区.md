@@ -2622,6 +2622,10 @@ CSS：
 	padding-left: 55px;
     background-color: #f8f8f8;
     border-radius: 3px;
+    
+    /* 👇添加以下两行获得水平滚动条 */
+    overflow:auto;
+    white-space:pre;
 }
 
 /* Background of number bar */
