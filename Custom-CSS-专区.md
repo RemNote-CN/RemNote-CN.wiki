@@ -25,6 +25,7 @@
     -   [Reference 弹出窗口改造](#Reference-弹出窗口改造)
     -   [避免图片比例改变](#避免图片比例改变)
     -   [对于一些效果类标签的处理方式](#对于一些效果类标签的处理方式)
+    -   [别名显示样式修改](#别名显示样式修改)
 -   [CSS 片段（Version 1.4 前）](#css-片段version-14-前)
     -   [通过 CSS Tag 修改单个 Rem
         的文本样式](#通过-css-tag-修改单个-rem-的文本样式)
@@ -984,6 +985,114 @@ CSS：
 
 
 💡其他处理方法：收缩标签，hover 时展开；保留一个`x`，隐藏标签文字；……
+
+
+
+## 别名显示样式修改
+
+> [在预览和引用 portal 中隐藏别名 alias](#在预览和引用 portal 中隐藏别名 alias) 挺好的，但是别名是含有一些信息的，不是很想把它舍弃
+
+从 [RemNote Library](https://hannesfrank.github.io/remnote-library/#/library) 里的 Inline Pills List 抄来的想法，把别名的显示做了改造，放在了同一行
+
+![image-20211211182653025](img/image-20211211182653025.png)
+
+CSS 如下：
+
+```css
+
+/* 文档里里隐藏 alias 引用*/
+.TreeNode .rem[data-rem-tags~="aliases"] {
+	display:none!important;
+}  
+
+/* 在 preview 窗口里隐藏 alias 引用 */
+#document-hover-preview__popup .tree-node-container .rem[data-rem-tags~="aliases"] {
+	display : none!important;
+}
+
+/* 别名字号小一点 */
+[data-rem-container-tags~="aliases"] {font-size:0.7rem;}
+
+/* 隐藏项目符号 */
+[data-rem-container-tags~="aliases"] .rem-bullet__number{display:none;}
+
+/* 隐藏 powerup 图标*/
+[data-rem-container-tags~="aliases"] .rem-powerup-icon{display:none;}
+
+
+
+ /* 加一个小符号，非必须，个人偏好了属于是
+ 如果没有别名，但是存在一个 aliass 引用的话，它会独占一行
+ 如果把别名折叠了，在 preview 窗口里也会独占一行，我一般不折叠  
+.tree-node-container[data-rem-container-tags~="aliases"] > .TreeNode:before{
+	content:'🔹';
+	font-size:1.25rem;}*/
+
+/* 别名 flex 排布 */
+.tree-node-container[data-rem-container-tags~="aliases"] > .TreeNode{
+    display: flex;
+    flex-wrap: wrap;
+    
+    /* 往左边推一点（这会导致在zoom in里的那个alias引用和下面的别名齐平） 
+    position:relative;
+    right:24px;*/
+}
+
+/* 加个圆角边框 */
+.tree-node-container[data-rem-container-tags~="aliases"] > .TreeNode .rem-text{
+	border:1.5px rgba(80,108,247,0.6) solid;
+	border-radius:999px;
+	
+	/* 留位置给前面的6个点，别名通常不会很多，空间可以宽一点 */
+	margin-right: 30px;
+}
+.tree-node-container[data-rem-container-tags~="aliases"]
+    > .TreeNode
+    > .tree-node-container
+    .rem-text {
+    padding-left: 5px;
+    padding-right: 5px;
+    font-weight:bold;
+    color:#2156DB;
+    opacity:0.8;
+}
+```
+
+
+
+frank 前几天给出了别的方案：https://forum.remnote.io/t/declutter-aliases-show-them-only-when-needed-post-6-has-latest-snippet-for-version-1-4/2854/13  （CSS 代码点三角形展开就有了）
+
+![image-20211211191702046](img/image-20211211191702046.png)
+
+这里给出 CSS 并集，顺便做个简单注释👇
+
+```css
+/* 让别名横向排列 */
+[data-rem-container-tags~="aliases"] > .TreeNode {
+  display: flex;
+  flex-wrap: wrap;
+}
+
+/* 隐藏别名前面的序号 */
+[data-rem-container-tags~="aliases"] > .TreeNode > .tree-node-container > .tree-node--parent .rem-bullet__number > div { display: none; }
+
+/* 隐藏 powerup 图标*/
+[data-rem-container-tags~="aliases"] > .TreeNode .rem-powerup-icon svg {
+  display: none;
+}
+
+/* 添加新图标 */
+[data-rem-container-tags~="aliases"] > .TreeNode .rem-powerup-icon::before {
+  display: block;
+  width: 18px;
+  height: 24px;
+  content: "";
+  background-size: contain;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-image: url("data:image/svg+xml; utf8, <svg fill='%23444' xmlns='http://www.w3.org/2000/svg'  viewBox='-2 -1 20 20'><path d='M2.92 6.80688C3.68 6.80688 4.36 6.50688 4.88 6.03688L9.09 8.29688C9.04 8.52688 9 8.75688 9 8.99688C9 9.23688 9.04 9.46688 9.09 9.69688L5.04 12.31C4.5 11.81 3.79 11.5 3 11.5C1.34 11.5 0 12.84 0 14.5C0 16.16 1.34 17.5 3 17.5C4.66 17.5 6 16.16 6 14.5C6 14.26 5.96 14.03 5.91 13.8L9.96 11.1869C10.5 11.6869 11.21 11.9969 12 11.9969C13.66 11.9969 15 10.6569 15 8.99688C15 7.33688 13.66 5.99688 12 5.99688C11.21 5.99688 10.5 6.30688 9.96 6.80688L5.76 4.53688C5.81 4.32688 5.84 4.10688 5.84 3.88688C5.84 2.27688 4.53 0.9669 2.92 0.9669C1.31 0.9669 0 2.27688 0 3.88688C0 5.49688 1.31 6.80688 2.92 6.80688ZM3 15.5C2.45 15.5 2 15.05 2 14.5C2 13.95 2.45 13.5 3 13.5C3.55 13.5 4 13.95 4 14.5C4 15.05 3.55 15.5 3 15.5ZM12 7.99688C12.55 7.99688 13 8.44688 13 8.99688C13 9.54688 12.55 9.99688 12 9.99688C11.45 9.99688 11 9.54688 11 8.99688C11 8.44688 11.45 7.99688 12 7.99688ZM2.92 2.8669C3.47 2.8669 3.92 3.31688 3.92 3.86688C3.92 4.41688 3.47 4.86688 2.92 4.86688C2.37 4.86688 1.92 4.41688 1.92 3.86688C1.92 3.31688 2.37 2.8669 2.92 2.8669Z'></path><rect x='8.5' y='5.5' width='7' height='7' rx='3.5'></rect></svg>");
+}
+```
 
 # CSS 片段（Version 1.4 前）
 
@@ -2965,12 +3074,12 @@ CSS:
 
 ``` css
 /* Hide aliases unless parent of the alias is zoomed in */
-.tree-node-container .tree-node-container .rem[data-rem-tags~="aliases"] {
+.tree-node-container .tree-node-container [data-rem-container-tags~="aliases"] {
    display : none;
 }  
 
 /* Hide aliases also inside full hover preview of references */
-#document-hover-preview__popup .tree-node-container .rem[data-rem-tags~="aliases"] {
+#document-hover-preview__popup .tree-node-container [data-rem-container-tags~="aliases"] {
 display: none;
 }
 ```
