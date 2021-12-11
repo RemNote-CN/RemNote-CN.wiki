@@ -3445,6 +3445,38 @@ CSS：
 
 > 💡建议配合 [缩小滚动条样式](#修改滚动条样式缩小宽度) 使用
 
+
+
+> 1.5版本，应对移动图标消失问题，最后一块代码修改为如下代码段
+>
+> ```css
+> .mosaic-tile .mosaic-window-toolbar::before {
+>   content: "\f0b2";
+>   display: inline-block;
+>   opacity: 1;
+>   margin: 0.25rem 0.35rem 0rem 0.5rem;
+>   width: 1.25em;
+>   height: 1em;
+>   font-family: Icons;
+>   font-style: normal;
+>   font-weight: 400;
+>   text-decoration: inherit;
+>   text-align: center;
+>   font-size: 1.2em;
+>   color: rgb(116, 120, 120);
+> }
+> ```
+>
+> 也可以选择拉大两个图标的距离，留空间给鼠标拖动👇
+>
+> ![image-20211211093545878](img/image-20211211093545878.png)
+>
+> ```css
+> .mosaic-window-toolbar .gap-2 {    gap: 1.5rem; }
+> ```
+>
+> 
+
 ## 应对多窗口和小窗口下 Rem 前的 ··· 无法完整显示的问题
 
 ![image-20210613095654365](img/image-20210613095654365.png)
