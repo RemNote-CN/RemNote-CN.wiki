@@ -873,6 +873,7 @@ body > div{
 >
 > 1. 这个窗口看不到这个 Rem 卡片的反面
 > 2. 如果没有子 Rem，无法显示反向链接（reference），只有一个孤零零的标题。（至少要有一个空白的子 Rem，它才能显示 reference）
+> 2. 窗口太大有几率把内容挤到窗口外面去，应该是RemNote窗口位置判定的问题，暂时无解。缩小窗口宽度（内容和窗口的`vw`值）可以一定程度上缓解这个问题，但是也会导致显示内容减少，需要取舍
 
 CSS：
 
@@ -896,31 +897,32 @@ body > div > div > div.relative.flex.max-h-\[40vh\] > div.w-\[300px\].border-sol
 body > div > div > div.relative.flex.max-h-\[40vh\] > div.w-\[300px\].border-solid.border-0.border-r.border-divider.overflow-y-auto.overflow-x-hidden > div:nth-child(3), 
 body > div > div > div.relative.flex.max-h-\[40vh\] > div.w-\[300px\].border-solid.border-0.border-r.border-divider.overflow-y-auto.overflow-x-hidden > div:nth-child(4), 
 body > div > div > div.relative.flex.max-h-\[40vh\] > div.w-\[300px\].border-solid.border-0.border-r.border-divider.overflow-y-auto.overflow-x-hidden > div:nth-child(5), 
-body > div > div > div.relative.flex.max-h-\[40vh\] > div.w-\[300px\].border-solid.border-0.border-r.border-divider.overflow-y-auto.overflow-x-hidden > div:nth-child(6){
+body > div > div > div.relative.flex.max-h-\[40vh\] > div.w-\[300px\].border-solid.border-0.border-r.border-divider.overflow-y-auto.overflow-x-hidden > div:nth-child(6), 
+body > div > div > div.relative.flex.max-h-\[40vh\] > div.w-\[300px\].border-solid.border-0.border-r.border-divider.overflow-y-auto.overflow-x-hidden > div:nth-child(7){
 	display:none;
 }
 
 /* 减小这两个按钮的外间距 */
-body > div > div > div.relative.flex.max-h-\[40vh\] > div.w-\[300px\].border-solid.border-0.border-r.border-divider.overflow-y-auto.overflow-x-hidden > div:nth-child(7) .p-2, body > div > div > div.relative.flex.max-h-\[40vh\] > div.w-\[300px\].border-solid.border-0.border-r.border-divider.overflow-y-auto.overflow-x-hidden > div:nth-child(8) .p-2{
+body > div > div > div.relative.flex.max-h-\[40vh\] > div.w-\[300px\].border-solid.border-0.border-r.border-divider.overflow-y-auto.overflow-x-hidden > div:nth-child(8) .p-2, body > div > div > div.relative.flex.max-h-\[40vh\] > div.w-\[300px\].border-solid.border-0.border-r.border-divider.overflow-y-auto.overflow-x-hidden > div:nth-child(9) .p-2{
 	padding:0;
 }
 
 /* 重设一下这两个按钮的大小 */
-body > div > div > div.relative.flex.max-h-\[40vh\] > div.w-\[300px\].border-solid.border-0.border-r.border-divider.overflow-y-auto.overflow-x-hidden > div:nth-child(7), body > div > div > div.relative.flex.max-h-\[40vh\] > div.w-\[300px\].border-solid.border-0.border-r.border-divider.overflow-y-auto.overflow-x-hidden > div:nth-child(8){
+body > div > div > div.relative.flex.max-h-\[40vh\] > div.w-\[300px\].border-solid.border-0.border-r.border-divider.overflow-y-auto.overflow-x-hidden > div:nth-child(8), body > div > div > div.relative.flex.max-h-\[40vh\] > div.w-\[300px\].border-solid.border-0.border-r.border-divider.overflow-y-auto.overflow-x-hidden > div:nth-child(9){
 	height:24px;
-	width:150px;
+	width:160px;
 }
 
 /* 把第二个按钮硬放到上面去和第一个按钮并排 */
-body > div > div > div.relative.flex.max-h-\[40vh\] > div.w-\[300px\].border-solid.border-0.border-r.border-divider.overflow-y-auto.overflow-x-hidden > div:nth-child(8){
+body > div > div > div.relative.flex.max-h-\[40vh\] > div.w-\[300px\].border-solid.border-0.border-r.border-divider.overflow-y-auto.overflow-x-hidden > div:nth-child(9){
 	position:absolute;
 	top:0;
 	right:0;
 }
 
-/* 整个窗口 */
-body > div > div{
-    width:80%;
+/* 给按钮留出纵向空间 */
+body > div > div > div.relative.flex.max-h-\[40vh\] > div.w-\[300px\].border-solid.border-0.border-r.border-divider.overflow-y-auto.overflow-x-hidden{
+	width:320px;
 }
 
 /* 标题 */
@@ -931,9 +933,14 @@ body > div > div > div.relative.max-w-\[285px\].p-2.overflow-y-auto.font-semibol
 	font-size:1.5em;
 }
 
+/* 整个窗口 */
+body > div > div{
+    width:80vw;
+}
+
 /* 内容 */
 body > div > div > div.relative.flex.max-h-\[40vh\] > div.max-h-full.w-96{
-	width:100vw;
+	width:80vw;
 }
 body > div > div > div.relative.flex.max-h-\[40vh\]{
 	max-height:50vh;
