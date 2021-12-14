@@ -343,12 +343,9 @@ div.rich-text-editor-placeholder{
 > }
 > span.plus-button:before{
 > 	content:'\00A0\00A0\00A0●';
->     /*👆1.5版本修改为 '\00A0\00A0●' */
-> 	font-size:8px;
->     /*👆1.5版本修改为 14px */
->     /* 不确定后续版本是否还会修改比例 */
+>    	font-size:8px;
 > }
-> ```
+>    ```
 
 
 
