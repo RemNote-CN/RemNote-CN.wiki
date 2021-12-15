@@ -1307,7 +1307,7 @@ CSS:
 /* 问题文本 */
 #document-hover-preview__popup .bold{
 	color:#2156DB;
-    font-size: 1.1em;
+    font-size: 1rem;
 	/* 不需要加粗可以设成字重 400 */
 	/* font-weight:400; */
 }
@@ -1319,11 +1319,11 @@ CSS:
 /* 回答文本 */
 #document-hover-preview__popup .gray{
     color: #008000;
-    font-size: 1.1em;
+    font-size: 1rem;
     font-weight:bold;
 }
 
-/* 修复标签里的 gray 也被修改的问题 */
+/* 修复标签里的 gray 也被修改的问题。这个是什么效果我也忘了，好像没用了，1.5版本之后我关了 */
 .hierarchy-editor__tag-bar .gray:before{
 	content: ''!important;
 }
