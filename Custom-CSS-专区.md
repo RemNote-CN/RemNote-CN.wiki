@@ -933,15 +933,24 @@ body > div > div > div.relative.max-w-\[285px\].p-2.overflow-y-auto.font-semibol
 
 /* 整个窗口 */
 body > div > div{
-    width:80vw;
+    width:100%;
 }
 
 /* 内容 */
 body > div > div > div.relative.flex.max-h-\[40vh\] > div.max-h-full.w-96{
-	width:80vw;
+	width:100%;
 }
 body > div > div > div.relative.flex.max-h-\[40vh\]{
-	max-height:50vh;
+	max-height:50%;
+}
+```
+
+针对 1.5 版本的 hyperlink，额外添加一段：
+
+```css
+/* link 指向的内容 */
+.w-\[324px\] {
+    width: 100%;
 }
 ```
 
