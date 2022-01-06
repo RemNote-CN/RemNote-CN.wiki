@@ -1595,6 +1595,7 @@ win7系统可以用搜狗输入法输入emoji
 
 ## 免费版如何使用别名功能
 
+之前的网友提供了 quicker 的方案，但其实没有那么复杂，直接 `[[aliases` 找到那个power up输入就好了
 <https://getquicker.net/sharedaction?code=876d12ff-d73c-47cf-526c-08d8deaca81b>
 
 ## 免费版PDF功能代替方案
