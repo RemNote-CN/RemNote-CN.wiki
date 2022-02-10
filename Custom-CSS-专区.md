@@ -339,7 +339,7 @@ div.rich-text-editor-placeholder{
 > ```css
 > /* 加号替换为 bullet(伪) */
 > span.plus-button .text-gray-15{
-> 	display:none;
+> 	display:none!important;
 > }
 > span.plus-button:before{
 > 	content:'\00A0\00A0\00A0●';
@@ -1085,7 +1085,7 @@ frank 前几天给出了别的方案：https://forum.remnote.io/t/declutter-alia
 
 /* 隐藏 powerup 图标*/
 [data-rem-container-tags~="aliases"] > .TreeNode .rem-powerup-icon svg {
-  display: none;
+  display: none!important;
 }
 
 /* 添加新图标 */
