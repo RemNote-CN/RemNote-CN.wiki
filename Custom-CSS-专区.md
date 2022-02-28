@@ -528,7 +528,7 @@ CSS:
 
 ```css
 /* 按钮颜色 */
-.pdf-viewer__button{color:black!important;}
+.pdf-viewer__header .pdf-viewer__button{color:black!important;}
 
 /* 大纲按钮颜色 */
 .pdf-viewer__button.pdf-viewer__button__add-outline.css-gBppKj{
@@ -601,7 +601,7 @@ CSS:
 
 
 /* 按钮颜色 */
-.pdf-viewer__button{
+.pdf-viewer__header .pdf-viewer__button{
 	color:black!important;
 }
 
