@@ -944,6 +944,14 @@ body > div > div > div.relative.flex.max-h-\[40vh\] > div.max-h-full.w-96{
 body > div > div > div.relative.flex.max-h-\[40vh\]{
 	max-height:50%;
 }
+
+/* 针对光标接近时的弹出窗口，副作用未知 */
+.max-w-\[80vw\] {
+    max-width: 90vw;
+}
+body > div:nth-child(7) > div{
+	max-height:50%;
+}
 ```
 
 针对 1.5 版本的 hyperlink，额外添加一段：
