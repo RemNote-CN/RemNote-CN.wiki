@@ -871,7 +871,7 @@ body > div{
 >
 > 1. 这个窗口看不到这个 Rem 卡片的反面
 > 2. 如果没有子 Rem，无法显示反向链接（reference），只有一个孤零零的标题。（至少要有一个空白的子 Rem，它才能显示 reference）
-> 2. 窗口太大有几率把内容挤到窗口外面去，应该是RemNote窗口位置判定的问题，暂时无解。缩小窗口宽度（内容和窗口的`vw`值）可以一定程度上缓解这个问题，但是也会导致显示内容减少，需要取舍
+> 2. ~~窗口太大有几率把内容挤到窗口外面去，应该是RemNote窗口位置判定的问题，暂时无解。缩小窗口宽度（内容和窗口的`vw`值）可以一定程度上缓解这个问题，但是也会导致显示内容减少，需要取舍~~（目前是 Version 1.7.2-beta，好像是解决了，以前的版本不确定，高/宽通过 vh/vw 调整）
 > 2. 对于日期的引用显示存在问题（hover显示正常），应该是因为日期的引用比普通的引用多了一个日期选择的模块 `date-picker` ，导致元素相对位置改变造成的，暂时无解
 
 CSS：
@@ -934,32 +934,20 @@ body > div > div > div.relative.max-w-\[285px\].p-2.overflow-y-auto.font-semibol
 
 /* 整个窗口 */
 body > div > div{
-    width:100%;
+    width:70vw;
 }
 
 /* 内容 */
 body > div > div > div.relative.flex.max-h-\[40vh\] > div.max-h-full.w-96{
-	width:100%;
+	width:70vw;
 }
 body > div > div > div.relative.flex.max-h-\[40vh\]{
-	max-height:50%;
+	max-height:70vh;
 }
 
-/* 针对光标接近时的弹出窗口，副作用未知 */
-.max-w-\[80vw\] {
-    max-width: 90vw;
-}
-body > div:nth-child(7) > div{
-	max-height:50%;
-}
-```
-
-针对 1.5 版本的 hyperlink，额外添加一段：
-
-```css
-/* link 指向的内容 */
+/* link 内容*/
 .w-\[324px\] {
-    width: 100%;
+    width: 70vw;
 }
 ```
 
