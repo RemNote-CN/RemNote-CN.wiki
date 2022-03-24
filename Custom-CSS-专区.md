@@ -535,10 +535,10 @@ CSS:
 	stroke: black;
 }
 
-/* 回收纵向空间 */
+/* 回收纵向空间(弃用）
 .PdfHighlighter {
     height: calc(100% + 10px);
-}
+}*/
 
 /* PDF 切换和大纲按钮 */
 .pdf-viewer__header{
@@ -611,10 +611,10 @@ CSS:
 	stroke: black;
 }
 
-/* 回收纵向空间 */
+/* 回收纵向空间(弃用）
 .PdfHighlighter {
     height: calc(100% + 10px);
-}
+}*/
 
 /* PDF 切换和大纲按钮 */
 .pdf-viewer__header{
@@ -2520,24 +2520,19 @@ CSS：
 
 /* width */
 ::-webkit-scrollbar {
-width:6px!important;
-height:6px;
-}
-
-/* Track */
-::-webkit-scrollbar-track {
-background: #f5f5f5;
+  	width:11px;
+  	height:11px;
 }
 
 /* Handle */
 ::-webkit-scrollbar-thumb {
-background: #ddd;
-border-radius: 5px;
+  background: #ddd;
+  border-radius: 5px;
 }
 
 /* Handle on hover */
 ::-webkit-scrollbar-thumb:hover {
-background: #ccc;
+  background: #888;
 }
 ```
 
