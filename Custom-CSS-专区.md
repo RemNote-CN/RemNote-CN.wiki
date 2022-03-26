@@ -521,6 +521,8 @@ frank 给了个解决方案：[CSS for help. Put the top bar on the left corner]
 ## 悬浮 pdf 顶栏（精简按钮节约空间）
 
 > 💡默认隐藏了关闭按钮`X`，建议配合[修改多窗口模式的窗口样式（节约窗口空间）](#修改多窗口模式的窗口样式节约窗口空间)使用
+>
+> ❗目前（Version 1.7.6）CSS 发生了一些变化，但是我懒得改，有需要可以看下一个的**背景透明**的 CSS 照着改，主要是元素的名字发生了变化
 
 ![image-20210926181355770](img/image-20210926181355770.png)
 
@@ -585,7 +587,7 @@ svg.pdf-viewer__button.css-drbSAB{
 >
 > 💡默认隐藏了关闭按钮`X`，建议配合[修改多窗口模式的窗口样式（节约窗口空间）](#修改多窗口模式的窗口样式节约窗口空间)使用
 
-![image-20210926201250907](img/image-20210926201250907.png)
+![image-20220326122454110](img/image-20220326122454110.png)
 
 CSS:
 
@@ -607,8 +609,9 @@ CSS:
 
 
 /* 大纲按钮颜色 */
-.pdf-viewer__button.pdf-viewer__button__add-outline.css-gBppKj{
+.pdf-viewer__button.pdf-viewer__button__add-outline{
 	stroke: black;
+	fill:black!important;
 }
 
 /* 回收纵向空间(弃用）
@@ -659,17 +662,24 @@ CSS:
   	background:transparent;
 }
 
-/* 缩放按钮颜色修改，大小微调 */
-.pdf-viewer__button.css-czspST{
-	stroke: black;	
-	fill:transparent;
-	height:18px;
+.pdf-viewer__button__search.cursor-pointer > svg{
+	stroke: black;
+	stroke-width:2;
+}
+
+/* 搜索按钮后面的所有兄弟元素（放大、缩小按钮）
+   缩放按钮颜色修改，大小微调 */
+.pdf-viewer__button__search.cursor-pointer ~ svg{
+	stroke: white;	
+	stroke-width:0.5;
+	fill:black!important;
+	height:22px!important;
 }
 
 /* 隐藏关闭按钮 X */
-.pdf-viewer__button.css-eNRPYZ{
-	display:none;/* 如果要显示它，可能需要稍微调整一下位置 */
-}
+.pdf-viewer__button.mt-\[3px\]{
+	display:none!important;
+} 
 ```
 
 
